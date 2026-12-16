@@ -1,0 +1,932 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Swastik Printery — End-to-End Printing &amp; Custom Manufacturing (swastikprintery.com)</title>
+    <meta name="description" content="Swastik Printery (Est. 1987, Vadodara) — Manufacturer, Supplier & Exporter of custom corporate T-shirts, uniforms, bags, labels, corporate gifts, and specialized commercial printing.">
+
+    <!-- Google Fonts: Outfit (Crisp Geometric Display), Plus Jakarta Sans (Clean Editorial Body) & JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Outfit:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Safe Early Function Stubs so user interaction before DOMContentLoaded never throws ReferenceError -->
+    <script>
+        window.toggleMobileMenu = function() {};
+        window.setHeroSlide = function() {};
+        window.nextHeroSlide = function() {};
+        window.prevHeroSlide = function() {};
+        window.selectDivision = function() {};
+        window.selectPrintTech = function() {};
+        window.selectWorkflowStep = function() {};
+        window.presetQuote = function() {};
+        window.sendWhatsAppQuote = function() {};
+        window.handleFormSubmit = function(e) { if (e) e.preventDefault(); };
+    </script>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        display: ['Outfit', 'sans-serif'],
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                        mono: ['JetBrains Mono', 'monospace'],
+                    },
+                    colors: {
+                        canvas: '#FFFFFF',
+                        stoneBg: '#F7F5F2',
+                        ink: '#0F172A',
+                        muted: '#475569',
+                        brandRed: '#C82323',
+                        brandRedDark: '#991B1B',
+                        brandOrange: '#EA580C',
+                        hairline: '#E2E8F0',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Custom Stylesheet -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="font-sans text-ink selection:bg-brandRed selection:text-white">
+
+    <!-- =====================================================================
+         TOP UTILITY & STICKY NAVIGATION BAR
+         ===================================================================== -->
+    <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-hairline">
+        <!-- Micro Contact Strip -->
+        <div class="bg-ink text-slate-300 text-[11px] font-mono py-1.5 border-b border-white/10">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-wrap items-center justify-between gap-2">
+                <div class="flex items-center gap-4">
+                    <span>EST. 1987 &bull; VADODARA, GUJARAT</span>
+                    <span class="hidden sm:inline text-white/30">|</span>
+                    <span class="hidden sm:inline">MANUFACTURERS &bull; SUPPLIERS &bull; EXPORTERS</span>
+                </div>
+                <div class="flex items-center gap-4">
+                    <a href="tel:+919824324331" class="hover:text-white transition-colors">+91 98243 24331</a>
+                    <span class="text-white/30">|</span>
+                    <a href="mailto:swastikprintery_pmsoni@yahoo.com" class="hidden md:inline hover:text-white transition-colors">swastikprintery_pmsoni@yahoo.com</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Primary Navigation -->
+        <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-18 py-3.5 flex items-center justify-between">
+            <!-- Brand Emblem & Wordmark -->
+            <a href="#top" class="flex items-center gap-3 group">
+                <div class="w-10 h-10 rounded-lg bg-ink flex items-center justify-center shrink-0 transition-transform duration-300 group-hover:scale-105">
+                    <!-- Custom Pinwheel Swastik Mark -->
+                    <svg class="w-6 h-6" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                        <path d="M32 8C37 14 38 22 33 28L46 21C52 18 57 12 58 6C56 17 50 26 40 30L32 32V8Z" fill="#C82323"/>
+                        <path d="M56 32C50 37 42 38 36 33L43 46C46 52 52 57 58 58C47 56 38 50 34 40L32 32H56Z" fill="#EA580C"/>
+                        <path d="M32 56C27 50 26 42 31 36L18 43C12 46 7 52 6 58C8 47 14 38 24 34L32 32V56Z" fill="#C82323"/>
+                        <path d="M8 32C14 27 22 26 28 31L21 18C18 12 12 7 6 6C17 8 26 14 30 24L32 32H8Z" fill="#EA580C"/>
+                        <circle cx="32" cy="32" r="5.5" fill="#FFFFFF"/>
+                    </svg>
+                </div>
+                <div>
+                    <span class="font-display font-extrabold text-lg sm:text-xl tracking-tight text-ink block leading-none">
+                        SWASTIK <span class="text-brandRed">PRINTERY</span>
+                    </span>
+                    <span class="font-mono text-[10px] uppercase tracking-[0.16em] text-muted block mt-1">
+                        One Destination &bull; All Solutions
+                    </span>
+                </div>
+            </a>
+
+            <!-- Desktop Links -->
+            <div class="hidden lg:flex items-center gap-8 text-sm font-medium text-muted">
+                <a href="#heritage" class="hover:text-ink transition-colors">Heritage</a>
+                <a href="#divisions" class="hover:text-ink transition-colors">Manufacturing</a>
+                <a href="#printing-studio" class="hover:text-ink transition-colors">Print Lab</a>
+                <a href="#lookbook" class="hover:text-ink transition-colors">Lookbook</a>
+                <a href="#workflow" class="hover:text-ink transition-colors">Process</a>
+            </div>
+
+            <!-- Action Buttons -->
+            <div class="hidden sm:flex items-center gap-3">
+                <a href="https://wa.me/919824324331" target="_blank" rel="noopener noreferrer" class="font-mono text-xs font-semibold text-ink hover:text-brandRed px-3 py-2 transition-colors">
+                    WHATSAPP DESK
+                </a>
+                <a href="#quote" class="bg-brandRed hover:bg-brandRedDark text-white text-xs font-semibold uppercase tracking-wider px-5 py-2.5 rounded-lg transition-colors">
+                    Bulk Quote &rarr;
+                </a>
+            </div>
+
+            <!-- Mobile Hamburger -->
+            <button type="button" onclick="toggleMobileMenu()" aria-label="Toggle Menu" class="lg:hidden p-2.5 rounded-lg border border-hairline text-ink hover:bg-stoneBg">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
+                </svg>
+            </button>
+        </nav>
+
+        <!-- Mobile Drawer -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-hairline px-4 pt-4 pb-6 space-y-3">
+            <a href="#heritage" onclick="toggleMobileMenu()" class="block py-2 text-sm font-semibold text-ink">01. Heritage &amp; Scale</a>
+            <a href="#divisions" onclick="toggleMobileMenu()" class="block py-2 text-sm font-semibold text-ink">02. Manufacturing Divisions</a>
+            <a href="#printing-studio" onclick="toggleMobileMenu()" class="block py-2 text-sm font-semibold text-ink">03. Printing Technologies</a>
+            <a href="#lookbook" onclick="toggleMobileMenu()" class="block py-2 text-sm font-semibold text-ink">04. Sample Lookbook</a>
+            <a href="#workflow" onclick="toggleMobileMenu()" class="block py-2 text-sm font-semibold text-ink">05. 5-Stage Production Control</a>
+            <div class="pt-3 border-t border-hairline flex flex-col gap-2.5">
+                <a href="#quote" onclick="toggleMobileMenu()" class="w-full text-center bg-brandRed text-white text-sm font-semibold py-3 rounded-lg">Request Bulk Quote</a>
+                <a href="https://wa.me/919824324331" target="_blank" rel="noopener noreferrer" class="w-full text-center bg-ink text-white text-sm font-semibold py-3 rounded-lg">Chat on WhatsApp</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- =====================================================================
+         SECTION 1: DYNAMIC INTERACTIVE HERO SHOWCASE
+         ===================================================================== -->
+    <section id="top" class="relative bg-canvas border-b border-hairline overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-10 pb-14 lg:pt-16 lg:pb-20">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+
+                <!-- Left Editorial Copy & Slide Controls -->
+                <div class="lg:col-span-6 space-y-7">
+                    <div id="hero-text-wrapper" class="hero-slide-content space-y-5">
+                        <div id="hero-eyebrow" class="eyebrow-label text-brandRed">
+                            01 / 03 &bull; CORPORATE APPAREL &amp; UNIFORMS
+                        </div>
+                        <h1 id="hero-title" class="hero-heading">
+                            Precision Apparel &amp; Custom Print Manufacturing.
+                        </h1>
+                        <p id="hero-desc" class="section-subtitle max-w-xl">
+                            From combed cotton polo T-shirts and sports jerseys to fleece hoodies and dealer caps—engineered, printed, and dispatched in-house from Vadodara since 1987.
+                        </p>
+                    </div>
+
+                    <div class="flex flex-wrap items-center gap-3.5 pt-1">
+                        <a href="#quote" class="bg-brandRed hover:bg-brandRedDark text-white font-semibold text-sm px-6 py-3.5 rounded-lg transition-colors">
+                            Request Factory Quote &rarr;
+                        </a>
+                        <a href="#divisions" class="bg-stoneBg hover:bg-slate-200/80 text-ink font-semibold text-sm px-6 py-3.5 rounded-lg transition-colors">
+                            Explore Divisions
+                        </a>
+                    </div>
+
+                    <!-- Interactive Slide Progress Switcher -->
+                    <div class="pt-6 border-t border-hairline">
+                        <div class="grid grid-cols-3 gap-4">
+                            <button type="button" id="hero-tab-0" onclick="setHeroSlide(0)" class="text-left group focus:outline-none">
+                                <div class="h-1 w-full bg-hairline rounded-full overflow-hidden mb-2">
+                                    <div id="hero-bar-0" class="h-full bg-brandRed transition-all duration-300" style="width: 100%;"></div>
+                                </div>
+                                <span class="font-mono text-[11px] font-bold uppercase tracking-wider text-ink block">01. Apparel</span>
+                            </button>
+                            <button type="button" id="hero-tab-1" onclick="setHeroSlide(1)" class="text-left group focus:outline-none">
+                                <div class="h-1 w-full bg-hairline rounded-full overflow-hidden mb-2">
+                                    <div id="hero-bar-1" class="h-full bg-brandRed transition-all duration-300" style="width: 0%;"></div>
+                                </div>
+                                <span class="font-mono text-[11px] font-bold uppercase tracking-wider text-muted group-hover:text-ink block transition-colors">02. Bags</span>
+                            </button>
+                            <button type="button" id="hero-tab-2" onclick="setHeroSlide(2)" class="text-left group focus:outline-none">
+                                <div class="h-1 w-full bg-hairline rounded-full overflow-hidden mb-2">
+                                    <div id="hero-bar-2" class="h-full bg-brandRed transition-all duration-300" style="width: 0%;"></div>
+                                </div>
+                                <span class="font-mono text-[11px] font-bold uppercase tracking-wider text-muted group-hover:text-ink block transition-colors">03. Print Lab</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right High-Contrast Visual Stage -->
+                <div class="lg:col-span-6">
+                    <div class="relative rounded-2xl overflow-hidden bg-stoneBg aspect-[4/3] shadow-sm">
+                        <img id="hero-image"
+                             src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=1200&q=85"
+                             onerror="this.src='https://placehold.co/1000x750/F7F5F2/0F172A?text=Swastik+Printery+Production'"
+                             alt="Swastik Printery Custom Manufacturing"
+                             class="hero-img-layer w-full h-full object-cover">
+
+                        <!-- Top-Left High-Contrast Pill -->
+                        <div class="absolute top-4 left-4 bg-ink/90 text-white font-mono text-[10px] font-semibold uppercase tracking-widest px-3.5 py-1.5 rounded-md">
+                            <span id="hero-img-badge">DIVISION 01 &bull; IN-HOUSE STITCHING &amp; PRINT</span>
+                        </div>
+
+                        <!-- Bottom High-Contrast Caption & Arrow Controls -->
+                        <div class="absolute bottom-4 left-4 right-4 bg-ink/95 text-white p-4 rounded-xl flex items-center justify-between gap-4">
+                            <div>
+                                <div class="font-mono text-[10px] text-brandOrange uppercase tracking-wider">FEATURED PRODUCTION LINE</div>
+                                <div id="hero-img-caption" class="font-display font-bold text-sm sm:text-base text-white mt-0.5">
+                                    Custom Polo T-Shirts, Event Jerseys &amp; Promotional Caps
+                                </div>
+                            </div>
+                            <div class="flex items-center gap-2 shrink-0">
+                                <button type="button" onclick="prevHeroSlide()" aria-label="Previous Slide" class="w-9 h-9 rounded-lg bg-white/10 hover:bg-brandRed text-white flex items-center justify-center transition-colors">
+                                    &larr;
+                                </button>
+                                <button type="button" onclick="nextHeroSlide()" aria-label="Next Slide" class="w-9 h-9 rounded-lg bg-white/10 hover:bg-brandRed text-white flex items-center justify-center transition-colors">
+                                    &rarr;
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 2: CLIENT & INSTITUTIONAL TRUST MARQUEE
+         ===================================================================== -->
+    <section aria-label="Trusted Sectors and Organizations" class="bg-stoneBg border-b border-hairline py-5 overflow-hidden">
+        <div class="animate-marquee items-center gap-12 font-mono text-xs font-semibold uppercase tracking-[0.18em] text-muted">
+            <span>BANK OF BARODA</span>
+            <span class="text-brandRed">&bull;</span>
+            <span>GUJARAT TOURISM</span>
+            <span class="text-brandOrange">&bull;</span>
+            <span>ADANI WILMAR</span>
+            <span class="text-brandRed">&bull;</span>
+            <span>BOMBARDIER</span>
+            <span class="text-brandOrange">&bull;</span>
+            <span>HCG HEALTHCARE</span>
+            <span class="text-brandRed">&bull;</span>
+            <span>CORPORATE UNIFORMS &amp; EVENTS</span>
+            <span class="text-brandOrange">&bull;</span>
+            <span>EXPORT-GRADE APPAREL &amp; BAGS</span>
+            <span class="text-brandRed">&bull;</span>
+            <!-- Seamless Duplicate Track -->
+            <span>BANK OF BARODA</span>
+            <span class="text-brandRed">&bull;</span>
+            <span>GUJARAT TOURISM</span>
+            <span class="text-brandOrange">&bull;</span>
+            <span>ADANI WILMAR</span>
+            <span class="text-brandRed">&bull;</span>
+            <span>BOMBARDIER</span>
+            <span class="text-brandOrange">&bull;</span>
+            <span>HCG HEALTHCARE</span>
+            <span class="text-brandRed">&bull;</span>
+            <span>CORPORATE UNIFORMS &amp; EVENTS</span>
+            <span class="text-brandOrange">&bull;</span>
+            <span>EXPORT-GRADE APPAREL &amp; BAGS</span>
+            <span class="text-brandRed">&bull;</span>
+        </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 3: HERITAGE & IN-HOUSE SCALE (EDITORIAL SPLIT)
+         ===================================================================== -->
+    <section id="heritage" class="py-20 sm:py-28 bg-canvas border-b border-hairline">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+
+                <!-- Left Editorial Story & Metrics -->
+                <div class="lg:col-span-6 space-y-6 reveal-left">
+                    <div class="eyebrow-label text-brandOrange">01 // HERITAGE &amp; IN-HOUSE CAPABILITY</div>
+                    <h2 class="section-heading">
+                        Four Decades of Print Craft &amp; Garment Manufacturing
+                    </h2>
+                    <p class="section-subtitle">
+                        Founded in <strong>1987</strong> as a dedicated job-work press in <strong>Vadodara, Gujarat</strong>, Swastik Printery has grown into a full-scale manufacturer, supplier, and exporter of customized apparel, bags, labels, and commercial print solutions.
+                    </p>
+                    <p class="text-sm sm:text-base text-muted leading-relaxed">
+                        Every stage—from initial vector artwork and pre-press screen exposure to fabric cutting, multi-surface printing, industrial stitching, and dispatch—runs completely under one roof to guarantee strict budget and timeline control.
+                    </p>
+
+                    <!-- Clean Typographic Stat Row (No Box Borders) -->
+                    <div class="grid grid-cols-3 gap-6 pt-6 border-t border-hairline">
+                        <div>
+                            <div class="font-display font-extrabold text-3xl sm:text-4xl text-brandRed">1987</div>
+                            <div class="font-mono text-[11px] uppercase tracking-wider text-muted mt-1">Established Vadodara</div>
+                        </div>
+                        <div>
+                            <div class="font-display font-extrabold text-3xl sm:text-4xl text-ink">100%</div>
+                            <div class="font-mono text-[11px] uppercase tracking-wider text-muted mt-1">In-House Production</div>
+                        </div>
+                        <div>
+                            <div class="font-display font-extrabold text-3xl sm:text-4xl text-brandOrange">5+</div>
+                            <div class="font-mono text-[11px] uppercase tracking-wider text-muted mt-1">Print Technologies</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Dual-Photo Asymmetric Composition -->
+                <div class="lg:col-span-6 reveal-right">
+                    <div class="grid grid-cols-12 gap-4 items-end">
+                        <div class="col-span-7 rounded-2xl overflow-hidden aspect-[4/5] bg-stoneBg editorial-zoom">
+                            <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=900&q=85"
+                                 onerror="this.src='https://placehold.co/600x750/F7F5F2/0F172A?text=In-House+Pre-Press'"
+                                 alt="In-House Design and Pre-Press Studio"
+                                 class="w-full h-full object-cover">
+                        </div>
+                        <div class="col-span-5 space-y-4">
+                            <div class="rounded-2xl overflow-hidden aspect-square bg-stoneBg editorial-zoom">
+                                <img src="https://images.unsplash.com/photo-1556905055-8f358a7a47b2?auto=format&fit=crop&w=700&q=85"
+                                     onerror="this.src='https://placehold.co/500x500/F7F5F2/0F172A?text=Custom+Apparel'"
+                                     alt="Custom Uniforms and Garment Finishing"
+                                     class="w-full h-full object-cover">
+                            </div>
+                            <div class="bg-stoneBg p-5 rounded-2xl">
+                                <div class="font-mono text-[10px] font-bold text-brandRed uppercase tracking-wider">PROPRIETOR DESK</div>
+                                <div class="font-display font-bold text-base text-ink mt-1">Prashant M. Soni</div>
+                                <p class="text-xs text-muted mt-1 leading-relaxed">Direct quality supervision from sample swatch to export carton.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 4: PURE SCROLL-DRIVEN MANUFACTURING & SUPPLY DIVISIONS
+         ===================================================================== -->
+    <section id="divisions" class="py-20 sm:py-28 bg-stoneBg border-b border-hairline">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+            <!-- Section Header -->
+            <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-14 reveal-up">
+                <div class="max-w-2xl space-y-2.5">
+                    <div class="eyebrow-label text-brandRed">02 // MANUFACTURING &amp; SUPPLY DIVISIONS</div>
+                    <h2 class="section-heading">
+                        What We Manufacture &amp; Customize
+                    </h2>
+                </div>
+                <p class="text-sm text-muted max-w-md leading-relaxed">
+                    Scroll down through our four manufacturing divisions to inspect fabric specifications, custom branding options, and live product photography.
+                </p>
+            </div>
+
+            <!-- Split Layout: Left Scroll-Tracked Division List + Right Sticky Product Stage -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
+
+                <!-- Left Scroll-Driven Division Rows with Vertical Progress Track -->
+                <div id="divisions-list" class="lg:col-span-7 relative pl-5 sm:pl-7 space-y-5">
+                    <!-- Continuous Vertical Scroll Track -->
+                    <div class="absolute left-0 top-2 bottom-2 w-[3px] bg-hairline rounded-full overflow-hidden" aria-hidden="true">
+                        <div id="divisions-scroll-bar" class="w-full bg-brandRed rounded-full transition-all duration-150" style="height: 25%;"></div>
+                    </div>
+
+                    <!-- Division 01 -->
+                    <div class="division-row is-active p-6 sm:p-7 rounded-2xl border border-hairline/80" data-div="0">
+                        <div class="flex items-start justify-between gap-4">
+                            <div class="flex items-start gap-4">
+                                <span class="div-index font-mono text-sm font-bold text-brandRed pt-1">01</span>
+                                <div class="space-y-2.5">
+                                    <h3 class="font-display font-bold text-xl sm:text-2xl text-ink">
+                                        Apparel &amp; Corporate Uniforms
+                                    </h3>
+                                    <p class="text-sm text-muted leading-relaxed">
+                                        Polo T-shirts, round-neck event tees, sports jerseys &amp; track wear, fleece hoodie jackets, formal shirts &amp; trousers, tailored blazers, shorts, caps, and reusable face masks.
+                                    </p>
+                                    <div class="flex flex-wrap gap-2 pt-1 font-mono text-[11px] text-ink">
+                                        <span class="bg-stoneBg px-3 py-1 rounded-md">Cotton Pique &amp; Bio-Wash</span>
+                                        <span class="bg-stoneBg px-3 py-1 rounded-md">Dry-Fit Sportswear</span>
+                                        <span class="bg-stoneBg px-3 py-1 rounded-md">Dealer &amp; Event Caps</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <span class="div-arrow font-mono text-base font-bold text-brandRed shrink-0 pt-1">&rarr;</span>
+                        </div>
+                    </div>
+
+                    <!-- Division 02 -->
+                    <div class="division-row p-6 sm:p-7 rounded-2xl border border-hairline/80" data-div="1">
+                        <div class="flex items-start justify-between gap-4">
+                            <div class="flex items-start gap-4">
+                                <span class="div-index font-mono text-sm font-bold text-muted pt-1">02</span>
+                                <div class="space-y-2.5">
+                                    <h3 class="font-display font-bold text-xl sm:text-2xl text-ink">
+                                        Customized Bag Manufacturing
+                                    </h3>
+                                    <p class="text-sm text-muted leading-relaxed">
+                                        In-house stitched padded laptop backpacks, executive office bags, travel duffels, specialized industrial instrument bags, laminated jute bags, and cotton cloth bags.
+                                    </p>
+                                    <div class="flex flex-wrap gap-2 pt-1 font-mono text-[11px] text-ink">
+                                        <span class="bg-stoneBg px-3 py-1 rounded-md">Laptop &amp; Office Bags</span>
+                                        <span class="bg-stoneBg px-3 py-1 rounded-md">Instrument &amp; Travel Cases</span>
+                                        <span class="bg-stoneBg px-3 py-1 rounded-md">Eco Jute &amp; Cloth Bags</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <span class="div-arrow font-mono text-base font-bold text-muted shrink-0 pt-1">&rarr;</span>
+                        </div>
+                    </div>
+
+                    <!-- Division 03 -->
+                    <div class="division-row p-6 sm:p-7 rounded-2xl border border-hairline/80" data-div="2">
+                        <div class="flex items-start justify-between gap-4">
+                            <div class="flex items-start gap-4">
+                                <span class="div-index font-mono text-sm font-bold text-muted pt-1">03</span>
+                                <div class="space-y-2.5">
+                                    <h3 class="font-display font-bold text-xl sm:text-2xl text-ink">
+                                        Garment Labels, Hang Tags &amp; Textiles
+                                    </h3>
+                                    <p class="text-sm text-muted leading-relaxed">
+                                        High-precision brand hang tags, embossed apparel labels, satin/woven wash-care tags, and custom-printed hospitality &amp; event table napkins.
+                                    </p>
+                                    <div class="flex flex-wrap gap-2 pt-1 font-mono text-[11px] text-ink">
+                                        <span class="bg-stoneBg px-3 py-1 rounded-md">Embossed Hang Tags</span>
+                                        <span class="bg-stoneBg px-3 py-1 rounded-md">Woven &amp; Printed Labels</span>
+                                        <span class="bg-stoneBg px-3 py-1 rounded-md">Printed Table Napkins</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <span class="div-arrow font-mono text-base font-bold text-muted shrink-0 pt-1">&rarr;</span>
+                        </div>
+                    </div>
+
+                    <!-- Division 04 -->
+                    <div class="division-row p-6 sm:p-7 rounded-2xl border border-hairline/80" data-div="3">
+                        <div class="flex items-start justify-between gap-4">
+                            <div class="flex items-start gap-4">
+                                <span class="div-index font-mono text-sm font-bold text-muted pt-1">04</span>
+                                <div class="space-y-2.5">
+                                    <h3 class="font-display font-bold text-xl sm:text-2xl text-ink">
+                                        Executive Corporate Gift Sets
+                                    </h3>
+                                    <p class="text-sm text-muted leading-relaxed">
+                                        Curated employee onboarding and festive dealer kits including branded metal pens, insulated travel tumblers, leatherette padfolios, diaries, and trolley luggage.
+                                    </p>
+                                    <div class="flex flex-wrap gap-2 pt-1 font-mono text-[11px] text-ink">
+                                        <span class="bg-stoneBg px-3 py-1 rounded-md">Executive Diaries &amp; Pens</span>
+                                        <span class="bg-stoneBg px-3 py-1 rounded-md">Insulated Mugs &amp; Flasks</span>
+                                        <span class="bg-stoneBg px-3 py-1 rounded-md">Onboarding Combo Kits</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <span class="div-arrow font-mono text-base font-bold text-muted shrink-0 pt-1">&rarr;</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Sticky Live Preview Showcase -->
+                <div class="lg:col-span-5 lg:sticky lg:top-28">
+                    <div id="division-preview-stage" class="division-preview-stage bg-white rounded-2xl overflow-hidden shadow-sm border border-hairline">
+                        <div class="relative aspect-[4/3] bg-stoneBg overflow-hidden">
+                            <img id="div-preview-img"
+                                 src="https://images.unsplash.com/photo-1576566588028-4147f3842f27?auto=format&fit=crop&w=900&q=85"
+                                 onerror="this.src='https://placehold.co/800x600/FFFFFF/0F172A?text=Division+Preview'"
+                                 alt="Selected Division Preview"
+                                 class="division-img-swap w-full h-full object-cover">
+                            <div class="absolute top-4 left-4 bg-ink/90 text-white font-mono text-[10px] font-bold uppercase tracking-wider px-3 py-1.5 rounded">
+                                <span id="div-preview-tag">DIVISION 01 // APPAREL &amp; UNIFORMS</span>
+                            </div>
+                            <div class="absolute top-4 right-4 bg-white/95 text-ink font-mono text-[11px] font-bold px-2.5 py-1 rounded">
+                                <span id="div-preview-counter">01 / 04</span>
+                            </div>
+                        </div>
+
+                        <div class="p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                            <div>
+                                <h4 id="div-preview-title" class="font-display font-bold text-lg text-ink">
+                                    Apparel &amp; Corporate Uniforms
+                                </h4>
+                                <p id="div-preview-sub" class="font-mono text-xs text-muted mt-1">
+                                    Rubber, Digital, Vinyl &amp; Emboss Branding
+                                </p>
+                            </div>
+                            <a id="div-preview-cta" href="#quote" onclick="presetQuote('Apparel & Uniforms')" class="shrink-0 bg-brandRed hover:bg-brandRedDark text-white font-mono text-xs font-bold uppercase tracking-wider px-4 py-2.5 rounded-lg transition-colors text-center">
+                                Request Pricing &rarr;
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 5: DARK EDITORIAL PRINTING TECHNOLOGIES LAB
+         ===================================================================== -->
+    <section id="printing-studio" class="py-20 sm:py-28 bg-ink text-white border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+            <div class="max-w-2xl space-y-3 mb-14 reveal-up">
+                <div class="eyebrow-label text-brandOrange">03 // IN-HOUSE COMMERCIAL PRINT LAB</div>
+                <h2 class="font-display font-extrabold text-3xl sm:text-4xl lg:text-[2.75rem] leading-[1.16] tracking-tight text-white">
+                    Five Specialized Surface Printing Technologies
+                </h2>
+                <p class="text-slate-400 text-sm sm:text-base leading-relaxed">
+                    Select a printing method to inspect compatible fabrics, durability ratings, and commercial batch specifications.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+
+                <!-- Left Interactive Print Process Selector -->
+                <div class="lg:col-span-5 space-y-3 reveal-left">
+                    <button type="button" id="ptech-0" onclick="selectPrintTech(0)" class="w-full text-left p-5 rounded-xl bg-white/10 border-l-4 border-brandRed transition-all">
+                        <div class="font-mono text-[10px] text-brandOrange uppercase tracking-widest">01 // ELASTOMERIC INK</div>
+                        <span class="font-display font-bold text-lg text-white block mt-1">High-Density Rubber Printing</span>
+                    </button>
+
+                    <button type="button" id="ptech-1" onclick="selectPrintTech(1)" class="w-full text-left p-5 rounded-xl bg-white/[0.03] hover:bg-white/[0.07] border-l-4 border-transparent transition-all">
+                        <div class="font-mono text-[10px] text-slate-400 uppercase tracking-widest">02 // DIMENSIONAL RELIEF</div>
+                        <span class="font-display font-bold text-lg text-slate-200 block mt-1">3D Emboss &amp; Puff Printing</span>
+                    </button>
+
+                    <button type="button" id="ptech-2" onclick="selectPrintTech(2)" class="w-full text-left p-5 rounded-xl bg-white/[0.03] hover:bg-white/[0.07] border-l-4 border-transparent transition-all">
+                        <div class="font-mono text-[10px] text-slate-400 uppercase tracking-widest">03 // FULL-SPECTRUM CMYK</div>
+                        <span class="font-display font-bold text-lg text-slate-200 block mt-1">Full-Color Digital Printing</span>
+                    </button>
+
+                    <button type="button" id="ptech-3" onclick="selectPrintTech(3)" class="w-full text-left p-5 rounded-xl bg-white/[0.03] hover:bg-white/[0.07] border-l-4 border-transparent transition-all">
+                        <div class="font-mono text-[10px] text-slate-400 uppercase tracking-widest">04 // THERMAL PLOTTER FILM</div>
+                        <span class="font-display font-bold text-lg text-slate-200 block mt-1">Precision Vinyl Cut Printing</span>
+                    </button>
+
+                    <button type="button" id="ptech-4" onclick="selectPrintTech(4)" class="w-full text-left p-5 rounded-xl bg-white/[0.03] hover:bg-white/[0.07] border-l-4 border-transparent transition-all">
+                        <div class="font-mono text-[10px] text-slate-400 uppercase tracking-widest">05 // PRE-PRESS &amp; LABELS</div>
+                        <span class="font-display font-bold text-lg text-slate-200 block mt-1">Graphics &amp; Commercial Pre-Press</span>
+                    </button>
+                </div>
+
+                <!-- Right Live Technical Spec & Visual Showcase -->
+                <div class="lg:col-span-7 reveal-right">
+                    <div class="rounded-2xl overflow-hidden bg-slate-900 border border-white/10">
+                        <div class="relative aspect-[16/10] overflow-hidden">
+                            <img id="ptech-img"
+                                 src="https://images.unsplash.com/photo-1562157873-818bc0726f68?auto=format&fit=crop&w=1100&q=85"
+                                 onerror="this.src='https://placehold.co/1000x625/0F172A/FFFFFF?text=Print+Technology+Preview'"
+                                 alt="Printing Technology Preview"
+                                 class="w-full h-full object-cover">
+                            <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/35 to-transparent"></div>
+                            <div class="absolute bottom-5 left-6 right-6">
+                                <div id="ptech-badge" class="font-mono text-[11px] font-bold text-brandOrange uppercase tracking-widest">
+                                    PROCESS 01 // ELASTOMERIC INK SYSTEM
+                                </div>
+                                <h3 id="ptech-title" class="font-display font-bold text-2xl sm:text-3xl text-white mt-1">
+                                    High-Density Rubber Printing
+                                </h3>
+                            </div>
+                        </div>
+
+                        <div class="p-6 sm:p-8 grid grid-cols-1 sm:grid-cols-3 gap-6 bg-slate-950">
+                            <div>
+                                <div class="font-mono text-[10px] uppercase tracking-wider text-slate-400">COMPATIBLE SUBSTRATES</div>
+                                <div id="ptech-substrates" class="text-sm font-semibold text-white mt-1">Combed Cotton, Fleece, Pique Polos</div>
+                            </div>
+                            <div>
+                                <div class="font-mono text-[10px] uppercase tracking-wider text-slate-400">WASH &amp; WEAR RATING</div>
+                                <div id="ptech-durability" class="text-sm font-semibold text-white mt-1">80+ Industrial Wash Cycles (Crack-Free)</div>
+                            </div>
+                            <div>
+                                <div class="font-mono text-[10px] uppercase tracking-wider text-slate-400">BATCH CAPACITY</div>
+                                <div id="ptech-moq" class="text-sm font-semibold text-white mt-1">50 to 50,000+ Units</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 6: PRODUCTION SAMPLE LOOKBOOK (ASYMMETRIC PHOTO GRID)
+         ===================================================================== -->
+    <section id="lookbook" class="py-20 sm:py-28 bg-canvas border-b border-hairline">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+            <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-14 reveal-up">
+                <div class="max-w-2xl space-y-2.5">
+                    <div class="eyebrow-label text-brandRed">04 // RECENT PRODUCTION LOOKBOOK</div>
+                    <h2 class="section-heading">
+                        Built for Corporate Teams, Events &amp; Dealers
+                    </h2>
+                </div>
+                <a href="#quote" class="font-mono text-xs font-bold uppercase tracking-wider text-brandRed hover:text-brandRedDark">
+                    Request Physical Sample Kit &rarr;
+                </a>
+            </div>
+
+            <!-- Editorial 3-Column Staggered Lookbook -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+
+                <!-- Lookbook Item 1 -->
+                <article class="space-y-4 reveal-up">
+                    <div class="rounded-2xl overflow-hidden aspect-[4/5] bg-stoneBg editorial-zoom">
+                        <img src="https://images.unsplash.com/photo-1588850561407-ed78c282e89b?auto=format&fit=crop&w=800&q=85"
+                             onerror="this.src='https://placehold.co/600x750/F7F5F2/0F172A?text=Branded+Dealer+Caps'"
+                             alt="Multi-Color Printed Promotional Caps"
+                             class="w-full h-full object-cover">
+                    </div>
+                    <div class="flex items-center justify-between font-mono text-[11px] text-muted">
+                        <span>DEALER PROMOTIONAL CAPS</span>
+                        <span class="text-brandRed font-bold">MULTI-COLOR PRINT</span>
+                    </div>
+                    <h3 class="font-display font-bold text-xl text-ink">
+                        Corporate &amp; Paint-Division Promotional Headwear
+                    </h3>
+                </article>
+
+                <!-- Lookbook Item 2 -->
+                <article class="space-y-4 md:mt-10 reveal-up">
+                    <div class="rounded-2xl overflow-hidden aspect-[4/5] bg-stoneBg editorial-zoom">
+                        <img src="https://images.unsplash.com/photo-1618354691373-d851c5c3a990?auto=format&fit=crop&w=800&q=85"
+                             onerror="this.src='https://placehold.co/600x750/F7F5F2/0F172A?text=Corporate+Polos'"
+                             alt="Custom Corporate Polo T-Shirts and Event Tees"
+                             class="w-full h-full object-cover">
+                    </div>
+                    <div class="flex items-center justify-between font-mono text-[11px] text-muted">
+                        <span>CORPORATE POLOS &amp; JERSEYS</span>
+                        <span class="text-brandOrange font-bold">RUBBER &amp; VINYL</span>
+                    </div>
+                    <h3 class="font-display font-bold text-xl text-ink">
+                        Collar-Tipped Staff Uniforms &amp; Event T-Shirts
+                    </h3>
+                </article>
+
+                <!-- Lookbook Item 3 -->
+                <article class="space-y-4 reveal-up">
+                    <div class="rounded-2xl overflow-hidden aspect-[4/5] bg-stoneBg editorial-zoom">
+                        <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=800&q=85"
+                             onerror="this.src='https://placehold.co/600x750/F7F5F2/0F172A?text=Custom+Laptop+Bags'"
+                             alt="Custom Branded Laptop Backpacks and Jute Bags"
+                             class="w-full h-full object-cover">
+                    </div>
+                    <div class="flex items-center justify-between font-mono text-[11px] text-muted">
+                        <span>CUSTOM BAGS &amp; TAGS</span>
+                        <span class="text-ink font-bold">EMBOSS &amp; SCREEN</span>
+                    </div>
+                    <h3 class="font-display font-bold text-xl text-ink">
+                        Executive Laptop Backpacks, Jute Totes &amp; Hang Tags
+                    </h3>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 7: END-TO-END IN-HOUSE WORKFLOW (ZERO BLANK SPACE + SCROLL CONVEYOR)
+         ===================================================================== -->
+    <section id="workflow" class="py-20 sm:py-28 bg-stoneBg border-b border-hairline overflow-hidden">
+        <div class="w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+            <!-- Header Row with Scroll-Linked Stage Counter -->
+            <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10 reveal-up">
+                <div class="max-w-2xl space-y-2.5">
+                    <div class="eyebrow-label text-brandOrange">05 // ZERO OUTSOURCING BOTTLENECKS</div>
+                    <h2 class="section-heading">
+                        Five-Stage In-House Production Control
+                    </h2>
+                </div>
+                <div class="flex items-center gap-3">
+                    <span class="font-mono text-xs uppercase tracking-wider text-muted">Scroll Stage:</span>
+                    <span id="wf-pill-indicator" class="font-mono text-xs font-bold bg-ink text-white px-3.5 py-1.5 rounded-full">
+                        01 / 05 &bull; DESIGN &amp; ARTWORK
+                    </span>
+                </div>
+            </div>
+
+            <!-- Scroll-Driven 5-Node Production Track -->
+            <div class="relative mb-10 reveal-up">
+                <!-- Continuous Connecting Track Line (Desktop) -->
+                <div class="hidden lg:block absolute top-[11px] left-0 right-0 h-[2px] bg-hairline" aria-hidden="true">
+                    <div id="wf-progress-line" class="h-full bg-brandRed transition-all duration-200 ease-out" style="width: 10%;"></div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-6 lg:gap-5 relative z-10">
+
+                    <!-- Step 01 -->
+                    <div class="workflow-node is-active text-left relative pt-1 lg:pt-8 pb-4 px-4 lg:px-3 rounded-xl" data-wf="0">
+                        <span class="wf-dot hidden lg:block absolute top-[5px] left-3 w-3.5 h-3.5 rounded-full bg-brandRed border-2 border-stoneBg"></span>
+                        <span class="wf-bg-num font-display font-extrabold text-5xl sm:text-6xl text-ink/[0.06] leading-none select-none block mb-1">01</span>
+                        <div class="font-mono text-[11px] font-bold text-brandRed tracking-wider">STAGE 01</div>
+                        <h3 class="font-display font-bold text-lg text-ink mt-1">Design &amp; Artwork</h3>
+                        <p class="text-xs text-muted leading-relaxed mt-1.5">Vectorization, Pantone matching &amp; digital garment mockups.</p>
+                    </div>
+
+                    <!-- Step 02 -->
+                    <div class="workflow-node text-left relative pt-1 lg:pt-8 pb-4 px-4 lg:px-3 rounded-xl" data-wf="1">
+                        <span class="wf-dot hidden lg:block absolute top-[5px] left-3 w-3.5 h-3.5 rounded-full bg-hairline border-2 border-stoneBg"></span>
+                        <span class="wf-bg-num font-display font-extrabold text-5xl sm:text-6xl text-ink/[0.06] leading-none select-none block mb-1">02</span>
+                        <div class="font-mono text-[11px] font-bold text-brandOrange tracking-wider">STAGE 02</div>
+                        <h3 class="font-display font-bold text-lg text-ink mt-1">Pre-Press &amp; Cut</h3>
+                        <p class="text-xs text-muted leading-relaxed mt-1.5">Screen exposure, vinyl plotting &amp; precision fabric cutting.</p>
+                    </div>
+
+                    <!-- Step 03 -->
+                    <div class="workflow-node text-left relative pt-1 lg:pt-8 pb-4 px-4 lg:px-3 rounded-xl" data-wf="2">
+                        <span class="wf-dot hidden lg:block absolute top-[5px] left-3 w-3.5 h-3.5 rounded-full bg-hairline border-2 border-stoneBg"></span>
+                        <span class="wf-bg-num font-display font-extrabold text-5xl sm:text-6xl text-ink/[0.06] leading-none select-none block mb-1">03</span>
+                        <div class="font-mono text-[11px] font-bold text-brandRed tracking-wider">STAGE 03</div>
+                        <h3 class="font-display font-bold text-lg text-ink mt-1">Multi-Tech Printing</h3>
+                        <p class="text-xs text-muted leading-relaxed mt-1.5">Rubber, emboss, digital &amp; vinyl branding with heat curing.</p>
+                    </div>
+
+                    <!-- Step 04 -->
+                    <div class="workflow-node text-left relative pt-1 lg:pt-8 pb-4 px-4 lg:px-3 rounded-xl" data-wf="3">
+                        <span class="wf-dot hidden lg:block absolute top-[5px] left-3 w-3.5 h-3.5 rounded-full bg-hairline border-2 border-stoneBg"></span>
+                        <span class="wf-bg-num font-display font-extrabold text-5xl sm:text-6xl text-ink/[0.06] leading-none select-none block mb-1">04</span>
+                        <div class="font-mono text-[11px] font-bold text-brandOrange tracking-wider">STAGE 04</div>
+                        <h3 class="font-display font-bold text-lg text-ink mt-1">Stitching &amp; Tags</h3>
+                        <p class="text-xs text-muted leading-relaxed mt-1.5">Industrial tailoring, woven labels, hang tags &amp; steam press.</p>
+                    </div>
+
+                    <!-- Step 05 -->
+                    <div class="workflow-node text-left relative pt-1 lg:pt-8 pb-4 px-4 lg:px-3 rounded-xl" data-wf="4">
+                        <span class="wf-dot hidden lg:block absolute top-[5px] left-3 w-3.5 h-3.5 rounded-full bg-hairline border-2 border-stoneBg"></span>
+                        <span class="wf-bg-num font-display font-extrabold text-5xl sm:text-6xl text-ink/[0.06] leading-none select-none block mb-1">05</span>
+                        <div class="font-mono text-[11px] font-bold text-ink tracking-wider">STAGE 05</div>
+                        <h3 class="font-display font-bold text-lg text-ink mt-1">QC &amp; Dispatch</h3>
+                        <p class="text-xs text-muted leading-relaxed mt-1.5">Size-ratio sorting, polybagging &amp; pan-India/export dispatch.</p>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Live Production Floor Stage Spotlight (Borderless Editorial Split) -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center pt-8 border-t border-hairline reveal-up">
+                <div class="lg:col-span-5">
+                    <div class="rounded-2xl overflow-hidden aspect-[16/10] bg-canvas relative">
+                        <img id="wf-stage-img"
+                             src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=900&q=85"
+                             onerror="this.src='https://placehold.co/800x500/FFFFFF/111111?text=Stage+01+Design+Studio'"
+                             alt="Production Stage Visual"
+                             class="wf-stage-img w-full h-full object-cover">
+                        <div class="absolute bottom-3 left-3 bg-ink/90 text-white font-mono text-[10px] uppercase tracking-wider px-3 py-1 rounded">
+                            <span id="wf-img-tag">IN-HOUSE VADODARA DESIGN DESK</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-7 space-y-4">
+                    <div class="flex flex-wrap items-center gap-3">
+                        <span id="wf-detail-step" class="font-mono text-xs font-bold text-brandRed uppercase tracking-wider">STAGE 01 // PRE-PRODUCTION</span>
+                        <span class="text-hairline">|</span>
+                        <span id="wf-detail-sla" class="font-mono text-xs text-muted">TURNAROUND: 24–48 HRS PROOF APPROVAL</span>
+                    </div>
+                    <h3 id="wf-detail-title" class="font-display text-2xl sm:text-3xl font-bold text-ink">
+                        Design, Vectorization &amp; Pantone Proofing
+                    </h3>
+                    <p id="wf-detail-desc" class="text-sm sm:text-base text-muted leading-relaxed max-w-2xl">
+                        Our in-house graphic designers convert client logos into production-ready vector separations, calibrate exact Pantone shade matches, and share realistic digital garment or bag mockups before a single meter of fabric is cut.
+                    </p>
+                    <div class="flex flex-wrap items-center gap-6 pt-2 text-xs font-mono">
+                        <div>
+                            <span class="text-muted">QC CHECKPOINT:</span>
+                            <span id="wf-detail-qc" class="text-ink font-semibold ml-1">Client Sign-Off on Digital &amp; Physical Swatch</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 8: DIRECT BULK INQUIRY & VADODARA STUDIO DESK
+         ===================================================================== -->
+    <section id="quote" class="py-20 sm:py-28 bg-canvas">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16">
+
+                <!-- Left Contact & Vadodara Workshop Info -->
+                <div class="lg:col-span-5 space-y-8 reveal-left">
+                    <div class="space-y-3">
+                        <div class="eyebrow-label text-brandRed">06 // DIRECT PRODUCTION DESK</div>
+                        <h2 class="section-heading">
+                            Start Your Custom Bulk Order
+                        </h2>
+                        <p class="section-subtitle">
+                            Share your product category, estimated quantity, and printing preference. Speak directly with proprietor <strong>Prashant M. Soni</strong> for fabric recommendations and factory-direct pricing.
+                        </p>
+                    </div>
+
+                    <div class="space-y-6 pt-4 border-t border-hairline text-sm">
+                        <div>
+                            <div class="font-mono text-[11px] uppercase tracking-wider text-muted">HEAD OFFICE &amp; STUDIO</div>
+                            <p class="font-semibold text-ink mt-1 leading-relaxed">
+                                Pramukh Sai Complex, Near Maharashtra Lodge,<br>
+                                Pratap Road, Raopura, Vadodara – 390001, Gujarat, India
+                            </p>
+                        </div>
+
+                        <div>
+                            <div class="font-mono text-[11px] uppercase tracking-wider text-muted">DIRECT PHONE &amp; WHATSAPP</div>
+                            <a href="tel:+919824324331" class="font-display text-2xl font-bold text-brandRed hover:text-brandRedDark mt-1 inline-block">
+                                +91 98243 24331
+                            </a>
+                        </div>
+
+                        <div>
+                            <div class="font-mono text-[11px] uppercase tracking-wider text-muted">EMAIL DESK</div>
+                            <div class="mt-1 space-y-1 font-medium text-ink">
+                                <a href="mailto:swastikprintery_pmsoni@yahoo.com" class="block hover:text-brandRed">swastikprintery_pmsoni@yahoo.com</a>
+                                <a href="mailto:psoni348@gmail.com" class="block hover:text-brandRed">psoni348@gmail.com</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Clean Borderless-Style Form -->
+                <div class="lg:col-span-7 reveal-right">
+                    <form id="bulk-quote-form" onsubmit="handleFormSubmit(event)" class="bg-stoneBg p-6 sm:p-10 rounded-2xl space-y-6">
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                            <div>
+                                <label for="q-name" class="block font-mono text-[11px] uppercase tracking-wider text-muted mb-2">Your Name *</label>
+                                <input id="q-name" type="text" required placeholder="e.g., Rajesh Patel" class="w-full bg-white border border-hairline focus:border-ink rounded-lg px-4 py-3 text-sm outline-none transition-colors">
+                            </div>
+                            <div>
+                                <label for="q-company" class="block font-mono text-[11px] uppercase tracking-wider text-muted mb-2">Company / Organization</label>
+                                <input id="q-company" type="text" placeholder="e.g., Apex Industries Ltd." class="w-full bg-white border border-hairline focus:border-ink rounded-lg px-4 py-3 text-sm outline-none transition-colors">
+                            </div>
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                            <div>
+                                <label for="q-phone" class="block font-mono text-[11px] uppercase tracking-wider text-muted mb-2">Phone / WhatsApp *</label>
+                                <input id="q-phone" type="tel" required placeholder="+91 98XXX XXXXX" class="w-full bg-white border border-hairline focus:border-ink rounded-lg px-4 py-3 text-sm outline-none transition-colors">
+                            </div>
+                            <div>
+                                <label for="q-category" class="block font-mono text-[11px] uppercase tracking-wider text-muted mb-2">Product Division *</label>
+                                <select id="q-category" class="w-full bg-white border border-hairline focus:border-ink rounded-lg px-4 py-3 text-sm outline-none transition-colors">
+                                    <option value="Apparel & Uniforms">Apparel &amp; Corporate Uniforms</option>
+                                    <option value="Customized Bags">Customized Bags (Laptop / Travel / Jute)</option>
+                                    <option value="Labels, Tags & Napkins">Garment Labels, Tags &amp; Table Napkins</option>
+                                    <option value="Corporate Gift Sets">Executive Corporate Gift Sets</option>
+                                    <option value="Commercial Printing Services">Commercial Printing (Rubber / Emboss / Digital)</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                            <div>
+                                <label for="q-qty" class="block font-mono text-[11px] uppercase tracking-wider text-muted mb-2">Estimated Quantity</label>
+                                <input id="q-qty" type="text" placeholder="e.g., 250 Pieces" class="w-full bg-white border border-hairline focus:border-ink rounded-lg px-4 py-3 text-sm outline-none transition-colors">
+                            </div>
+                            <div>
+                                <label for="q-print" class="block font-mono text-[11px] uppercase tracking-wider text-muted mb-2">Preferred Printing Style</label>
+                                <select id="q-print" class="w-full bg-white border border-hairline focus:border-ink rounded-lg px-4 py-3 text-sm outline-none transition-colors">
+                                    <option value="Recommend Best Option">Recommend Best Option</option>
+                                    <option value="Rubber Printing">High-Density Rubber Printing</option>
+                                    <option value="Emboss Printing">3D Emboss Printing</option>
+                                    <option value="Digital Printing">Full-Color Digital Printing</option>
+                                    <option value="Vinyl Cut Printing">Vinyl Cut Printing</option>
+                                    <option value="Graphics & Commercial Print">Graphics &amp; Commercial Print</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div>
+                            <label for="q-notes" class="block font-mono text-[11px] uppercase tracking-wider text-muted mb-2">Specifications &amp; Delivery Location</label>
+                            <textarea id="q-notes" rows="3" placeholder="Mention fabric preference, logo placement, or target delivery city..." class="w-full bg-white border border-hairline focus:border-ink rounded-lg px-4 py-3 text-sm outline-none transition-colors"></textarea>
+                        </div>
+
+                        <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 pt-2">
+                            <button type="submit" class="flex-1 bg-brandRed hover:bg-brandRedDark text-white font-semibold text-sm py-3.5 px-6 rounded-lg transition-colors">
+                                Submit Bulk Quote Request &rarr;
+                            </button>
+                            <button type="button" onclick="sendWhatsAppQuote()" class="flex-1 bg-ink hover:bg-slate-800 text-white font-semibold text-sm py-3.5 px-6 rounded-lg transition-colors">
+                                Send Directly via WhatsApp
+                            </button>
+                        </div>
+
+                        <!-- Inline Confirmation Banner -->
+                        <div id="quote-feedback" class="hidden p-4 rounded-xl bg-white border border-emerald-200 text-emerald-900 text-sm">
+                            <div class="font-bold">Inquiry Prepared for Swastik Printery</div>
+                            <p id="quote-feedback-text" class="text-xs text-emerald-700 mt-1"></p>
+                        </div>
+                    </form>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================================
+         FOOTER
+         ===================================================================== -->
+    <footer class="bg-ink text-slate-400 py-14 border-t border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-8 pb-10 border-b border-white/10">
+                <div>
+                    <div class="font-display font-extrabold text-xl text-white tracking-tight">
+                        SWASTIK <span class="text-brandRed">PRINTERY</span>
+                    </div>
+                    <p class="text-xs text-slate-400 mt-1.5 max-w-md">
+                        Manufacturers, Suppliers &amp; Exporters of Customized Apparel, Bags, Labels, Corporate Gifts &amp; Commercial Printing Solutions since 1987.
+                    </p>
+                </div>
+                <div class="flex flex-wrap gap-6 font-mono text-xs uppercase tracking-wider">
+                    <a href="#heritage" class="hover:text-white transition-colors">Heritage</a>
+                    <a href="#divisions" class="hover:text-white transition-colors">Divisions</a>
+                    <a href="#printing-studio" class="hover:text-white transition-colors">Print Tech</a>
+                    <a href="#lookbook" class="hover:text-white transition-colors">Samples</a>
+                    <a href="#quote" class="hover:text-white transition-colors">Get Quote</a>
+                </div>
+            </div>
+            <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs font-mono">
+                <span>&copy; 2026 SWASTIK PRINTERY (swastikprintery.com). ALL RIGHTS RESERVED.</span>
+                <span>RAOPURA, VADODARA &bull; GUJARAT, INDIA</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Main Interactive Script -->
+    <script src="js/main.js"></script>
+</body>
+</html>
