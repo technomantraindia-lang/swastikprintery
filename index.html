@@ -142,94 +142,61 @@
     </header>
 
     <!-- =====================================================================
-         SECTION 1: DYNAMIC INTERACTIVE HERO SHOWCASE
+         SECTION 1: FULL-SCREEN VIDEO BACKGROUND HERO BANNER
          ===================================================================== -->
-    <section id="top" class="relative bg-canvas border-b border-hairline overflow-hidden">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-10 pb-14 lg:pt-16 lg:pb-20">
-            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+    <section id="top" class="relative bg-ink text-white border-b border-hairline overflow-hidden min-h-[calc(100svh-98px)] flex items-center">
+        <!-- Full-Screen Background Video -->
+        <video class="absolute inset-0 w-full h-full object-cover"
+               autoplay
+               muted
+               loop
+               playsinline
+               preload="auto"
+               aria-hidden="true">
+            <source src="gemini_generated_video.mp4" type="video/mp4">
+        </video>
 
-                <!-- Left Editorial Copy & Slide Controls -->
-                <div class="lg:col-span-6 space-y-7">
-                    <div id="hero-text-wrapper" class="hero-slide-content space-y-5">
-                        <div id="hero-eyebrow" class="eyebrow-label text-brandRed">
-                            01 / 03 &bull; CORPORATE APPAREL &amp; UNIFORMS
-                        </div>
-                        <h1 id="hero-title" class="hero-heading">
-                            Precision Apparel &amp; Custom Print Manufacturing.
-                        </h1>
-                        <p id="hero-desc" class="section-subtitle max-w-xl">
-                            From combed cotton polo T-shirts and sports jerseys to fleece hoodies and dealer caps—engineered, printed, and dispatched in-house from Vadodara since 1987.
-                        </p>
-                    </div>
+        <!-- High-Contrast Dark Gradient Overlay for Text Readability -->
+        <div class="absolute inset-0 bg-gradient-to-r from-ink/90 via-ink/70 to-ink/45" aria-hidden="true"></div>
+        <div class="absolute inset-0 bg-gradient-to-t from-ink/80 via-transparent to-ink/35" aria-hidden="true"></div>
 
-                    <div class="flex flex-wrap items-center gap-3.5 pt-1">
-                        <a href="#quote" class="bg-brandRed hover:bg-brandRedDark text-white font-semibold text-sm px-6 py-3.5 rounded-lg transition-colors">
-                            Request Factory Quote &rarr;
-                        </a>
-                        <a href="#divisions" class="bg-stoneBg hover:bg-slate-200/80 text-ink font-semibold text-sm px-6 py-3.5 rounded-lg transition-colors">
-                            Explore Divisions
-                        </a>
-                    </div>
+        <!-- Foreground Hero Content -->
+        <div class="relative z-10 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 lg:py-20">
+            <div class="max-w-3xl space-y-6">
+                <div class="eyebrow-label text-brandOrange">
+                    EST. 1987 &bull; VADODARA &bull; IN-HOUSE MANUFACTURING
+                </div>
+                <h1 class="font-display font-extrabold text-4xl sm:text-5xl lg:text-6xl leading-[1.08] tracking-tight text-white">
+                    Precision Apparel &amp; Custom Print <span class="text-brandRed">Manufacturing.</span>
+                </h1>
+                <p class="text-slate-200 text-base sm:text-lg leading-relaxed max-w-2xl">
+                    From combed cotton polo T-shirts, sports jerseys, and fleece hoodies to custom bags, woven labels, and corporate gift kits—engineered, printed, and dispatched under one roof.
+                </p>
 
-                    <!-- Interactive Slide Progress Switcher -->
-                    <div class="pt-6 border-t border-hairline">
-                        <div class="grid grid-cols-3 gap-4">
-                            <button type="button" id="hero-tab-0" onclick="setHeroSlide(0)" class="text-left group focus:outline-none">
-                                <div class="h-1 w-full bg-hairline rounded-full overflow-hidden mb-2">
-                                    <div id="hero-bar-0" class="h-full bg-brandRed transition-all duration-300" style="width: 100%;"></div>
-                                </div>
-                                <span class="font-mono text-[11px] font-bold uppercase tracking-wider text-ink block">01. Apparel</span>
-                            </button>
-                            <button type="button" id="hero-tab-1" onclick="setHeroSlide(1)" class="text-left group focus:outline-none">
-                                <div class="h-1 w-full bg-hairline rounded-full overflow-hidden mb-2">
-                                    <div id="hero-bar-1" class="h-full bg-brandRed transition-all duration-300" style="width: 0%;"></div>
-                                </div>
-                                <span class="font-mono text-[11px] font-bold uppercase tracking-wider text-muted group-hover:text-ink block transition-colors">02. Bags</span>
-                            </button>
-                            <button type="button" id="hero-tab-2" onclick="setHeroSlide(2)" class="text-left group focus:outline-none">
-                                <div class="h-1 w-full bg-hairline rounded-full overflow-hidden mb-2">
-                                    <div id="hero-bar-2" class="h-full bg-brandRed transition-all duration-300" style="width: 0%;"></div>
-                                </div>
-                                <span class="font-mono text-[11px] font-bold uppercase tracking-wider text-muted group-hover:text-ink block transition-colors">03. Print Lab</span>
-                            </button>
-                        </div>
-                    </div>
+                <div class="flex flex-wrap items-center gap-4 pt-2">
+                    <a href="#quote" class="bg-brandRed hover:bg-brandRedDark text-white font-semibold text-sm px-7 py-3.5 rounded-lg transition-colors shadow-lg shadow-brandRed/25">
+                        Request Factory Quote &rarr;
+                    </a>
+                    <a href="#divisions" class="bg-white/10 hover:bg-white/20 backdrop-blur-sm border border-white/20 text-white font-semibold text-sm px-7 py-3.5 rounded-lg transition-colors">
+                        Explore Divisions
+                    </a>
                 </div>
 
-                <!-- Right High-Contrast Visual Stage -->
-                <div class="lg:col-span-6">
-                    <div class="relative rounded-2xl overflow-hidden bg-stoneBg aspect-[4/3] shadow-sm">
-                        <img id="hero-image"
-                             src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=1200&q=85"
-                             onerror="this.src='https://placehold.co/1000x750/F7F5F2/0F172A?text=Swastik+Printery+Production'"
-                             alt="Swastik Printery Custom Manufacturing"
-                             class="hero-img-layer w-full h-full object-cover">
-
-                        <!-- Top-Left High-Contrast Pill -->
-                        <div class="absolute top-4 left-4 bg-ink/90 text-white font-mono text-[10px] font-semibold uppercase tracking-widest px-3.5 py-1.5 rounded-md">
-                            <span id="hero-img-badge">DIVISION 01 &bull; IN-HOUSE STITCHING &amp; PRINT</span>
-                        </div>
-
-                        <!-- Bottom High-Contrast Caption & Arrow Controls -->
-                        <div class="absolute bottom-4 left-4 right-4 bg-ink/95 text-white p-4 rounded-xl flex items-center justify-between gap-4">
-                            <div>
-                                <div class="font-mono text-[10px] text-brandOrange uppercase tracking-wider">FEATURED PRODUCTION LINE</div>
-                                <div id="hero-img-caption" class="font-display font-bold text-sm sm:text-base text-white mt-0.5">
-                                    Custom Polo T-Shirts, Event Jerseys &amp; Promotional Caps
-                                </div>
-                            </div>
-                            <div class="flex items-center gap-2 shrink-0">
-                                <button type="button" onclick="prevHeroSlide()" aria-label="Previous Slide" class="w-9 h-9 rounded-lg bg-white/10 hover:bg-brandRed text-white flex items-center justify-center transition-colors">
-                                    &larr;
-                                </button>
-                                <button type="button" onclick="nextHeroSlide()" aria-label="Next Slide" class="w-9 h-9 rounded-lg bg-white/10 hover:bg-brandRed text-white flex items-center justify-center transition-colors">
-                                    &rarr;
-                                </button>
-                            </div>
-                        </div>
+                <!-- Quick Capability Strip -->
+                <div class="pt-6 border-t border-white/15 grid grid-cols-3 gap-6 max-w-xl">
+                    <div>
+                        <div class="font-display font-extrabold text-2xl sm:text-3xl text-white">1987</div>
+                        <div class="font-mono text-[10px] uppercase tracking-wider text-slate-300 mt-0.5">Established</div>
+                    </div>
+                    <div>
+                        <div class="font-display font-extrabold text-2xl sm:text-3xl text-brandOrange">100%</div>
+                        <div class="font-mono text-[10px] uppercase tracking-wider text-slate-300 mt-0.5">In-House Floor</div>
+                    </div>
+                    <div>
+                        <div class="font-display font-extrabold text-2xl sm:text-3xl text-white">5+</div>
+                        <div class="font-mono text-[10px] uppercase tracking-wider text-slate-300 mt-0.5">Print Techs</div>
                     </div>
                 </div>
-
             </div>
         </div>
     </section>
@@ -497,89 +464,337 @@
     </section>
 
     <!-- =====================================================================
-         SECTION 5: DARK EDITORIAL PRINTING TECHNOLOGIES LAB
+         SECTION 5: WHY CHOOSE SWASTIK PRINTERY (EDITORIAL FEATURE SPLIT)
          ===================================================================== -->
-    <section id="printing-studio" class="py-20 sm:py-28 bg-ink text-white border-b border-white/10">
+    <section id="why-us" class="py-20 sm:py-28 bg-canvas text-ink border-b border-hairline">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+
+                <!-- Left Content & 2x2 Feature Cards -->
+                <div class="lg:col-span-6 space-y-6 reveal-left">
+                    <div class="space-y-3">
+                        <div class="eyebrow-label text-brandRed">WHY CHOOSE SWASTIK PRINTERY</div>
+                        <h2 class="section-heading">
+                            Empowering Brands with Custom Craft &amp; In-House Scale
+                        </h2>
+                        <p class="section-subtitle">
+                            At Swastik Printery, we go beyond standard printing to deliver dependable quality, consistent color accuracy, and lasting brand impact. Equipped with five in-house surface printing technologies and dedicated garment &amp; bag stitching lines in Vadodara, we handle high-volume corporate and export orders with precision.
+                        </p>
+                    </div>
+
+                    <!-- 2x2 Theme-Matched Feature Grid -->
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
+
+                        <!-- Card 1: Proven Reliability -->
+                        <div class="bg-stoneBg hover:bg-white border border-hairline rounded-2xl p-5 sm:p-6 space-y-3 transition-colors">
+                            <div class="flex items-center gap-1.5 text-brandOrange" aria-label="5 out of 5 stars">
+                                <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.957a1 1 0 00.95.69h4.162c.969 0 1.371 1.24.588 1.81l-3.368 2.448a1 1 0 00-.364 1.118l1.287 3.957c.3.921-.755 1.688-1.54 1.118l-3.368-2.448a1 1 0 00-1.175 0l-3.368 2.448c-.784.57-1.838-.197-1.539-1.118l1.287-3.957a1 1 0 00-.364-1.118L2.07 9.384c-.783-.57-.38-1.81.588-1.81h4.162a1 1 0 00.95-.69l1.279-3.957z"/></svg>
+                                <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.957a1 1 0 00.95.69h4.162c.969 0 1.371 1.24.588 1.81l-3.368 2.448a1 1 0 00-.364 1.118l1.287 3.957c.3.921-.755 1.688-1.54 1.118l-3.368-2.448a1 1 0 00-1.175 0l-3.368 2.448c-.784.57-1.838-.197-1.539-1.118l1.287-3.957a1 1 0 00-.364-1.118L2.07 9.384c-.783-.57-.38-1.81.588-1.81h4.162a1 1 0 00.95-.69l1.279-3.957z"/></svg>
+                                <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.957a1 1 0 00.95.69h4.162c.969 0 1.371 1.24.588 1.81l-3.368 2.448a1 1 0 00-.364 1.118l1.287 3.957c.3.921-.755 1.688-1.54 1.118l-3.368-2.448a1 1 0 00-1.175 0l-3.368 2.448c-.784.57-1.838-.197-1.539-1.118l1.287-3.957a1 1 0 00-.364-1.118L2.07 9.384c-.783-.57-.38-1.81.588-1.81h4.162a1 1 0 00.95-.69l1.279-3.957z"/></svg>
+                                <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.957a1 1 0 00.95.69h4.162c.969 0 1.371 1.24.588 1.81l-3.368 2.448a1 1 0 00-.364 1.118l1.287 3.957c.3.921-.755 1.688-1.54 1.118l-3.368-2.448a1 1 0 00-1.175 0l-3.368 2.448c-.784.57-1.838-.197-1.539-1.118l1.287-3.957a1 1 0 00-.364-1.118L2.07 9.384c-.783-.57-.38-1.81.588-1.81h4.162a1 1 0 00.95-.69l1.279-3.957z"/></svg>
+                                <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.957a1 1 0 00.95.69h4.162c.969 0 1.371 1.24.588 1.81l-3.368 2.448a1 1 0 00-.364 1.118l1.287 3.957c.3.921-.755 1.688-1.54 1.118l-3.368-2.448a1 1 0 00-1.175 0l-3.368 2.448c-.784.57-1.838-.197-1.539-1.118l1.287-3.957a1 1 0 00-.364-1.118L2.07 9.384c-.783-.57-.38-1.81.588-1.81h4.162a1 1 0 00.95-.69l1.279-3.957z"/></svg>
+                            </div>
+                            <h3 class="font-display font-bold text-base sm:text-lg text-ink">Proven Reliability</h3>
+                            <p class="text-xs sm:text-[13px] text-muted leading-relaxed">
+                                Consistent, on-time delivery backed by 100% in-house production and rigorous quality control since 1987.
+                            </p>
+                        </div>
+
+                        <!-- Card 2: High-Impact Branding -->
+                        <div class="bg-stoneBg hover:bg-white border border-hairline rounded-2xl p-5 sm:p-6 space-y-3 transition-colors">
+                            <div class="w-10 h-10 rounded-xl bg-brandRed text-white flex items-center justify-center">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M6 9V2h12v7M6 18H4a2 2 0 01-2-2v-5a2 2 0 012-2h16a2 2 0 012 2v5a2 2 0 01-2 2h-2M6 14h12v8H6v-8z"/>
+                                </svg>
+                            </div>
+                            <h3 class="font-display font-bold text-base sm:text-lg text-ink">High-Impact Branding</h3>
+                            <p class="text-xs sm:text-[13px] text-muted leading-relaxed">
+                                Apparel, bags, and gift kits that stand out with crisp visuals, Pantone precision, and wash-fast durability.
+                            </p>
+                        </div>
+
+                        <!-- Card 3: Pan-India & Export Reach -->
+                        <div class="bg-stoneBg hover:bg-white border border-hairline rounded-2xl p-5 sm:p-6 space-y-3 transition-colors">
+                            <div class="w-10 h-10 rounded-xl bg-brandOrange text-white flex items-center justify-center">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                    <circle cx="12" cy="12" r="9"/>
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M3.6 9h16.8M3.6 15h16.8M12 3a14.5 14.5 0 010 18M12 3a14.5 14.5 0 000 18"/>
+                                </svg>
+                            </div>
+                            <h3 class="font-display font-bold text-base sm:text-lg text-ink">Pan-India &amp; Export Reach</h3>
+                            <p class="text-xs sm:text-[13px] text-muted leading-relaxed">
+                                Serving corporate teams and international buyers with reliable export-grade packaging and timely dispatch.
+                            </p>
+                        </div>
+
+                        <!-- Card 4: Multi-Tech Print Lab -->
+                        <div class="bg-stoneBg hover:bg-white border border-hairline rounded-2xl p-5 sm:p-6 space-y-3 transition-colors">
+                            <div class="w-10 h-10 rounded-xl bg-ink text-white flex items-center justify-center">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M13 2L4 14h7l-1 8 9-12h-7l1-8z"/>
+                                </svg>
+                            </div>
+                            <h3 class="font-display font-bold text-base sm:text-lg text-ink">Multi-Tech Print Lab</h3>
+                            <p class="text-xs sm:text-[13px] text-muted leading-relaxed">
+                                In-house rubber, 3D emboss, full-color digital, and vinyl cut printing under one roof for bulk consistency.
+                            </p>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- Right Facility / Production Floor Visual -->
+                <div class="lg:col-span-6 reveal-right">
+                    <div class="rounded-3xl overflow-hidden bg-stoneBg border border-hairline aspect-[4/3] lg:aspect-[16/13] shadow-sm editorial-zoom">
+                        <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=1200&q=85"
+                             onerror="this.src='https://placehold.co/1000x800/F7F5F2/0F172A?text=Swastik+Printery+Facility'"
+                             alt="Swastik Printery Vadodara In-House Production Facility"
+                             class="w-full h-full object-cover">
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 6: EXPANDING HORIZONTAL PRINTING TECHNOLOGIES LAB
+         ===================================================================== -->
+    <section id="printing-studio" class="py-20 sm:py-28 bg-stoneBg text-ink border-b border-hairline">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
 
-            <div class="max-w-2xl space-y-3 mb-14 reveal-up">
-                <div class="eyebrow-label text-brandOrange">03 // IN-HOUSE COMMERCIAL PRINT LAB</div>
-                <h2 class="font-display font-extrabold text-3xl sm:text-4xl lg:text-[2.75rem] leading-[1.16] tracking-tight text-white">
-                    Five Specialized Surface Printing Technologies
+            <!-- Centered Editorial Header -->
+            <div class="max-w-2xl mx-auto text-center space-y-4 mb-14 reveal-up">
+                <div class="inline-flex items-center justify-center gap-3 font-mono text-xs font-bold uppercase tracking-[0.18em] text-muted">
+                    <span class="w-6 h-[1px] bg-muted/50" aria-hidden="true"></span>
+                    <span>IN-HOUSE COMMERCIAL PRINT LAB</span>
+                    <span class="w-6 h-[1px] bg-muted/50" aria-hidden="true"></span>
+                </div>
+                <h2 class="font-display font-extrabold text-3xl sm:text-4xl lg:text-[2.85rem] leading-[1.12] tracking-tight text-ink">
+                    The garment changes. <span class="text-brandRed italic font-bold">The print standard doesn't.</span>
                 </h2>
-                <p class="text-slate-400 text-sm sm:text-base leading-relaxed">
-                    Select a printing method to inspect compatible fabrics, durability ratings, and commercial batch specifications.
+                <p class="text-muted text-sm sm:text-base leading-relaxed">
+                    Five specialized surface printing technologies in-house—engineered for wash-fast durability, Pantone accuracy, and commercial batch scale.
                 </p>
             </div>
 
-            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+            <!-- Horizontal Expanding Blade Accordion -->
+            <div id="print-blades-container" class="flex flex-col lg:flex-row gap-3.5 reveal-up">
 
-                <!-- Left Interactive Print Process Selector -->
-                <div class="lg:col-span-5 space-y-3 reveal-left">
-                    <button type="button" id="ptech-0" onclick="selectPrintTech(0)" class="w-full text-left p-5 rounded-xl bg-white/10 border-l-4 border-brandRed transition-all">
-                        <div class="font-mono text-[10px] text-brandOrange uppercase tracking-widest">01 // ELASTOMERIC INK</div>
-                        <span class="font-display font-bold text-lg text-white block mt-1">High-Density Rubber Printing</span>
-                    </button>
+                <!-- Blade 01: Rubber Printing (Default Active) -->
+                <div id="ptech-0"
+                     class="print-blade is-active"
+                     role="button"
+                     tabindex="0"
+                     aria-expanded="true"
+                     onmouseenter="selectPrintTech(0)"
+                     onclick="selectPrintTech(0)"
+                     onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();selectPrintTech(0);}">
+                    <div class="print-blade-accent bg-brandRed"></div>
 
-                    <button type="button" id="ptech-1" onclick="selectPrintTech(1)" class="w-full text-left p-5 rounded-xl bg-white/[0.03] hover:bg-white/[0.07] border-l-4 border-transparent transition-all">
-                        <div class="font-mono text-[10px] text-slate-400 uppercase tracking-widest">02 // DIMENSIONAL RELIEF</div>
-                        <span class="font-display font-bold text-lg text-slate-200 block mt-1">3D Emboss &amp; Puff Printing</span>
-                    </button>
+                    <!-- Collapsed Vertical Label -->
+                    <div class="print-blade-collapsed">
+                        <span class="print-blade-vertical-title font-display font-bold text-lg text-ink">
+                            Rubber Printing
+                        </span>
+                        <span class="font-mono text-[11px] font-bold text-brandRed lg:mt-4">01</span>
+                    </div>
 
-                    <button type="button" id="ptech-2" onclick="selectPrintTech(2)" class="w-full text-left p-5 rounded-xl bg-white/[0.03] hover:bg-white/[0.07] border-l-4 border-transparent transition-all">
-                        <div class="font-mono text-[10px] text-slate-400 uppercase tracking-widest">03 // FULL-SPECTRUM CMYK</div>
-                        <span class="font-display font-bold text-lg text-slate-200 block mt-1">Full-Color Digital Printing</span>
-                    </button>
-
-                    <button type="button" id="ptech-3" onclick="selectPrintTech(3)" class="w-full text-left p-5 rounded-xl bg-white/[0.03] hover:bg-white/[0.07] border-l-4 border-transparent transition-all">
-                        <div class="font-mono text-[10px] text-slate-400 uppercase tracking-widest">04 // THERMAL PLOTTER FILM</div>
-                        <span class="font-display font-bold text-lg text-slate-200 block mt-1">Precision Vinyl Cut Printing</span>
-                    </button>
-
-                    <button type="button" id="ptech-4" onclick="selectPrintTech(4)" class="w-full text-left p-5 rounded-xl bg-white/[0.03] hover:bg-white/[0.07] border-l-4 border-transparent transition-all">
-                        <div class="font-mono text-[10px] text-slate-400 uppercase tracking-widest">05 // PRE-PRESS &amp; LABELS</div>
-                        <span class="font-display font-bold text-lg text-slate-200 block mt-1">Graphics &amp; Commercial Pre-Press</span>
-                    </button>
+                    <!-- Expanded Photo + Specs Card -->
+                    <div class="print-blade-expanded">
+                        <img src="https://images.unsplash.com/photo-1562157873-818bc0726f68?auto=format&fit=crop&w=1100&q=85"
+                             onerror="this.src='https://placehold.co/1000x700/0F172A/FFFFFF?text=High-Density+Rubber+Printing'"
+                             alt="High-Density Rubber Printing"
+                             class="w-full h-full object-cover">
+                        <div class="absolute inset-0 bg-gradient-to-t from-ink/95 via-ink/55 to-ink/15"></div>
+                        <div class="absolute bottom-0 left-0 right-0 p-6 sm:p-8 text-white space-y-3">
+                            <div class="font-mono text-[10px] font-bold uppercase tracking-[0.16em] text-brandOrange">
+                                01 // ELASTOMERIC INK SYSTEM
+                            </div>
+                            <h3 class="font-display font-extrabold text-2xl sm:text-3xl leading-tight">
+                                High-Density Rubber Printing
+                            </h3>
+                            <p class="text-xs sm:text-sm text-slate-200 leading-relaxed max-w-md">
+                                Combed Cotton, Fleece &amp; Pique Polos &bull; 80+ Industrial Wash Cycles (Crack-Free) &bull; 50 to 50,000+ Units.
+                            </p>
+                            <a href="#quote" onclick="event.stopPropagation(); presetQuote('Commercial Printing Services');" class="inline-flex items-center gap-1.5 font-mono text-[11px] font-bold uppercase tracking-wider text-amber-300 hover:text-white pt-1 transition-colors">
+                                REQUEST THIS FINISH &rarr;
+                            </a>
+                        </div>
+                    </div>
                 </div>
 
-                <!-- Right Live Technical Spec & Visual Showcase -->
-                <div class="lg:col-span-7 reveal-right">
-                    <div class="rounded-2xl overflow-hidden bg-slate-900 border border-white/10">
-                        <div class="relative aspect-[16/10] overflow-hidden">
-                            <img id="ptech-img"
-                                 src="https://images.unsplash.com/photo-1562157873-818bc0726f68?auto=format&fit=crop&w=1100&q=85"
-                                 onerror="this.src='https://placehold.co/1000x625/0F172A/FFFFFF?text=Print+Technology+Preview'"
-                                 alt="Printing Technology Preview"
-                                 class="w-full h-full object-cover">
-                            <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/35 to-transparent"></div>
-                            <div class="absolute bottom-5 left-6 right-6">
-                                <div id="ptech-badge" class="font-mono text-[11px] font-bold text-brandOrange uppercase tracking-widest">
-                                    PROCESS 01 // ELASTOMERIC INK SYSTEM
-                                </div>
-                                <h3 id="ptech-title" class="font-display font-bold text-2xl sm:text-3xl text-white mt-1">
-                                    High-Density Rubber Printing
-                                </h3>
-                            </div>
-                        </div>
+                <!-- Blade 02: 3D Emboss & Puff Printing -->
+                <div id="ptech-1"
+                     class="print-blade"
+                     role="button"
+                     tabindex="0"
+                     aria-expanded="false"
+                     onmouseenter="selectPrintTech(1)"
+                     onclick="selectPrintTech(1)"
+                     onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();selectPrintTech(1);}">
+                    <div class="print-blade-accent bg-brandOrange"></div>
 
-                        <div class="p-6 sm:p-8 grid grid-cols-1 sm:grid-cols-3 gap-6 bg-slate-950">
-                            <div>
-                                <div class="font-mono text-[10px] uppercase tracking-wider text-slate-400">COMPATIBLE SUBSTRATES</div>
-                                <div id="ptech-substrates" class="text-sm font-semibold text-white mt-1">Combed Cotton, Fleece, Pique Polos</div>
+                    <div class="print-blade-collapsed">
+                        <span class="print-blade-vertical-title font-display font-bold text-lg text-ink">
+                            3D Emboss &amp; Puff
+                        </span>
+                        <span class="font-mono text-[11px] font-bold text-brandOrange lg:mt-4">02</span>
+                    </div>
+
+                    <div class="print-blade-expanded">
+                        <img src="https://images.unsplash.com/photo-1503694978374-8a2fa686963a?auto=format&fit=crop&w=1100&q=85"
+                             onerror="this.src='https://placehold.co/1000x700/0F172A/FFFFFF?text=3D+Emboss+Printing'"
+                             alt="3D Emboss and Puff Printing"
+                             class="w-full h-full object-cover">
+                        <div class="absolute inset-0 bg-gradient-to-t from-ink/95 via-ink/55 to-ink/15"></div>
+                        <div class="absolute bottom-0 left-0 right-0 p-6 sm:p-8 text-white space-y-3">
+                            <div class="font-mono text-[10px] font-bold uppercase tracking-[0.16em] text-brandOrange">
+                                02 // DIMENSIONAL RELIEF
                             </div>
-                            <div>
-                                <div class="font-mono text-[10px] uppercase tracking-wider text-slate-400">WASH &amp; WEAR RATING</div>
-                                <div id="ptech-durability" class="text-sm font-semibold text-white mt-1">80+ Industrial Wash Cycles (Crack-Free)</div>
+                            <h3 class="font-display font-extrabold text-2xl sm:text-3xl leading-tight">
+                                3D Emboss &amp; Puff Printing
+                            </h3>
+                            <p class="text-xs sm:text-sm text-slate-200 leading-relaxed max-w-md">
+                                Heavy Fleece Hoodies, Sweatshirts &amp; Hang Tags &bull; Permanent Molded Depth &amp; Texture &bull; 100 to 25,000+ Units.
+                            </p>
+                            <a href="#quote" onclick="event.stopPropagation(); presetQuote('Commercial Printing Services');" class="inline-flex items-center gap-1.5 font-mono text-[11px] font-bold uppercase tracking-wider text-amber-300 hover:text-white pt-1 transition-colors">
+                                REQUEST THIS FINISH &rarr;
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Blade 03: Full-Color Digital Printing -->
+                <div id="ptech-2"
+                     class="print-blade"
+                     role="button"
+                     tabindex="0"
+                     aria-expanded="false"
+                     onmouseenter="selectPrintTech(2)"
+                     onclick="selectPrintTech(2)"
+                     onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();selectPrintTech(2);}">
+                    <div class="print-blade-accent bg-ink"></div>
+
+                    <div class="print-blade-collapsed">
+                        <span class="print-blade-vertical-title font-display font-bold text-lg text-ink">
+                            Digital Printing
+                        </span>
+                        <span class="font-mono text-[11px] font-bold text-ink lg:mt-4">03</span>
+                    </div>
+
+                    <div class="print-blade-expanded">
+                        <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=1100&q=85"
+                             onerror="this.src='https://placehold.co/1000x700/0F172A/FFFFFF?text=Digital+Printing'"
+                             alt="Full-Color Digital Printing"
+                             class="w-full h-full object-cover">
+                        <div class="absolute inset-0 bg-gradient-to-t from-ink/95 via-ink/55 to-ink/15"></div>
+                        <div class="absolute bottom-0 left-0 right-0 p-6 sm:p-8 text-white space-y-3">
+                            <div class="font-mono text-[10px] font-bold uppercase tracking-[0.16em] text-brandOrange">
+                                03 // FULL-SPECTRUM CMYK + WHITE
                             </div>
-                            <div>
-                                <div class="font-mono text-[10px] uppercase tracking-wider text-slate-400">BATCH CAPACITY</div>
-                                <div id="ptech-moq" class="text-sm font-semibold text-white mt-1">50 to 50,000+ Units</div>
+                            <h3 class="font-display font-extrabold text-2xl sm:text-3xl leading-tight">
+                                Full-Color Digital Printing
+                            </h3>
+                            <p class="text-xs sm:text-sm text-slate-200 leading-relaxed max-w-md">
+                                Cotton Tees, Dry-Fit Jerseys, Caps &amp; Tote Bags &bull; High-Definition Gradient &amp; Fine Detail &bull; 25 to 10,000+ Units.
+                            </p>
+                            <a href="#quote" onclick="event.stopPropagation(); presetQuote('Commercial Printing Services');" class="inline-flex items-center gap-1.5 font-mono text-[11px] font-bold uppercase tracking-wider text-amber-300 hover:text-white pt-1 transition-colors">
+                                REQUEST THIS FINISH &rarr;
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Blade 04: Precision Vinyl Cut Printing -->
+                <div id="ptech-3"
+                     class="print-blade"
+                     role="button"
+                     tabindex="0"
+                     aria-expanded="false"
+                     onmouseenter="selectPrintTech(3)"
+                     onclick="selectPrintTech(3)"
+                     onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();selectPrintTech(3);}">
+                    <div class="print-blade-accent bg-brandRedDark"></div>
+
+                    <div class="print-blade-collapsed">
+                        <span class="print-blade-vertical-title font-display font-bold text-lg text-ink">
+                            Vinyl Cut Print
+                        </span>
+                        <span class="font-mono text-[11px] font-bold text-brandRedDark lg:mt-4">04</span>
+                    </div>
+
+                    <div class="print-blade-expanded">
+                        <img src="https://images.unsplash.com/photo-1588850561407-ed78c282e89b?auto=format&fit=crop&w=1100&q=85"
+                             onerror="this.src='https://placehold.co/1000x700/0F172A/FFFFFF?text=Vinyl+Cut+Printing'"
+                             alt="Precision Vinyl Cut Printing"
+                             class="w-full h-full object-cover">
+                        <div class="absolute inset-0 bg-gradient-to-t from-ink/95 via-ink/55 to-ink/15"></div>
+                        <div class="absolute bottom-0 left-0 right-0 p-6 sm:p-8 text-white space-y-3">
+                            <div class="font-mono text-[10px] font-bold uppercase tracking-[0.16em] text-brandOrange">
+                                04 // THERMAL PLOTTER FILM
                             </div>
+                            <h3 class="font-display font-extrabold text-2xl sm:text-3xl leading-tight">
+                                Precision Vinyl Cut Printing
+                            </h3>
+                            <p class="text-xs sm:text-sm text-slate-200 leading-relaxed max-w-md">
+                                Sports Jerseys, Track Wear, Caps &amp; Nylon Bags &bull; Crisp Edges &amp; Individual Name/Numbering &bull; 20 to 15,000+ Units.
+                            </p>
+                            <a href="#quote" onclick="event.stopPropagation(); presetQuote('Commercial Printing Services');" class="inline-flex items-center gap-1.5 font-mono text-[11px] font-bold uppercase tracking-wider text-amber-300 hover:text-white pt-1 transition-colors">
+                                REQUEST THIS FINISH &rarr;
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Blade 05: Graphics & Commercial Pre-Press -->
+                <div id="ptech-4"
+                     class="print-blade"
+                     role="button"
+                     tabindex="0"
+                     aria-expanded="false"
+                     onmouseenter="selectPrintTech(4)"
+                     onclick="selectPrintTech(4)"
+                     onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();selectPrintTech(4);}">
+                    <div class="print-blade-accent bg-amber-600"></div>
+
+                    <div class="print-blade-collapsed">
+                        <span class="print-blade-vertical-title font-display font-bold text-lg text-ink">
+                            Pre-Press &amp; Labels
+                        </span>
+                        <span class="font-mono text-[11px] font-bold text-amber-700 lg:mt-4">05</span>
+                    </div>
+
+                    <div class="print-blade-expanded">
+                        <img src="https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da?auto=format&fit=crop&w=1100&q=85"
+                             onerror="this.src='https://placehold.co/1000x700/0F172A/FFFFFF?text=Commercial+Pre-Press'"
+                             alt="Graphics and Commercial Pre-Press"
+                             class="w-full h-full object-cover">
+                        <div class="absolute inset-0 bg-gradient-to-t from-ink/95 via-ink/55 to-ink/15"></div>
+                        <div class="absolute bottom-0 left-0 right-0 p-6 sm:p-8 text-white space-y-3">
+                            <div class="font-mono text-[10px] font-bold uppercase tracking-[0.16em] text-brandOrange">
+                                05 // STUDIO PRE-PRESS &amp; COLOR PROOFING
+                            </div>
+                            <h3 class="font-display font-extrabold text-2xl sm:text-3xl leading-tight">
+                                Graphics &amp; Commercial Pre-Press
+                            </h3>
+                            <p class="text-xs sm:text-sm text-slate-200 leading-relaxed max-w-md">
+                                Garment Labels, Corporate Stationery &amp; Packaging &bull; Pantone-Calibrated Color Consistency &bull; Custom Commercial Runs.
+                            </p>
+                            <a href="#quote" onclick="event.stopPropagation(); presetQuote('Commercial Printing Services');" class="inline-flex items-center gap-1.5 font-mono text-[11px] font-bold uppercase tracking-wider text-amber-300 hover:text-white pt-1 transition-colors">
+                                REQUEST THIS FINISH &rarr;
+                            </a>
                         </div>
                     </div>
                 </div>
 
             </div>
+
+            <!-- Bottom Interaction Hint -->
+            <div class="mt-4 font-mono text-[11px] uppercase tracking-[0.16em] text-muted">
+                HOVER OR CLICK A TECHNOLOGY TO OPEN IT
+            </div>
+
         </div>
     </section>
 
@@ -778,7 +993,127 @@
     </section>
 
     <!-- =====================================================================
-         SECTION 8: DIRECT BULK INQUIRY & VADODARA STUDIO DESK
+         SECTION 9: OUR CLIENTELE (LOGO CAROUSEL WITH EDGE FADE)
+         ===================================================================== -->
+    <section id="clientele" class="py-20 sm:py-24 bg-stoneBg border-b border-hairline overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+            <!-- Centered Header -->
+            <div class="max-w-2xl mx-auto text-center space-y-4 mb-12 reveal-up">
+                <div class="inline-flex items-center justify-center gap-3 font-mono text-xs font-bold uppercase tracking-[0.18em] text-muted">
+                    <span class="w-6 h-[1px] bg-muted/50" aria-hidden="true"></span>
+                    <span>OUR CLIENTELE</span>
+                    <span class="w-6 h-[1px] bg-muted/50" aria-hidden="true"></span>
+                </div>
+                <h2 class="font-display font-extrabold text-3xl sm:text-4xl lg:text-[2.85rem] leading-[1.12] tracking-tight text-ink">
+                    Trusted across sectors <span class="text-brandRed italic font-bold">and borders.</span>
+                </h2>
+            </div>
+
+            <!-- Horizontal Logo Cards Track with Left/Right Fade Masks -->
+            <div class="relative overflow-hidden py-2 reveal-up">
+                <div class="pointer-events-none absolute inset-y-0 left-0 w-16 sm:w-28 bg-gradient-to-r from-stoneBg to-transparent z-10" aria-hidden="true"></div>
+                <div class="pointer-events-none absolute inset-y-0 right-0 w-16 sm:w-28 bg-gradient-to-l from-stoneBg to-transparent z-10" aria-hidden="true"></div>
+
+                <div class="animate-marquee items-center gap-5 sm:gap-6">
+                    <!-- Client 1: Bank of Baroda -->
+                    <div class="bg-white rounded-xl border border-hairline shadow-sm w-56 sm:w-64 h-28 flex flex-col items-center justify-center px-6 shrink-0">
+                        <div class="flex items-center gap-2.5">
+                            <span class="w-7 h-7 rounded-md bg-brandOrange/15 text-brandOrange font-display font-extrabold text-sm flex items-center justify-center">B</span>
+                            <span class="font-display font-extrabold text-base tracking-tight text-ink">BANK OF BARODA</span>
+                        </div>
+                        <span class="font-mono text-[10px] uppercase tracking-wider text-muted mt-1.5">Banking &amp; Institutional</span>
+                    </div>
+
+                    <!-- Client 2: Gujarat Tourism -->
+                    <div class="bg-white rounded-xl border border-hairline shadow-sm w-56 sm:w-64 h-28 flex flex-col items-center justify-center px-6 shrink-0">
+                        <div class="flex items-center gap-2.5">
+                            <span class="w-7 h-7 rounded-md bg-brandRed/10 text-brandRed font-display font-extrabold text-sm flex items-center justify-center">G</span>
+                            <span class="font-display font-extrabold text-base tracking-tight text-ink">GUJARAT TOURISM</span>
+                        </div>
+                        <span class="font-mono text-[10px] uppercase tracking-wider text-muted mt-1.5">State Events &amp; Apparel</span>
+                    </div>
+
+                    <!-- Client 3: Adani Wilmar -->
+                    <div class="bg-white rounded-xl border border-hairline shadow-sm w-56 sm:w-64 h-28 flex flex-col items-center justify-center px-6 shrink-0">
+                        <div class="flex items-center gap-2.5">
+                            <span class="w-7 h-7 rounded-md bg-ink/10 text-ink font-display font-extrabold text-sm flex items-center justify-center">A</span>
+                            <span class="font-display font-extrabold text-base tracking-tight text-ink">ADANI WILMAR</span>
+                        </div>
+                        <span class="font-mono text-[10px] uppercase tracking-wider text-muted mt-1.5">FMCG &amp; Dealer Kits</span>
+                    </div>
+
+                    <!-- Client 4: Bombardier -->
+                    <div class="bg-white rounded-xl border border-hairline shadow-sm w-56 sm:w-64 h-28 flex flex-col items-center justify-center px-6 shrink-0">
+                        <div class="flex items-center gap-2.5">
+                            <span class="w-7 h-7 rounded-md bg-brandRed/10 text-brandRed font-display font-extrabold text-sm flex items-center justify-center">B</span>
+                            <span class="font-display font-extrabold text-base tracking-tight text-ink">BOMBARDIER</span>
+                        </div>
+                        <span class="font-mono text-[10px] uppercase tracking-wider text-muted mt-1.5">Industrial &amp; Uniforms</span>
+                    </div>
+
+                    <!-- Client 5: HCG Healthcare -->
+                    <div class="bg-white rounded-xl border border-hairline shadow-sm w-56 sm:w-64 h-28 flex flex-col items-center justify-center px-6 shrink-0">
+                        <div class="flex items-center gap-2.5">
+                            <span class="w-7 h-7 rounded-md bg-brandOrange/15 text-brandOrange font-display font-extrabold text-sm flex items-center justify-center">H</span>
+                            <span class="font-display font-extrabold text-base tracking-tight text-ink">HCG HEALTHCARE</span>
+                        </div>
+                        <span class="font-mono text-[10px] uppercase tracking-wider text-muted mt-1.5">Medical &amp; Staff Wear</span>
+                    </div>
+
+                    <!-- Seamless Duplicate Track -->
+                    <div class="bg-white rounded-xl border border-hairline shadow-sm w-56 sm:w-64 h-28 flex flex-col items-center justify-center px-6 shrink-0">
+                        <div class="flex items-center gap-2.5">
+                            <span class="w-7 h-7 rounded-md bg-brandOrange/15 text-brandOrange font-display font-extrabold text-sm flex items-center justify-center">B</span>
+                            <span class="font-display font-extrabold text-base tracking-tight text-ink">BANK OF BARODA</span>
+                        </div>
+                        <span class="font-mono text-[10px] uppercase tracking-wider text-muted mt-1.5">Banking &amp; Institutional</span>
+                    </div>
+
+                    <div class="bg-white rounded-xl border border-hairline shadow-sm w-56 sm:w-64 h-28 flex flex-col items-center justify-center px-6 shrink-0">
+                        <div class="flex items-center gap-2.5">
+                            <span class="w-7 h-7 rounded-md bg-brandRed/10 text-brandRed font-display font-extrabold text-sm flex items-center justify-center">G</span>
+                            <span class="font-display font-extrabold text-base tracking-tight text-ink">GUJARAT TOURISM</span>
+                        </div>
+                        <span class="font-mono text-[10px] uppercase tracking-wider text-muted mt-1.5">State Events &amp; Apparel</span>
+                    </div>
+
+                    <div class="bg-white rounded-xl border border-hairline shadow-sm w-56 sm:w-64 h-28 flex flex-col items-center justify-center px-6 shrink-0">
+                        <div class="flex items-center gap-2.5">
+                            <span class="w-7 h-7 rounded-md bg-ink/10 text-ink font-display font-extrabold text-sm flex items-center justify-center">A</span>
+                            <span class="font-display font-extrabold text-base tracking-tight text-ink">ADANI WILMAR</span>
+                        </div>
+                        <span class="font-mono text-[10px] uppercase tracking-wider text-muted mt-1.5">FMCG &amp; Dealer Kits</span>
+                    </div>
+
+                    <div class="bg-white rounded-xl border border-hairline shadow-sm w-56 sm:w-64 h-28 flex flex-col items-center justify-center px-6 shrink-0">
+                        <div class="flex items-center gap-2.5">
+                            <span class="w-7 h-7 rounded-md bg-brandRed/10 text-brandRed font-display font-extrabold text-sm flex items-center justify-center">B</span>
+                            <span class="font-display font-extrabold text-base tracking-tight text-ink">BOMBARDIER</span>
+                        </div>
+                        <span class="font-mono text-[10px] uppercase tracking-wider text-muted mt-1.5">Industrial &amp; Uniforms</span>
+                    </div>
+
+                    <div class="bg-white rounded-xl border border-hairline shadow-sm w-56 sm:w-64 h-28 flex flex-col items-center justify-center px-6 shrink-0">
+                        <div class="flex items-center gap-2.5">
+                            <span class="w-7 h-7 rounded-md bg-brandOrange/15 text-brandOrange font-display font-extrabold text-sm flex items-center justify-center">H</span>
+                            <span class="font-display font-extrabold text-base tracking-tight text-ink">HCG HEALTHCARE</span>
+                        </div>
+                        <span class="font-mono text-[10px] uppercase tracking-wider text-muted mt-1.5">Medical &amp; Staff Wear</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bottom Caption -->
+            <p class="text-center text-xs sm:text-sm text-muted mt-10">
+                Trusted by corporate, banking, healthcare, tourism &amp; industrial organizations across India and export markets.
+            </p>
+
+        </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 10: DIRECT BULK INQUIRY & VADODARA STUDIO DESK
          ===================================================================== -->
     <section id="quote" class="py-20 sm:py-28 bg-canvas">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">

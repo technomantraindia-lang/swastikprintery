@@ -5,108 +5,7 @@
         if (menu) menu.classList.toggle('hidden');
     };
 
-    // 2. Hero Dynamic 3-Slide Controller
-    const heroSlides = [
-        {
-            eyebrow: "01 / 03 • CORPORATE APPAREL & UNIFORMS",
-            title: "Precision Apparel & Custom Print Manufacturing.",
-            desc: "From combed cotton polo T-shirts and sports jerseys to fleece hoodies and dealer caps—engineered, printed, and dispatched in-house from Vadodara since 1987.",
-            badge: "DIVISION 01 • IN-HOUSE STITCHING & PRINT",
-            caption: "Custom Polo T-Shirts, Event Jerseys & Promotional Caps",
-            img: "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=1200&q=85",
-            category: "Apparel & Uniforms"
-        },
-        {
-            eyebrow: "02 / 03 • CUSTOMIZED BAG MANUFACTURING",
-            title: "Engineered Corporate, Travel & Eco Bags.",
-            desc: "In-house stitched padded laptop backpacks, executive office bags, industrial instrument cases, and custom-branded jute & cloth bags built for daily durability.",
-            badge: "DIVISION 02 • CUSTOM BAG PRODUCTION",
-            caption: "Padded Laptop Backpacks, Travel Duffels & Jute Totes",
-            img: "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=1200&q=85",
-            category: "Customized Bags"
-        },
-        {
-            eyebrow: "03 / 03 • IN-HOUSE COMMERCIAL PRINT LAB",
-            title: "Rubber, Emboss, Digital & Vinyl Cut Excellence.",
-            desc: "Multi-surface ink chemistry and high-precision pre-press deliver vibrant, wash-fast brand impressions on garments, caps, labels, and executive gift kits.",
-            badge: "DIVISION 03 • MULTI-SURFACE PRINT LAB",
-            caption: "High-Density Rubber, 3D Emboss & Full-Color Digital Print",
-            img: "https://images.unsplash.com/photo-1562157873-818bc0726f68?auto=format&fit=crop&w=1200&q=85",
-            category: "Commercial Printing Services"
-        }
-    ];
-
-    let currentHeroIdx = 0;
-    let heroSwapTimer = null;
-
-    window.setHeroSlide = function setHeroSlide(idx) {
-        currentHeroIdx = idx;
-        const slide = heroSlides[idx];
-        const wrapper = document.getElementById('hero-text-wrapper');
-        const img = document.getElementById('hero-image');
-        if (!slide || !wrapper || !img) return;
-
-        wrapper.classList.add('is-changing');
-        img.classList.add('is-changing');
-
-        clearTimeout(heroSwapTimer);
-        heroSwapTimer = setTimeout(() => {
-            const eyebrowEl = document.getElementById('hero-eyebrow');
-            const titleEl = document.getElementById('hero-title');
-            const descEl = document.getElementById('hero-desc');
-            const badgeEl = document.getElementById('hero-img-badge');
-            const captionEl = document.getElementById('hero-img-caption');
-
-            if (eyebrowEl) eyebrowEl.textContent = slide.eyebrow;
-            if (titleEl) titleEl.textContent = slide.title;
-            if (descEl) descEl.textContent = slide.desc;
-            if (badgeEl) badgeEl.textContent = slide.badge;
-            if (captionEl) captionEl.textContent = slide.caption;
-            img.src = slide.img;
-
-            wrapper.classList.remove('is-changing');
-            img.classList.remove('is-changing');
-        }, 220);
-
-        for (let i = 0; i < 3; i++) {
-            const bar = document.getElementById(`hero-bar-${i}`);
-            const tab = document.getElementById(`hero-tab-${i}`);
-            const label = tab ? tab.querySelector('span') : null;
-            if (i === idx) {
-                if (bar) bar.style.width = '100%';
-                if (label) {
-                    label.classList.remove('text-muted');
-                    label.classList.add('text-ink');
-                }
-            } else {
-                if (bar) bar.style.width = '0%';
-                if (label) {
-                    label.classList.remove('text-ink');
-                    label.classList.add('text-muted');
-                }
-            }
-        }
-    };
-
-    window.nextHeroSlide = function nextHeroSlide() {
-        window.setHeroSlide((currentHeroIdx + 1) % heroSlides.length);
-    };
-
-    window.prevHeroSlide = function prevHeroSlide() {
-        window.setHeroSlide((currentHeroIdx - 1 + heroSlides.length) % heroSlides.length);
-    };
-
-    let heroTimer = setInterval(window.nextHeroSlide, 6500);
-    const heroSection = document.getElementById('top');
-    if (heroSection) {
-        heroSection.addEventListener('mouseenter', () => clearInterval(heroTimer));
-        heroSection.addEventListener('mouseleave', () => {
-            clearInterval(heroTimer);
-            heroTimer = setInterval(window.nextHeroSlide, 6500);
-        });
-    }
-
-    // 3. Pure Scroll-Driven Manufacturing Divisions Controller
+    // 2. Pure Scroll-Driven Manufacturing Divisions Controller
     const divisionsData = [
         {
             tag: "DIVISION 01 // APPAREL & UNIFORMS",
@@ -260,85 +159,14 @@
     window.addEventListener('resize', updateDivisionsOnScroll, { passive: true });
     updateDivisionsOnScroll();
 
-    // 4. Printing Studio Interactive Switcher
-    const printTechData = [
-        {
-            badge: "PROCESS 01 // ELASTOMERIC INK SYSTEM",
-            title: "High-Density Rubber Printing",
-            substrates: "Combed Cotton, Fleece, Pique Polos",
-            durability: "80+ Industrial Wash Cycles (Crack-Free)",
-            moq: "50 to 50,000+ Units",
-            img: "https://images.unsplash.com/photo-1562157873-818bc0726f68?auto=format&fit=crop&w=1100&q=85"
-        },
-        {
-            badge: "PROCESS 02 // DIMENSIONAL RELIEF",
-            title: "3D Emboss & Puff Printing",
-            substrates: "Heavy Fleece Hoodies, Sweatshirts & Hang Tags",
-            durability: "Permanent Molded Depth & Texture",
-            moq: "100 to 25,000+ Units",
-            img: "https://images.unsplash.com/photo-1503694978374-8a2fa686963a?auto=format&fit=crop&w=1100&q=85"
-        },
-        {
-            badge: "PROCESS 03 // FULL-SPECTRUM CMYK + WHITE",
-            title: "Full-Color Digital Printing",
-            substrates: "Cotton Tees, Dry-Fit Jerseys, Caps & Tote Bags",
-            durability: "High-Definition Gradient & Fine Detail",
-            moq: "25 to 10,000+ Units",
-            img: "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=1100&q=85"
-        },
-        {
-            badge: "PROCESS 04 // THERMAL PLOTTER FILM",
-            title: "Precision Vinyl Cut Printing",
-            substrates: "Sports Jerseys, Track Wear, Caps & Nylon Bags",
-            durability: "Crisp Edges & Individual Name/Numbering",
-            moq: "20 to 15,000+ Units",
-            img: "https://images.unsplash.com/photo-1588850561407-ed78c282e89b?auto=format&fit=crop&w=1100&q=85"
-        },
-        {
-            badge: "PROCESS 05 // STUDIO PRE-PRESS & COLOR PROOFING",
-            title: "Graphics & Commercial Pre-Press",
-            substrates: "Garment Labels, Corporate Stationery & Packaging",
-            durability: "Pantone-Calibrated Color Consistency",
-            moq: "Custom Commercial Runs",
-            img: "https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da?auto=format&fit=crop&w=1100&q=85"
-        }
-    ];
-
+    // 4. Printing Studio Interactive Expanding Blade Accordion
     window.selectPrintTech = function selectPrintTech(idx) {
-        const tech = printTechData[idx];
-        if (!tech) return;
-
-        const badgeEl = document.getElementById('ptech-badge');
-        const titleEl = document.getElementById('ptech-title');
-        const subEl = document.getElementById('ptech-substrates');
-        const durEl = document.getElementById('ptech-durability');
-        const moqEl = document.getElementById('ptech-moq');
-        const imgEl = document.getElementById('ptech-img');
-
-        if (badgeEl) badgeEl.textContent = tech.badge;
-        if (titleEl) titleEl.textContent = tech.title;
-        if (subEl) subEl.textContent = tech.substrates;
-        if (durEl) durEl.textContent = tech.durability;
-        if (moqEl) moqEl.textContent = tech.moq;
-        if (imgEl) imgEl.src = tech.img;
-
         for (let i = 0; i < 5; i++) {
-            const btn = document.getElementById(`ptech-${i}`);
-            if (!btn) continue;
-            const heading = btn.querySelector('span');
-            if (i === idx) {
-                btn.className = "w-full text-left p-5 rounded-xl bg-white/10 border-l-4 border-brandRed transition-all";
-                if (heading) {
-                    heading.classList.remove('text-slate-200');
-                    heading.classList.add('text-white');
-                }
-            } else {
-                btn.className = "w-full text-left p-5 rounded-xl bg-white/[0.03] hover:bg-white/[0.07] border-l-4 border-transparent transition-all";
-                if (heading) {
-                    heading.classList.remove('text-white');
-                    heading.classList.add('text-slate-200');
-                }
-            }
+            const blade = document.getElementById(`ptech-${i}`);
+            if (!blade) continue;
+            const isActive = i === idx;
+            blade.classList.toggle('is-active', isActive);
+            blade.setAttribute('aria-expanded', isActive ? 'true' : 'false');
         }
     };
 

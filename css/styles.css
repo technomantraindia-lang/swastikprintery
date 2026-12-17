@@ -201,3 +201,94 @@ html, body {
     opacity: 0.25;
     transform: scale(1.04);
 }
+
+/* Section 06 (#printing-studio) Expanding Horizontal Blade Accordion */
+.print-blade {
+    position: relative;
+    overflow: hidden;
+    border-radius: 1rem;
+    border: 1px solid #E2E8F0;
+    background-color: #FFFFFF;
+    cursor: pointer;
+    transition: flex-grow 0.55s cubic-bezier(0.22, 1, 0.36, 1),
+                border-color 0.35s ease,
+                box-shadow 0.4s ease;
+}
+.print-blade-accent {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    z-index: 20;
+    transition: opacity 0.3s ease;
+}
+.print-blade.is-active .print-blade-accent {
+    opacity: 0;
+}
+
+@media (min-width: 1024px) {
+    .print-blade {
+        flex: 1 1 0%;
+        height: 470px;
+        min-width: 0;
+    }
+    .print-blade.is-active {
+        flex: 4.3 1 0%;
+        border-color: rgba(15, 23, 42, 0.2);
+        box-shadow: 0 24px 48px -22px rgba(15, 23, 42, 0.28);
+    }
+    .print-blade-collapsed {
+        position: absolute;
+        inset: 0;
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-end;
+        align-items: center;
+        padding: 1.75rem 0.75rem;
+        transition: opacity 0.25s ease;
+    }
+    .print-blade.is-active .print-blade-collapsed {
+        opacity: 0;
+        pointer-events: none;
+    }
+    .print-blade-vertical-title {
+        writing-mode: vertical-rl;
+        transform: rotate(180deg);
+        white-space: nowrap;
+    }
+    .print-blade-expanded {
+        position: absolute;
+        inset: 0;
+        opacity: 0;
+        pointer-events: none;
+        transition: opacity 0.42s ease 0.1s;
+    }
+    .print-blade.is-active .print-blade-expanded {
+        opacity: 1;
+        pointer-events: auto;
+    }
+}
+
+@media (max-width: 1023px) {
+    .print-blade {
+        width: 100%;
+    }
+    .print-blade-collapsed {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 1.25rem 1.25rem 1.15rem;
+    }
+    .print-blade.is-active .print-blade-collapsed {
+        display: none;
+    }
+    .print-blade-expanded {
+        display: none;
+        position: relative;
+        height: 360px;
+    }
+    .print-blade.is-active .print-blade-expanded {
+        display: block;
+    }
+}
