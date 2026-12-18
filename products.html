@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products &amp; Custom Specifications — Swastik Printery (swastikprintery.com)</title>
+    <meta name="description" content="Explore Swastik Printery's complete catalog of custom corporate T-shirts, uniforms, laptop & jute bags, woven labels, hang tags, corporate gift kits, and commercial printing.">
+
+    <!-- Google Fonts: Outfit, Plus Jakarta Sans & JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Outfit:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Safe Early Function Stubs -->
+    <script>
+        window.toggleMobileMenu = function() {};
+        window.filterProducts = function() {};
+        window.openProductDetail = function() {};
+        window.closeProductDetail = function() {};
+    </script>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        display: ['Outfit', 'sans-serif'],
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                        mono: ['JetBrains Mono', 'monospace'],
+                    },
+                    colors: {
+                        canvas: '#FFFFFF',
+                        stoneBg: '#F7F5F2',
+                        ink: '#0F172A',
+                        muted: '#475569',
+                        brandRed: '#C82323',
+                        brandRedDark: '#991B1B',
+                        brandOrange: '#EA580C',
+                        hairline: '#E2E8F0',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="font-sans text-ink bg-stoneBg selection:bg-brandRed selection:text-white">
+
+    <!-- =====================================================================
+         TOP UTILITY & STICKY NAVIGATION BAR
+         ===================================================================== -->
+    <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-hairline">
+        <!-- Micro Contact Strip -->
+        <div class="bg-ink text-slate-300 text-[11px] font-mono py-1.5 border-b border-white/10">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-wrap items-center justify-between gap-2">
+                <div class="flex items-center gap-4">
+                    <span>EST. 1987 &bull; VADODARA, GUJARAT</span>
+                    <span class="hidden sm:inline text-white/30">|</span>
+                    <span class="hidden sm:inline">MANUFACTURERS &bull; SUPPLIERS &bull; EXPORTERS</span>
+                </div>
+                <div class="flex items-center gap-4">
+                    <a href="tel:+919824324331" class="hover:text-white transition-colors">+91 98243 24331</a>
+                    <span class="text-white/30">|</span>
+                    <a href="mailto:swastikprintery_pmsoni@yahoo.com" class="hidden md:inline hover:text-white transition-colors">swastikprintery_pmsoni@yahoo.com</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Primary Navigation -->
+        <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-18 py-3.5 flex items-center justify-between">
+            <a href="index.html" class="flex items-center gap-3 group">
+                <div class="w-10 h-10 rounded-lg bg-ink flex items-center justify-center shrink-0 transition-transform duration-300 group-hover:scale-105">
+                    <svg class="w-6 h-6" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                        <path d="M32 8C37 14 38 22 33 28L46 21C52 18 57 12 58 6C56 17 50 26 40 30L32 32V8Z" fill="#C82323"/>
+                        <path d="M56 32C50 37 42 38 36 33L43 46C46 52 52 57 58 58C47 56 38 50 34 40L32 32H56Z" fill="#EA580C"/>
+                        <path d="M32 56C27 50 26 42 31 36L18 43C12 46 7 52 6 58C8 47 14 38 24 34L32 32V56Z" fill="#C82323"/>
+                        <path d="M8 32C14 27 22 26 28 31L21 18C18 12 12 7 6 6C17 8 26 14 30 24L32 32H8Z" fill="#EA580C"/>
+                        <circle cx="32" cy="32" r="5.5" fill="#FFFFFF"/>
+                    </svg>
+                </div>
+                <div>
+                    <span class="font-display font-extrabold text-lg sm:text-xl tracking-tight text-ink block leading-none">
+                        SWASTIK <span class="text-brandRed">PRINTERY</span>
+                    </span>
+                    <span class="font-mono text-[10px] uppercase tracking-[0.16em] text-muted block mt-1">
+                        One Destination &bull; All Solutions
+                    </span>
+                </div>
+            </a>
+
+            <!-- Desktop Links -->
+            <div class="hidden lg:flex items-center gap-8 text-sm font-medium text-muted">
+                <a href="index.html" class="hover:text-ink transition-colors">Home</a>
+                <a href="about.html" class="hover:text-ink transition-colors">About</a>
+                <a href="products.html" class="text-brandRed font-semibold border-b-2 border-brandRed pb-0.5">Products</a>
+                <a href="clients.html" class="hover:text-ink transition-colors">Clients</a>
+                <a href="gallery.html" class="hover:text-ink transition-colors">Gallery</a>
+                <a href="contact.html" class="hover:text-ink transition-colors">Contact</a>
+            </div>
+
+            <!-- Action Buttons -->
+            <div class="hidden sm:flex items-center gap-3">
+                <a href="https://wa.me/919824324331" target="_blank" rel="noopener noreferrer" class="font-mono text-xs font-semibold text-ink hover:text-brandRed px-3 py-2 transition-colors">
+                    WHATSAPP DESK
+                </a>
+                <a href="index.html#quote" class="bg-brandRed hover:bg-brandRedDark text-white text-xs font-semibold uppercase tracking-wider px-5 py-2.5 rounded-lg transition-colors">
+                    Bulk Quote &rarr;
+                </a>
+            </div>
+
+            <!-- Mobile Hamburger -->
+            <button type="button" onclick="toggleMobileMenu()" aria-label="Toggle Menu" class="lg:hidden p-2.5 rounded-lg border border-hairline text-ink hover:bg-stoneBg">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
+                </svg>
+            </button>
+        </nav>
+
+        <!-- Mobile Drawer -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-hairline px-4 pt-4 pb-6 space-y-3">
+            <a href="index.html" onclick="toggleMobileMenu()" class="block py-2 text-sm font-semibold text-ink">Home</a>
+            <a href="about.html" onclick="toggleMobileMenu()" class="block py-2 text-sm font-semibold text-ink">About Us</a>
+            <a href="products.html" onclick="toggleMobileMenu()" class="block py-2 text-sm font-semibold text-brandRed">Products</a>
+            <a href="clients.html" onclick="toggleMobileMenu()" class="block py-2 text-sm font-semibold text-ink">Clients</a>
+            <a href="gallery.html" onclick="toggleMobileMenu()" class="block py-2 text-sm font-semibold text-ink">Gallery</a>
+            <a href="contact.html" onclick="toggleMobileMenu()" class="block py-2 text-sm font-semibold text-ink">Contact</a>
+            <div class="pt-3 border-t border-hairline flex flex-col gap-2.5">
+                <a href="index.html#quote" onclick="toggleMobileMenu()" class="w-full text-center bg-brandRed text-white text-sm font-semibold py-3 rounded-lg">Request Bulk Quote</a>
+                <a href="https://wa.me/919824324331" target="_blank" rel="noopener noreferrer" class="w-full text-center bg-ink text-white text-sm font-semibold py-3 rounded-lg">Chat on WhatsApp</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- =====================================================================
+         PRODUCTS CATALOG HEADER + FILTER BAR
+         ===================================================================== -->
+    <main>
+        <section class="pt-14 pb-10 sm:pt-20 sm:pb-12 bg-stoneBg">
+            <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-5">
+                <!-- Breadcrumb -->
+                <nav aria-label="Breadcrumb" class="font-mono text-[11px] uppercase tracking-[0.16em] text-muted">
+                    <a href="index.html" class="hover:text-ink transition-colors">Home</a>
+                    <span class="mx-2 text-muted/50">/</span>
+                    <span class="text-ink font-semibold">Products</span>
+                </nav>
+
+                <!-- Editorial Display Heading -->
+                <h1 class="font-display font-extrabold text-3xl sm:text-5xl lg:text-[3.25rem] leading-[1.1] tracking-tight text-ink">
+                    Custom-manufactured products, <span class="text-brandRed italic font-bold">made to spec.</span>
+                </h1>
+
+                <p class="text-sm sm:text-base text-muted max-w-2xl mx-auto leading-relaxed">
+                    Custom-printed apparel, corporate uniforms, stitched bags, woven labels, and executive gift kits—engineered to your fabric, sizing, and branding requirements in-house in Vadodara, Gujarat.
+                </p>
+
+                <!-- Category Filter Pills -->
+                <div class="flex flex-wrap items-center justify-center gap-2 pt-4">
+                    <button type="button" onclick="filterProducts('all')" data-filter="all" class="filter-pill bg-ink text-white font-mono text-[11px] font-semibold uppercase tracking-wider px-4 py-2 rounded-full transition-colors">
+                        All Products (12)
+                    </button>
+                    <button type="button" onclick="filterProducts('apparel')" data-filter="apparel" class="filter-pill bg-white hover:bg-white/80 text-muted border border-hairline font-mono text-[11px] font-semibold uppercase tracking-wider px-4 py-2 rounded-full transition-colors">
+                        Apparel &amp; Uniforms
+                    </button>
+                    <button type="button" onclick="filterProducts('bags')" data-filter="bags" class="filter-pill bg-white hover:bg-white/80 text-muted border border-hairline font-mono text-[11px] font-semibold uppercase tracking-wider px-4 py-2 rounded-full transition-colors">
+                        Customized Bags
+                    </button>
+                    <button type="button" onclick="filterProducts('labels')" data-filter="labels" class="filter-pill bg-white hover:bg-white/80 text-muted border border-hairline font-mono text-[11px] font-semibold uppercase tracking-wider px-4 py-2 rounded-full transition-colors">
+                        Labels &amp; Textiles
+                    </button>
+                    <button type="button" onclick="filterProducts('gifts')" data-filter="gifts" class="filter-pill bg-white hover:bg-white/80 text-muted border border-hairline font-mono text-[11px] font-semibold uppercase tracking-wider px-4 py-2 rounded-full transition-colors">
+                        Corporate Gifts
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- =====================================================================
+             3-COLUMN PRODUCT SPECIFICATION GRID (REFERENCE LAYOUT)
+             ===================================================================== -->
+        <section class="pb-20 sm:pb-28 bg-stoneBg">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div id="products-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <!-- Rendered dynamically by js/products.js -->
+                </div>
+            </div>
+        </section>
+
+        <!-- =====================================================================
+             FULL-WIDTH BRAND CTA BANNER (MATCHING REFERENCE)
+             ===================================================================== -->
+        <section class="bg-brandRed text-white py-16 sm:py-20">
+            <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-5">
+                <h2 class="font-display font-extrabold text-3xl sm:text-4xl leading-tight tracking-tight">
+                    Not sure which spec <span class="italic font-bold text-amber-200">fits your requirement?</span>
+                </h2>
+                <p class="text-sm sm:text-base text-white/90 max-w-xl mx-auto leading-relaxed">
+                    Share your product category, estimated quantity, and logo artwork—our Vadodara production desk recommends the ideal fabric and print finish within 24 hours.
+                </p>
+                <div class="pt-2">
+                    <a href="index.html#quote" class="inline-flex items-center gap-2 bg-white hover:bg-stoneBg text-ink font-semibold text-xs sm:text-sm px-7 py-3.5 rounded-full shadow-sm transition-colors">
+                        Get a quote &rarr;
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- =====================================================================
+         PRODUCT DETAILS MODAL
+         ===================================================================== -->
+    <div id="product-modal" class="hidden fixed inset-0 z-50 bg-ink/70 backdrop-blur-sm flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+        <div class="bg-white rounded-2xl max-w-3xl w-full overflow-hidden shadow-2xl border border-hairline relative">
+            <button type="button" onclick="closeProductDetail()" aria-label="Close product details" class="absolute top-4 right-4 z-10 w-9 h-9 rounded-full bg-white/95 hover:bg-stoneBg text-ink border border-hairline flex items-center justify-center font-bold transition-colors">
+                &times;
+            </button>
+
+            <div class="grid grid-cols-1 md:grid-cols-12">
+                <div class="md:col-span-5 bg-stoneBg aspect-[4/3] md:aspect-auto">
+                    <img id="modal-img" src="" alt="" class="w-full h-full object-cover">
+                </div>
+                <div class="md:col-span-7 p-6 sm:p-8 space-y-5">
+                    <div>
+                        <div id="modal-division" class="font-mono text-[10px] font-bold uppercase tracking-widest text-brandRed"></div>
+                        <h3 id="modal-title" class="font-display font-extrabold text-2xl text-ink mt-1"></h3>
+                        <p id="modal-summary" class="text-sm text-muted leading-relaxed mt-2"></p>
+                    </div>
+
+                    <div class="grid grid-cols-2 gap-4 pt-4 border-t border-hairline text-xs">
+                        <div>
+                            <div class="font-mono text-[10px] uppercase tracking-wider text-muted">MATERIALS / FABRIC</div>
+                            <div id="modal-materials" class="font-semibold text-ink mt-1"></div>
+                        </div>
+                        <div>
+                            <div class="font-mono text-[10px] uppercase tracking-wider text-muted">PRINTING OPTIONS</div>
+                            <div id="modal-print" class="font-semibold text-ink mt-1"></div>
+                        </div>
+                        <div>
+                            <div class="font-mono text-[10px] uppercase tracking-wider text-muted">MINIMUM ORDER</div>
+                            <div id="modal-moq" class="font-semibold text-ink mt-1"></div>
+                        </div>
+                        <div>
+                            <div class="font-mono text-[10px] uppercase tracking-wider text-muted">APPLICATIONS</div>
+                            <div id="modal-apps" class="font-semibold text-ink mt-1"></div>
+                        </div>
+                    </div>
+
+                    <div class="flex flex-col sm:flex-row gap-3 pt-2">
+                        <a id="modal-quote-link" href="index.html#quote" class="flex-1 text-center bg-brandRed hover:bg-brandRedDark text-white font-semibold text-xs sm:text-sm py-3 px-5 rounded-lg transition-colors">
+                            Request Bulk Quote &rarr;
+                        </a>
+                        <a id="modal-wa-link" href="https://wa.me/919824324331" target="_blank" rel="noopener noreferrer" class="flex-1 text-center bg-ink hover:bg-slate-800 text-white font-semibold text-xs sm:text-sm py-3 px-5 rounded-lg transition-colors">
+                            WhatsApp Inquiry
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- =====================================================================
+         MULTI-COLUMN FOOTER (MATCHING REFERENCE + SITE THEME)
+         ===================================================================== -->
+    <footer class="bg-ink text-slate-400 py-16 border-t border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-10 pb-12 border-b border-white/10">
+                <div class="md:col-span-4 space-y-3">
+                    <div class="font-display font-extrabold text-xl text-white tracking-tight">
+                        SWASTIK <span class="text-brandRed">PRINTERY</span>
+                    </div>
+                    <p class="text-xs text-slate-400 leading-relaxed max-w-xs">
+                        End-to-end custom apparel, bag manufacturing, garment labels, corporate gifts, and specialized commercial printing from Vadodara, Gujarat since 1987.
+                    </p>
+                </div>
+
+                <div class="md:col-span-3 space-y-2.5">
+                    <div class="font-mono text-[10px] font-bold uppercase tracking-widest text-slate-300">PRODUCTS</div>
+                    <ul class="space-y-2 text-xs">
+                        <li><a href="products.html" onclick="filterProducts('apparel')" class="hover:text-white transition-colors">Corporate Polos &amp; Uniforms</a></li>
+                        <li><a href="products.html" onclick="filterProducts('bags')" class="hover:text-white transition-colors">Custom Laptop &amp; Jute Bags</a></li>
+                        <li><a href="products.html" onclick="filterProducts('labels')" class="hover:text-white transition-colors">Woven Labels &amp; Hang Tags</a></li>
+                        <li><a href="products.html" onclick="filterProducts('gifts')" class="hover:text-white transition-colors">Executive Gift Sets &rarr;</a></li>
+                    </ul>
+                </div>
+
+                <div class="md:col-span-2 space-y-2.5">
+                    <div class="font-mono text-[10px] font-bold uppercase tracking-widest text-slate-300">COMPANY</div>
+                    <ul class="space-y-2 text-xs">
+                        <li><a href="index.html#heritage" class="hover:text-white transition-colors">Heritage</a></li>
+                        <li><a href="index.html#divisions" class="hover:text-white transition-colors">Manufacturing</a></li>
+                        <li><a href="index.html#printing-studio" class="hover:text-white transition-colors">Print Lab</a></li>
+                        <li><a href="index.html#workflow" class="hover:text-white transition-colors">5-Stage Process</a></li>
+                    </ul>
+                </div>
+
+                <div class="md:col-span-3 space-y-2.5">
+                    <div class="font-mono text-[10px] font-bold uppercase tracking-widest text-slate-300">CONTACT</div>
+                    <p class="text-xs leading-relaxed">
+                        Pramukh Sai Complex, Pratap Road,<br>
+                        Raopura, Vadodara – 390001, Gujarat
+                    </p>
+                    <div class="text-xs space-y-1 pt-1">
+                        <a href="mailto:swastikprintery_pmsoni@yahoo.com" class="block hover:text-white transition-colors">swastikprintery_pmsoni@yahoo.com</a>
+                        <a href="tel:+919824324331" class="block text-white font-semibold hover:text-brandOrange transition-colors">+91 98243 24331</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs font-mono">
+                <span>&copy; 2026 SWASTIK PRINTERY (swastikprintery.com). ALL RIGHTS RESERVED.</span>
+                <span>RAOPURA, VADODARA &bull; GUJARAT, INDIA</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/products.js"></script>
+</body>
+</html>

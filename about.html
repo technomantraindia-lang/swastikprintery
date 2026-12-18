@@ -1,0 +1,643 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us — Swastik Printery (Est. 1987, Vadodara)</title>
+    <meta name="description" content="Learn about Swastik Printery (Est. 1987, Vadodara) — our vision, mission, in-house manufacturing infrastructure, and nearly four decades of custom apparel, bag, and commercial print excellence.">
+
+    <!-- Google Fonts: Outfit, Plus Jakarta Sans & JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Outfit:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Safe Early Function Stub -->
+    <script>
+        window.toggleMobileMenu = function() {};
+    </script>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        display: ['Outfit', 'sans-serif'],
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                        mono: ['JetBrains Mono', 'monospace'],
+                    },
+                    colors: {
+                        canvas: '#FFFFFF',
+                        stoneBg: '#F7F5F2',
+                        ink: '#0F172A',
+                        muted: '#475569',
+                        brandRed: '#C82323',
+                        brandRedDark: '#991B1B',
+                        brandOrange: '#EA580C',
+                        hairline: '#E2E8F0',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="font-sans text-ink bg-canvas selection:bg-brandRed selection:text-white">
+
+    <!-- =====================================================================
+         TOP UTILITY & STICKY NAVIGATION BAR
+         ===================================================================== -->
+    <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-hairline">
+        <!-- Micro Contact Strip -->
+        <div class="bg-ink text-slate-300 text-[11px] font-mono py-1.5 border-b border-white/10">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-wrap items-center justify-between gap-2">
+                <div class="flex items-center gap-4">
+                    <span>EST. 1987 &bull; VADODARA, GUJARAT</span>
+                    <span class="hidden sm:inline text-white/30">|</span>
+                    <span class="hidden sm:inline">MANUFACTURERS &bull; SUPPLIERS &bull; EXPORTERS</span>
+                </div>
+                <div class="flex items-center gap-4">
+                    <a href="tel:+919824324331" class="hover:text-white transition-colors">+91 98243 24331</a>
+                    <span class="text-white/30">|</span>
+                    <a href="mailto:swastikprintery_pmsoni@yahoo.com" class="hidden md:inline hover:text-white transition-colors">swastikprintery_pmsoni@yahoo.com</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Primary Navigation -->
+        <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-18 py-3.5 flex items-center justify-between">
+            <a href="index.html" class="flex items-center gap-3 group">
+                <div class="w-10 h-10 rounded-lg bg-ink flex items-center justify-center shrink-0 transition-transform duration-300 group-hover:scale-105">
+                    <svg class="w-6 h-6" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                        <path d="M32 8C37 14 38 22 33 28L46 21C52 18 57 12 58 6C56 17 50 26 40 30L32 32V8Z" fill="#C82323"/>
+                        <path d="M56 32C50 37 42 38 36 33L43 46C46 52 52 57 58 58C47 56 38 50 34 40L32 32H56Z" fill="#EA580C"/>
+                        <path d="M32 56C27 50 26 42 31 36L18 43C12 46 7 52 6 58C8 47 14 38 24 34L32 32V56Z" fill="#C82323"/>
+                        <path d="M8 32C14 27 22 26 28 31L21 18C18 12 12 7 6 6C17 8 26 14 30 24L32 32H8Z" fill="#EA580C"/>
+                        <circle cx="32" cy="32" r="5.5" fill="#FFFFFF"/>
+                    </svg>
+                </div>
+                <div>
+                    <span class="font-display font-extrabold text-lg sm:text-xl tracking-tight text-ink block leading-none">
+                        SWASTIK <span class="text-brandRed">PRINTERY</span>
+                    </span>
+                    <span class="font-mono text-[10px] uppercase tracking-[0.16em] text-muted block mt-1">
+                        One Destination &bull; All Solutions
+                    </span>
+                </div>
+            </a>
+
+            <!-- Desktop Links -->
+            <div class="hidden lg:flex items-center gap-8 text-sm font-medium text-muted">
+                <a href="index.html" class="hover:text-ink transition-colors">Home</a>
+                <a href="about.html" class="text-brandRed font-semibold border-b-2 border-brandRed pb-0.5">About</a>
+                <a href="products.html" class="hover:text-ink transition-colors">Products</a>
+                <a href="clients.html" class="hover:text-ink transition-colors">Clients</a>
+                <a href="gallery.html" class="hover:text-ink transition-colors">Gallery</a>
+                <a href="contact.html" class="hover:text-ink transition-colors">Contact</a>
+            </div>
+
+            <!-- Action Buttons -->
+            <div class="hidden sm:flex items-center gap-3">
+                <a href="https://wa.me/919824324331" target="_blank" rel="noopener noreferrer" class="font-mono text-xs font-semibold text-ink hover:text-brandRed px-3 py-2 transition-colors">
+                    WHATSAPP DESK
+                </a>
+                <a href="index.html#quote" class="bg-brandRed hover:bg-brandRedDark text-white text-xs font-semibold uppercase tracking-wider px-5 py-2.5 rounded-lg transition-colors">
+                    Bulk Quote &rarr;
+                </a>
+            </div>
+
+            <!-- Mobile Hamburger -->
+            <button type="button" onclick="toggleMobileMenu()" aria-label="Toggle Menu" class="lg:hidden p-2.5 rounded-lg border border-hairline text-ink hover:bg-stoneBg">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
+                </svg>
+            </button>
+        </nav>
+
+        <!-- Mobile Drawer -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-hairline px-4 pt-4 pb-6 space-y-3">
+            <a href="index.html" onclick="toggleMobileMenu()" class="block py-2 text-sm font-semibold text-ink">Home</a>
+            <a href="about.html" onclick="toggleMobileMenu()" class="block py-2 text-sm font-semibold text-brandRed">About Us</a>
+            <a href="products.html" onclick="toggleMobileMenu()" class="block py-2 text-sm font-semibold text-ink">Products</a>
+            <a href="clients.html" onclick="toggleMobileMenu()" class="block py-2 text-sm font-semibold text-ink">Clients</a>
+            <a href="gallery.html" onclick="toggleMobileMenu()" class="block py-2 text-sm font-semibold text-ink">Gallery</a>
+            <a href="contact.html" onclick="toggleMobileMenu()" class="block py-2 text-sm font-semibold text-ink">Contact</a>
+            <div class="pt-3 border-t border-hairline flex flex-col gap-2.5">
+                <a href="index.html#quote" onclick="toggleMobileMenu()" class="w-full text-center bg-brandRed text-white text-sm font-semibold py-3 rounded-lg">Request Bulk Quote</a>
+                <a href="https://wa.me/919824324331" target="_blank" rel="noopener noreferrer" class="w-full text-center bg-ink text-white text-sm font-semibold py-3 rounded-lg">Chat on WhatsApp</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- =====================================================================
+             SECTION 1: ABOUT HERO BANNER
+             ===================================================================== -->
+        <section class="relative bg-ink text-white border-b border-white/10 overflow-hidden">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+
+                    <!-- Left Editorial Headline -->
+                    <div class="lg:col-span-6 space-y-6">
+                        <div class="eyebrow-label text-brandOrange">ABOUT US</div>
+                        <h1 class="font-display font-extrabold text-4xl sm:text-5xl lg:text-[3.5rem] leading-[1.08] tracking-tight text-white">
+                            Manufacturing That Represents <span class="text-brandOrange">Our Clients.</span>
+                        </h1>
+                        <p class="text-slate-300 text-sm sm:text-base leading-relaxed max-w-xl">
+                            Established in <strong>1987</strong> in <strong>Vadodara, Gujarat</strong>, Swastik Printery is a trusted manufacturer, supplier, and exporter of custom corporate apparel, bags, woven labels, corporate gift kits, and commercial surface printing—built completely in-house.
+                        </p>
+                        <div class="flex flex-wrap items-center gap-3.5 pt-2">
+                            <a href="products.html" class="bg-brandRed hover:bg-brandRedDark text-white font-semibold text-sm px-6 py-3.5 rounded-lg transition-colors">
+                                Explore Products &rarr;
+                            </a>
+                            <a href="index.html#quote" class="bg-white/10 hover:bg-white/20 border border-white/20 text-white font-semibold text-sm px-6 py-3.5 rounded-lg transition-colors">
+                                Contact Vadodara Desk
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Right Showcase Visual -->
+                    <div class="lg:col-span-6">
+                        <div class="relative rounded-3xl overflow-hidden bg-slate-900 border border-white/10 aspect-[4/3] shadow-2xl">
+                            <img src="https://images.unsplash.com/photo-1556905055-8f358a7a47b2?auto=format&fit=crop&w=1200&q=85"
+                                 onerror="this.src='https://placehold.co/1000x750/0F172A/FFFFFF?text=Swastik+Printery+Since+1987'"
+                                 alt="Swastik Printery Custom Branded Apparel and Bags"
+                                 class="w-full h-full object-cover">
+                            <div class="absolute inset-0 bg-gradient-to-t from-ink/85 via-transparent to-transparent"></div>
+                            <div class="absolute bottom-5 left-5 right-5 flex items-center justify-between gap-4">
+                                <div>
+                                    <div class="font-mono text-[10px] text-brandOrange uppercase tracking-widest">PROPRIETOR</div>
+                                    <div class="font-display font-bold text-base text-white">Prashant M. Soni &bull; Est. 1987</div>
+                                </div>
+                                <span class="font-mono text-[10px] uppercase tracking-wider bg-brandRed text-white px-3 py-1.5 rounded-md">
+                                    100% IN-HOUSE
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- =====================================================================
+             SECTION 2: OUR IMPACT (4-METRIC STRIP)
+             ===================================================================== -->
+        <section class="py-16 sm:py-20 bg-stoneBg border-b border-hairline">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center space-y-1.5 mb-10">
+                    <h2 class="font-display font-bold text-xl sm:text-2xl text-ink">Our Impact</h2>
+                    <p class="font-mono text-xs uppercase tracking-wider text-muted">Built on Experience. Driven by In-House Scale.</p>
+                </div>
+
+                <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
+                    <div class="bg-white border border-hairline rounded-2xl p-6 text-center space-y-1.5 shadow-sm">
+                        <div class="font-display font-extrabold text-3xl sm:text-4xl text-brandRed">39+</div>
+                        <div class="font-mono text-[11px] uppercase tracking-wider text-muted">Years of Craft (1987)</div>
+                    </div>
+                    <div class="bg-white border border-hairline rounded-2xl p-6 text-center space-y-1.5 shadow-sm">
+                        <div class="font-display font-extrabold text-3xl sm:text-4xl text-ink">100%</div>
+                        <div class="font-mono text-[11px] uppercase tracking-wider text-muted">In-House Production</div>
+                    </div>
+                    <div class="bg-white border border-hairline rounded-2xl p-6 text-center space-y-1.5 shadow-sm">
+                        <div class="font-display font-extrabold text-3xl sm:text-4xl text-brandOrange">5+</div>
+                        <div class="font-mono text-[11px] uppercase tracking-wider text-muted">Print Technologies</div>
+                    </div>
+                    <div class="bg-white border border-hairline rounded-2xl p-6 text-center space-y-1.5 shadow-sm">
+                        <div class="font-display font-extrabold text-3xl sm:text-4xl text-ink">Pan-India</div>
+                        <div class="font-mono text-[11px] uppercase tracking-wider text-muted">&amp; Export Dispatch</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =====================================================================
+             SECTION 3: FOUNDATION (OUR VISION & MISSION)
+             ===================================================================== -->
+        <section class="py-16 sm:py-24 bg-[#07090D] text-white border-b border-white/10 overflow-hidden">
+            <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+
+                <!-- Header -->
+                <div class="text-center space-y-2.5 mb-10 reveal-up">
+                    <div class="inline-flex items-center justify-center gap-3 font-display font-extrabold text-3xl sm:text-4xl tracking-wide text-brandOrange">
+                        <span class="w-6 h-[2px] bg-brandOrange" aria-hidden="true"></span>
+                        <span>FOUNDATION</span>
+                    </div>
+                    <p class="text-sm text-slate-300 font-medium">Our Mission &amp; Vision</p>
+                </div>
+
+                <!-- Center Trust Driven Hub + Curved Glowing Arcs -->
+                <div class="relative flex flex-col items-center reveal-up">
+                    <div class="relative z-10 w-32 h-32 rounded-full flex items-center justify-center">
+                        <!-- Outer Rotating Dashed Ring -->
+                        <div class="foundation-ring-spin absolute inset-0 rounded-full border border-dashed border-brandOrange/45" aria-hidden="true"></div>
+                        <!-- Inner Glowing Hub -->
+                        <div class="foundation-hub w-28 h-28 rounded-full bg-ink border border-brandOrange/40 flex flex-col items-center justify-center text-center px-3 py-4">
+                            <span class="text-brandOrange text-base leading-none mb-1.5">&#9734;</span>
+                            <span class="font-display text-[11px] font-bold uppercase tracking-wider text-white leading-tight">TRUST DRIVEN</span>
+                            <span class="font-mono text-[8px] uppercase tracking-widest text-brandOrange mt-1">QUALITY &bull; SERVICE</span>
+                        </div>
+                    </div>
+
+                    <!-- Curved Sweeping Arcs (Desktop) -->
+                    <div class="hidden md:block w-full max-w-4xl -mt-7" aria-hidden="true">
+                        <svg viewBox="0 0 800 92" fill="none" class="w-full h-24 overflow-visible">
+                            <defs>
+                                <filter id="arcGlow" x="-20%" y="-20%" width="140%" height="140%">
+                                    <feGaussianBlur stdDeviation="3.5" result="blur"/>
+                                    <feMerge>
+                                        <feMergeNode in="blur"/>
+                                        <feMergeNode in="SourceGraphic"/>
+                                    </feMerge>
+                                </filter>
+                            </defs>
+                            <!-- Left & Right Base Arcs -->
+                            <path d="M352 16 Q240 28 190 88" stroke="rgba(234,88,12,0.22)" stroke-width="3" stroke-linecap="round"/>
+                            <path d="M448 16 Q560 28 610 88" stroke="rgba(200,35,35,0.22)" stroke-width="3" stroke-linecap="round"/>
+                            <!-- Animated Dashed Energy Flow -->
+                            <path d="M352 16 Q240 28 190 88" stroke="#EA580C" stroke-width="3.2" stroke-linecap="round" class="foundation-flow-line" filter="url(#arcGlow)"/>
+                            <path d="M448 16 Q560 28 610 88" stroke="#C82323" stroke-width="3.2" stroke-linecap="round" class="foundation-flow-line" filter="url(#arcGlow)"/>
+                            <!-- Glowing Landing Pads on Top of Cards -->
+                            <ellipse cx="190" cy="89" rx="18" ry="3.5" fill="#EA580C" filter="url(#arcGlow)"/>
+                            <ellipse cx="610" cy="89" rx="18" ry="3.5" fill="#C82323" filter="url(#arcGlow)"/>
+                        </svg>
+                    </div>
+                    <!-- Mobile Vertical Stem -->
+                    <div class="md:hidden w-[2px] h-8 bg-gradient-to-b from-brandOrange to-brandRed my-2" aria-hidden="true"></div>
+                </div>
+
+                <!-- Compact Vision & Mission Cards -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6 -mt-1">
+                    <!-- Vision Card -->
+                    <div class="foundation-card reveal-left bg-white/[0.03] border border-white/10 rounded-2xl p-6 sm:p-8 space-y-4">
+                        <div class="foundation-icon w-10 h-10 rounded-xl bg-brandOrange/15 border border-brandOrange/35 text-brandOrange flex items-center justify-center">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/>
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"/>
+                            </svg>
+                        </div>
+                        <h3 class="font-display font-bold text-xl text-white">Our Vision</h3>
+                        <p class="text-xs sm:text-[13px] text-slate-400 leading-relaxed">
+                            To be India's most dependable single-roof partner for custom apparel, bags, labels, and commercial surface printing—driving client brand recall through precision craftsmanship and reliable timelines.
+                        </p>
+                        <ul class="space-y-2 text-xs text-slate-200 pt-3 border-t border-white/10">
+                            <li class="flex items-center gap-2"><span class="text-brandOrange font-bold">&bull;</span> Pantone-accurate color &amp; finish consistency</li>
+                            <li class="flex items-center gap-2"><span class="text-brandOrange font-bold">&bull;</span> Zero outsourcing bottlenecks under one roof</li>
+                            <li class="flex items-center gap-2"><span class="text-brandOrange font-bold">&bull;</span> Long-term corporate &amp; export partnerships</li>
+                        </ul>
+                    </div>
+
+                    <!-- Mission Card -->
+                    <div class="foundation-card reveal-right bg-white/[0.03] border border-white/10 rounded-2xl p-6 sm:p-8 space-y-4">
+                        <div class="foundation-icon w-10 h-10 rounded-xl bg-brandRed/15 border border-brandRed/35 text-brandRed flex items-center justify-center">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <circle cx="12" cy="12" r="9"/>
+                                <circle cx="12" cy="12" r="4"/>
+                                <circle cx="12" cy="12" r="1" fill="currentColor"/>
+                            </svg>
+                        </div>
+                        <h3 class="font-display font-bold text-xl text-white">Our Mission</h3>
+                        <p class="text-xs sm:text-[13px] text-slate-400 leading-relaxed">
+                            To manufacture market-ready uniforms, promotional bags, and branded merchandise with strict quality control, transparent pricing, and responsive service from initial swatch to final dispatch.
+                        </p>
+                        <ul class="space-y-2 text-xs text-slate-200 pt-3 border-t border-white/10">
+                            <li class="flex items-center gap-2"><span class="text-brandRed font-bold">&bull;</span> 100% in-house pre-press, printing &amp; stitching</li>
+                            <li class="flex items-center gap-2"><span class="text-brandRed font-bold">&bull;</span> Wash-fast inks &amp; export-grade fabrics</li>
+                            <li class="flex items-center gap-2"><span class="text-brandRed font-bold">&bull;</span> Direct proprietor-supervised execution</li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- =====================================================================
+             SECTION 4: INFRASTRUCTURE
+             ===================================================================== -->
+        <section class="py-20 sm:py-28 bg-stoneBg border-b border-hairline">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+
+                    <div class="lg:col-span-6 space-y-5">
+                        <div class="eyebrow-label text-brandRed">INFRASTRUCTURE</div>
+                        <h2 class="section-heading">
+                            In-House Facility for Precision Print &amp; Garments
+                        </h2>
+                        <p class="text-sm sm:text-base text-muted leading-relaxed">
+                            Our Vadodara manufacturing setup integrates pre-press vector separation, high-mesh screen exposure, multi-station surface printing (rubber, 3D emboss, digital, and vinyl cut), and industrial lockstitch/flatlock garment &amp; bag assembly.
+                        </p>
+                        <p class="text-sm sm:text-base text-muted leading-relaxed">
+                            By keeping every production stage inside our own floor—from fabric cutting and heat curing to woven labeling and export carton packing—we eliminate third-party delays and maintain uniform quality across 50 to 50,000+ unit batches.
+                        </p>
+                    </div>
+
+                    <div class="lg:col-span-6">
+                        <div class="rounded-3xl overflow-hidden bg-white border border-hairline aspect-[16/10] shadow-sm editorial-zoom">
+                            <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=1200&q=85"
+                                 onerror="this.src='https://placehold.co/1000x625/FFFFFF/0F172A?text=In-House+Production+Facility'"
+                                 alt="Swastik Printery In-House Production Infrastructure"
+                                 class="w-full h-full object-cover">
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- =====================================================================
+             SECTION 5: WHY CHOOSE US (4-CARD ROW)
+             ===================================================================== -->
+        <section class="py-20 sm:py-24 bg-canvas border-b border-hairline">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+                <div class="text-center max-w-2xl mx-auto space-y-3 mb-14">
+                    <h2 class="section-heading">Why Choose Us</h2>
+                    <p class="section-subtitle">
+                        Empowering brands with four decades of manufacturing craft, consistent ink chemistry, and reliable pan-India &amp; export delivery.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+                    <div class="bg-stoneBg border border-hairline rounded-2xl p-6 space-y-3">
+                        <div class="flex items-center gap-1 text-brandOrange" aria-label="5 out of 5 stars">
+                            <span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span>
+                        </div>
+                        <h3 class="font-display font-bold text-lg text-ink">Proven Reliability</h3>
+                        <p class="text-xs text-muted leading-relaxed">
+                            Consistent, on-time delivery backed by 100% in-house production and piece-by-piece QC since 1987.
+                        </p>
+                    </div>
+
+                    <div class="bg-stoneBg border border-hairline rounded-2xl p-6 space-y-3">
+                        <div class="w-9 h-9 rounded-lg bg-brandRed text-white flex items-center justify-center">
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M6 9V2h12v7M6 18H4a2 2 0 01-2-2v-5a2 2 0 012-2h16a2 2 0 012 2v5a2 2 0 01-2 2h-2M6 14h12v8H6v-8z"/>
+                            </svg>
+                        </div>
+                        <h3 class="font-display font-bold text-lg text-ink">High-Impact Branding</h3>
+                        <p class="text-xs text-muted leading-relaxed">
+                            Apparel, bags, and labels that stand out with crisp Pantone-matched visuals and 80+ wash durability.
+                        </p>
+                    </div>
+
+                    <div class="bg-stoneBg border border-hairline rounded-2xl p-6 space-y-3">
+                        <div class="w-9 h-9 rounded-lg bg-brandOrange text-white flex items-center justify-center">
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <circle cx="12" cy="12" r="9"/>
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M3.6 9h16.8M3.6 15h16.8M12 3a14.5 14.5 0 010 18M12 3a14.5 14.5 0 000 18"/>
+                            </svg>
+                        </div>
+                        <h3 class="font-display font-bold text-lg text-ink">Pan-India &amp; Export</h3>
+                        <p class="text-xs text-muted leading-relaxed">
+                            Serving banks, healthcare, tourism, and industrial buyers with moisture-safe export packaging.
+                        </p>
+                    </div>
+
+                    <div class="bg-stoneBg border border-hairline rounded-2xl p-6 space-y-3">
+                        <div class="w-9 h-9 rounded-lg bg-ink text-white flex items-center justify-center">
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M13 2L4 14h7l-1 8 9-12h-7l1-8z"/>
+                            </svg>
+                        </div>
+                        <h3 class="font-display font-bold text-lg text-ink">5+ Print Techs</h3>
+                        <p class="text-xs text-muted leading-relaxed">
+                            Rubber, 3D emboss, full-color digital, vinyl cut, and commercial pre-press under one roof.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- =====================================================================
+             SECTION 6: OUR JOURNEY (SCROLL-DRIVEN VERTICAL TIMELINE)
+             ===================================================================== -->
+        <section class="py-20 sm:py-28 bg-stoneBg border-b border-hairline overflow-hidden">
+            <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+
+                <div class="text-center space-y-3 mb-16 reveal-up">
+                    <div class="inline-flex items-center justify-center gap-3 font-mono text-xs font-bold uppercase tracking-[0.2em] text-brandRed">
+                        <span class="w-6 h-[1px] bg-brandRed/50" aria-hidden="true"></span>
+                        <span>OUR JOURNEY</span>
+                        <span class="w-6 h-[1px] bg-brandRed/50" aria-hidden="true"></span>
+                    </div>
+                    <h2 class="section-heading">Our History</h2>
+                    <p class="text-sm text-muted max-w-xl mx-auto">
+                        Nearly four decades of continuous print innovation and custom manufacturing growth from Vadodara, Gujarat.
+                    </p>
+                </div>
+
+                <!-- Vertical Timeline with Scroll-Driven Progress Line -->
+                <div id="journey-timeline" class="relative">
+                    <!-- Center Track (Desktop) / Left Track (Mobile) -->
+                    <div class="absolute left-4 md:left-1/2 top-0 bottom-0 w-[2px] bg-hairline md:-translate-x-1/2 overflow-hidden" aria-hidden="true">
+                        <div id="journey-progress-line" class="w-full bg-gradient-to-b from-brandRed via-brandOrange to-brandRed transition-all duration-150 ease-out" style="height: 0%;"></div>
+                    </div>
+
+                    <div class="space-y-8 md:space-y-10">
+
+                        <!-- 1987 (Left) -->
+                        <div class="timeline-item reveal-left relative flex flex-col md:flex-row md:items-center md:justify-between pl-12 md:pl-0">
+                            <span class="timeline-dot absolute left-[10px] md:left-1/2 top-6 md:top-1/2 w-3.5 h-3.5 rounded-full bg-hairline border-2 border-stoneBg md:-translate-x-1/2 md:-translate-y-1/2 z-10"></span>
+                            <div class="timeline-card md:w-[45%] bg-white border border-hairline rounded-2xl p-6 shadow-sm">
+                                <div class="font-display font-extrabold text-2xl text-brandRed">1987</div>
+                                <h3 class="font-display font-bold text-base text-ink mt-1">Founded in Vadodara</h3>
+                                <p class="text-xs text-muted leading-relaxed mt-1.5">
+                                    Established by Prashant M. Soni as a dedicated commercial screen and job-work printing press in Raopura, Vadodara.
+                                </p>
+                            </div>
+                            <div class="hidden md:block md:w-[45%]"></div>
+                        </div>
+
+                        <!-- 1995 (Right) -->
+                        <div class="timeline-item reveal-right relative flex flex-col md:flex-row md:items-center md:justify-between pl-12 md:pl-0">
+                            <span class="timeline-dot absolute left-[10px] md:left-1/2 top-6 md:top-1/2 w-3.5 h-3.5 rounded-full bg-hairline border-2 border-stoneBg md:-translate-x-1/2 md:-translate-y-1/2 z-10"></span>
+                            <div class="hidden md:block md:w-[45%]"></div>
+                            <div class="timeline-card md:w-[45%] bg-white border border-hairline rounded-2xl p-6 shadow-sm">
+                                <div class="font-display font-extrabold text-2xl text-brandOrange">1995</div>
+                                <h3 class="font-display font-bold text-base text-ink mt-1">Apparel &amp; Uniform Division</h3>
+                                <p class="text-xs text-muted leading-relaxed mt-1.5">
+                                    Expanded into in-house garment cutting, stitching, and bulk corporate polo T-shirt and promotional cap manufacturing.
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- 2004 (Left) -->
+                        <div class="timeline-item reveal-left relative flex flex-col md:flex-row md:items-center md:justify-between pl-12 md:pl-0">
+                            <span class="timeline-dot absolute left-[10px] md:left-1/2 top-6 md:top-1/2 w-3.5 h-3.5 rounded-full bg-hairline border-2 border-stoneBg md:-translate-x-1/2 md:-translate-y-1/2 z-10"></span>
+                            <div class="timeline-card md:w-[45%] bg-white border border-hairline rounded-2xl p-6 shadow-sm">
+                                <div class="font-display font-extrabold text-2xl text-ink">2004</div>
+                                <h3 class="font-display font-bold text-base text-ink mt-1">Customized Bag Manufacturing</h3>
+                                <p class="text-xs text-muted leading-relaxed mt-1.5">
+                                    Launched dedicated bag stitching lines for padded laptop backpacks, executive office bags, industrial cases, and eco jute totes.
+                                </p>
+                            </div>
+                            <div class="hidden md:block md:w-[45%]"></div>
+                        </div>
+
+                        <!-- 2012 (Right) -->
+                        <div class="timeline-item reveal-right relative flex flex-col md:flex-row md:items-center md:justify-between pl-12 md:pl-0">
+                            <span class="timeline-dot absolute left-[10px] md:left-1/2 top-6 md:top-1/2 w-3.5 h-3.5 rounded-full bg-hairline border-2 border-stoneBg md:-translate-x-1/2 md:-translate-y-1/2 z-10"></span>
+                            <div class="hidden md:block md:w-[45%]"></div>
+                            <div class="timeline-card md:w-[45%] bg-white border border-hairline rounded-2xl p-6 shadow-sm">
+                                <div class="font-display font-extrabold text-2xl text-brandRed">2012</div>
+                                <h3 class="font-display font-bold text-base text-ink mt-1">Multi-Tech Print Lab</h3>
+                                <p class="text-xs text-muted leading-relaxed mt-1.5">
+                                    Integrated high-density rubber, 3D emboss &amp; puff, full-color digital, and precision vinyl cut printing under one roof.
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- 2019 (Left) -->
+                        <div class="timeline-item reveal-left relative flex flex-col md:flex-row md:items-center md:justify-between pl-12 md:pl-0">
+                            <span class="timeline-dot absolute left-[10px] md:left-1/2 top-6 md:top-1/2 w-3.5 h-3.5 rounded-full bg-hairline border-2 border-stoneBg md:-translate-x-1/2 md:-translate-y-1/2 z-10"></span>
+                            <div class="timeline-card md:w-[45%] bg-white border border-hairline rounded-2xl p-6 shadow-sm">
+                                <div class="font-display font-extrabold text-2xl text-brandOrange">2019</div>
+                                <h3 class="font-display font-bold text-base text-ink mt-1">Labels, Gifts &amp; Institutional Scale</h3>
+                                <p class="text-xs text-muted leading-relaxed mt-1.5">
+                                    Scaled woven garment labels, embossed hang tags, and curated corporate onboarding gift kits for banking, healthcare, and industrial leaders.
+                                </p>
+                            </div>
+                            <div class="hidden md:block md:w-[45%]"></div>
+                        </div>
+
+                        <!-- Today (Center) -->
+                        <div class="timeline-item reveal-up relative flex justify-center pt-4">
+                            <div class="timeline-card relative z-10 bg-ink text-white rounded-2xl p-6 sm:p-7 max-w-md w-full text-center shadow-lg">
+                                <div class="font-display font-extrabold text-2xl text-brandOrange">2026 &amp; Beyond</div>
+                                <h3 class="font-display font-bold text-base text-white mt-1">One Destination &bull; All Solutions</h3>
+                                <p class="text-xs text-slate-300 leading-relaxed mt-1.5">
+                                    Delivering end-to-end custom manufacturing and commercial printing across India and export markets with direct WhatsApp &amp; digital bulk quoting.
+                                </p>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- =====================================================================
+             SECTION 7: LET'S BUILD SOMETHING GREAT TOGETHER (CTA BANNER)
+             ===================================================================== -->
+        <section class="py-16 sm:py-20 bg-brandRed text-white">
+            <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-5">
+                <h2 class="font-display font-extrabold text-3xl sm:text-4xl leading-tight">
+                    Let's Build Something <span class="italic font-bold text-amber-200">Great Together</span>
+                </h2>
+                <p class="text-sm sm:text-base text-white/90 max-w-xl mx-auto leading-relaxed">
+                    Ready to launch your next uniform, bag, label, or corporate gift order? Connect directly with our Vadodara production desk.
+                </p>
+                <div class="flex flex-wrap items-center justify-center gap-3.5 pt-2">
+                    <a href="index.html#quote" class="bg-white hover:bg-stoneBg text-ink font-semibold text-xs sm:text-sm px-7 py-3.5 rounded-full shadow-sm transition-colors">
+                        Request Bulk Quote &rarr;
+                    </a>
+                    <a href="https://wa.me/919824324331" target="_blank" rel="noopener noreferrer" class="bg-ink hover:bg-slate-800 text-white font-semibold text-xs sm:text-sm px-7 py-3.5 rounded-full transition-colors">
+                        Chat on WhatsApp
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- =====================================================================
+         FOOTER
+         ===================================================================== -->
+    <footer class="bg-ink text-slate-400 py-14 border-t border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-8 pb-10 border-b border-white/10">
+                <div>
+                    <div class="font-display font-extrabold text-xl text-white tracking-tight">
+                        SWASTIK <span class="text-brandRed">PRINTERY</span>
+                    </div>
+                    <p class="text-xs text-slate-400 mt-1.5 max-w-md">
+                        Manufacturers, Suppliers &amp; Exporters of Customized Apparel, Bags, Labels, Corporate Gifts &amp; Commercial Printing Solutions since 1987.
+                    </p>
+                </div>
+                <div class="flex flex-wrap gap-6 font-mono text-xs uppercase tracking-wider">
+                    <a href="index.html" class="hover:text-white transition-colors">Home</a>
+                    <a href="about.html" class="text-white transition-colors">About</a>
+                    <a href="products.html" class="hover:text-white transition-colors">Products</a>
+                    <a href="index.html#printing-studio" class="hover:text-white transition-colors">Print Tech</a>
+                    <a href="index.html#quote" class="hover:text-white transition-colors">Get Quote</a>
+                </div>
+            </div>
+            <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs font-mono">
+                <span>&copy; 2026 SWASTIK PRINTERY (swastikprintery.com). ALL RIGHTS RESERVED.</span>
+                <span>RAOPURA, VADODARA &bull; GUJARAT, INDIA</span>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        window.toggleMobileMenu = function toggleMobileMenu() {
+            const menu = document.getElementById('mobile-menu');
+            if (menu) menu.classList.toggle('hidden');
+        };
+
+        const revealObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('is-visible');
+                    revealObserver.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.12, rootMargin: '0px 0px -30px 0px' });
+
+        document.querySelectorAll('.reveal-up, .reveal-left, .reveal-right').forEach(el => {
+            revealObserver.observe(el);
+        });
+
+        // Scroll-Driven Journey Timeline Progress & Milestone Highlight
+        let journeyTicking = false;
+        function syncJourneyOnScroll() {
+            journeyTicking = false;
+            const timeline = document.getElementById('journey-timeline');
+            const progressLine = document.getElementById('journey-progress-line');
+            const items = document.querySelectorAll('.timeline-item');
+            if (!timeline || !items.length) return;
+
+            const rect = timeline.getBoundingClientRect();
+            const vh = window.innerHeight || document.documentElement.clientHeight;
+            const focalY = vh * 0.56;
+
+            if (progressLine && rect.height > 0) {
+                const ratio = Math.min(1, Math.max(0, (focalY - rect.top) / rect.height));
+                progressLine.style.height = `${Math.round(ratio * 100)}%`;
+            }
+
+            let activeIdx = -1;
+            let bestDist = Infinity;
+
+            items.forEach((item, idx) => {
+                const itemRect = item.getBoundingClientRect();
+                const itemCenter = itemRect.top + itemRect.height * 0.5;
+                const reached = itemCenter <= focalY + 40;
+                item.classList.toggle('is-reached', reached);
+
+                const dist = Math.abs(itemCenter - focalY);
+                if (itemRect.top < vh * 0.85 && itemRect.bottom > 0 && dist < bestDist) {
+                    bestDist = dist;
+                    activeIdx = idx;
+                }
+            });
+
+            items.forEach((item, idx) => {
+                item.classList.toggle('is-active', idx === activeIdx);
+            });
+        }
+
+        window.addEventListener('scroll', () => {
+            if (!journeyTicking) {
+                window.requestAnimationFrame(syncJourneyOnScroll);
+                journeyTicking = true;
+            }
+        }, { passive: true });
+        window.addEventListener('resize', syncJourneyOnScroll, { passive: true });
+        syncJourneyOnScroll();
+    </script>
+</body>
+</html>

@@ -292,3 +292,79 @@ html, body {
         display: block;
     }
 }
+
+/* About Page: Foundation Hub & Animated Connector */
+@keyframes foundationPulse {
+    0%, 100% {
+        box-shadow: 0 0 0 0 rgba(234, 88, 12, 0.35), 0 0 36px rgba(234, 88, 12, 0.18);
+    }
+    50% {
+        box-shadow: 0 0 0 12px rgba(234, 88, 12, 0), 0 0 48px rgba(200, 35, 35, 0.28);
+    }
+}
+@keyframes spinSlow {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+@keyframes connectorFlow {
+    0% { stroke-dashoffset: 36; }
+    100% { stroke-dashoffset: 0; }
+}
+.foundation-hub {
+    animation: foundationPulse 2.8s ease-in-out infinite;
+}
+.foundation-ring-spin {
+    animation: spinSlow 24s linear infinite;
+}
+.foundation-flow-line {
+    stroke-dasharray: 10 10;
+    animation: connectorFlow 1.5s linear infinite;
+}
+.foundation-card {
+    transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1),
+                box-shadow 0.4s cubic-bezier(0.22, 1, 0.36, 1),
+                border-color 0.35s ease,
+                background-color 0.35s ease;
+}
+.foundation-card:hover {
+    transform: translateY(-6px);
+    background-color: rgba(255, 255, 255, 0.05);
+    border-color: rgba(234, 88, 12, 0.45);
+    box-shadow: 0 24px 48px -20px rgba(0, 0, 0, 0.6);
+}
+.foundation-card .foundation-icon {
+    transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.foundation-card:hover .foundation-icon {
+    transform: scale(1.08) rotate(-3deg);
+}
+
+/* About Page: Scroll-Driven Journey Timeline */
+.timeline-item .timeline-card {
+    transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1),
+                box-shadow 0.5s cubic-bezier(0.22, 1, 0.36, 1),
+                border-color 0.4s ease;
+}
+.timeline-item.is-active .timeline-card {
+    transform: translateY(-4px) scale(1.015);
+    border-color: rgba(200, 35, 35, 0.35);
+    box-shadow: 0 20px 40px -20px rgba(15, 23, 42, 0.18);
+}
+.timeline-dot {
+    transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1),
+                box-shadow 0.4s ease,
+                background-color 0.35s ease;
+}
+.timeline-item.is-reached .timeline-dot {
+    background-color: #C82323;
+}
+.timeline-item.is-active .timeline-dot {
+    transform: scale(1.45);
+    background-color: #C82323;
+    box-shadow: 0 0 0 7px rgba(200, 35, 35, 0.16);
+}
+@media (min-width: 768px) {
+    .timeline-item.is-active .timeline-dot {
+        transform: translate(-50%, -50%) scale(1.45);
+    }
+}
