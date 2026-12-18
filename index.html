@@ -146,7 +146,7 @@
     <!-- =====================================================================
          SECTION 1: FULL-SCREEN VIDEO BACKGROUND HERO BANNER
          ===================================================================== -->
-    <section id="top" class="relative bg-ink text-white border-b border-hairline overflow-hidden min-h-[calc(100svh-98px)] flex items-center">
+    <section id="top" class="relative bg-ink text-white overflow-hidden min-h-[calc(100svh-98px)] flex items-center">
         <!-- Full-Screen Background Video -->
         <video class="absolute inset-0 w-full h-full object-cover"
                autoplay
@@ -163,7 +163,7 @@
         <div class="absolute inset-0 bg-gradient-to-t from-ink/80 via-transparent to-ink/35" aria-hidden="true"></div>
 
         <!-- Foreground Hero Content -->
-        <div class="relative z-10 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 lg:py-20">
+        <div class="relative z-10 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-14 pb-28 lg:pt-20 lg:pb-36">
             <div class="max-w-3xl space-y-6">
                 <div class="eyebrow-label text-brandOrange">
                     EST. 1987 &bull; VADODARA &bull; IN-HOUSE MANUFACTURING
@@ -200,6 +200,26 @@
                     </div>
                 </div>
             </div>
+        </div>
+
+        <!-- Centered Rotated Diamond Brand Mark Above Bottom Apex -->
+        <a href="#heritage" aria-label="Scroll to Heritage" class="absolute bottom-11 sm:bottom-14 left-1/2 -translate-x-1/2 z-20 group">
+            <div class="w-12 h-12 sm:w-14 sm:h-14 bg-ink border border-white/15 rotate-45 rounded-lg flex items-center justify-center shadow-xl transition-transform duration-300 group-hover:scale-110">
+                <svg class="w-6 h-6 -rotate-45" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <path d="M32 8C37 14 38 22 33 28L46 21C52 18 57 12 58 6C56 17 50 26 40 30L32 32V8Z" fill="#C82323"/>
+                    <path d="M56 32C50 37 42 38 36 33L43 46C46 52 52 57 58 58C47 56 38 50 34 40L32 32H56Z" fill="#EA580C"/>
+                    <path d="M32 56C27 50 26 42 31 36L18 43C12 46 7 52 6 58C8 47 14 38 24 34L32 32V56Z" fill="#C82323"/>
+                    <path d="M8 32C14 27 22 26 28 31L21 18C18 12 12 7 6 6C17 8 26 14 30 24L32 32H8Z" fill="#EA580C"/>
+                    <circle cx="32" cy="32" r="5.5" fill="#FFFFFF"/>
+                </svg>
+            </div>
+        </a>
+
+        <!-- V-Shaped Chevron Bottom Cut -->
+        <div class="absolute bottom-0 left-0 right-0 z-10 pointer-events-none leading-none" aria-hidden="true">
+            <svg viewBox="0 0 1440 80" preserveAspectRatio="none" class="w-full h-12 sm:h-16 lg:h-20 block">
+                <polygon points="0,0 720,80 1440,0 1440,80 0,80" fill="#F7F5F2"/>
+            </svg>
         </div>
     </section>
 
