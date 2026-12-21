@@ -39,7 +39,7 @@
             id: "g6",
             category: "bags",
             title: "Executive Messenger & Travel Bags",
-            img: "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=1200&q=85"
+            img: "https://images.unsplash.com/photo-1531938716357-224c16b5ace3?auto=format&fit=crop&w=1200&q=85"
         },
         {
             id: "g7",
@@ -51,7 +51,7 @@
             id: "g8",
             category: "gifts",
             title: "Employee Onboarding Gift Sets",
-            img: "https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&fit=crop&w=1200&q=85"
+            img: "https://images.unsplash.com/photo-1544654203-c23203328adf?auto=format&fit=crop&w=1200&q=85"
         },
         {
             id: "g9",

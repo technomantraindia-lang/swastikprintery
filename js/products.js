@@ -54,7 +54,7 @@
             print: "3D Emboss & Puff, High-Density Rubber",
             moq: "50 Pieces",
             apps: "Winter Uniforms, Campus Merch, Tech Teams",
-            img: "https://images.unsplash.com/photo-1556905055-8f358a7a47b2?auto=format&fit=crop&w=900&q=85",
+            img: "https://images.unsplash.com/photo-1620799140408-edc6dcb6d633?auto=format&fit=crop&w=900&q=85",
             quoteCategory: "Apparel & Uniforms"
         },
         {
@@ -93,7 +93,7 @@
             print: "Heat-Transfer Vinyl, Metal Badge, Screen",
             moq: "50 Pieces",
             apps: "Sales Force Kits, Executive Travel, Pharma Reps",
-            img: "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=900&q=85",
+            img: "https://images.unsplash.com/photo-1531938716357-224c16b5ace3?auto=format&fit=crop&w=900&q=85",
             quoteCategory: "Customized Bags"
         },
         {
@@ -106,7 +106,7 @@
             print: "Pigment Screen Print, Digital Transfer",
             moq: "100 Pieces",
             apps: "Retail Packaging, Exhibitions, Grocery & Agro",
-            img: "https://images.unsplash.com/photo-1597484661643-2f5fef640dd1?auto=format&fit=crop&w=900&q=85",
+            img: "https://images.unsplash.com/photo-1544816155-12df9643f363?auto=format&fit=crop&w=900&q=85",
             quoteCategory: "Customized Bags"
         },
         {
@@ -132,7 +132,7 @@
             print: "Wash-Fast Screen & Pigment Printing",
             moq: "200 Pieces",
             apps: "Hotels, Banquets, Corporate Dining, Events",
-            img: "https://images.unsplash.com/photo-1503694978374-8a2fa686963a?auto=format&fit=crop&w=900&q=85",
+            img: "https://images.unsplash.com/photo-1550966871-3ed3cdb5ed0c?auto=format&fit=crop&w=900&q=85",
             quoteCategory: "Labels, Tags & Napkins"
         },
         {
@@ -145,8 +145,21 @@
             print: "Laser Engraving, UV Digital, Foil Emboss",
             moq: "25 Kits",
             apps: "Employee Joining Kits, Annual General Meetings",
-            img: "https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&fit=crop&w=900&q=85",
+            img: "https://images.unsplash.com/photo-1544654203-c23203328adf?auto=format&fit=crop&w=900&q=85",
             quoteCategory: "Corporate Gift Sets"
+        },
+        {
+            id: "promotional-umbrellas",
+            category: "gifts",
+            division: "PROMOTIONAL & GIFT ITEMS",
+            title: "Corporate & Promotional Umbrellas",
+            summary: "2-fold, 3-fold & golf umbrellas • UV-coated pongee canopy • Multi-panel screen & digital logo branding.",
+            materials: "190T Pongee / Nylon Fabric, Fiberglass & Steel Ribs",
+            print: "Multi-Color Screen Print, Heat-Transfer Vinyl",
+            moq: "50 Pieces",
+            apps: "Monsoon Dealer Schemes, Corporate Gifting, Outdoor Events",
+            img: "https://images.unsplash.com/photo-1517398629-9d24ea1f4f94?auto=format&fit=crop&w=900&q=85",
+            quoteCategory: "Custom Umbrellas"
         },
         {
             id: "commercial-print-finishes",

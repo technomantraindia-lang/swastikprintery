@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services &amp; Solutions — Swastik Printery (One Destination • All Solutions)</title>
+    <meta name="description" content="Swastik Printery — Manufacturer & Suppliers of Corporate T-shirts, Custom Caps, Gift Items, Custom Bags, Uniforms, and Promotional Umbrellas in Vadodara since 1987.">
+
+    <!-- Google Fonts: Outfit, Plus Jakarta Sans & JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Outfit:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Safe Early Function Stub -->
+    <script>
+        window.toggleMobileMenu = function() {};
+    </script>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        display: ['Outfit', 'sans-serif'],
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                        mono: ['JetBrains Mono', 'monospace'],
+                    },
+                    colors: {
+                        canvas: '#FFFFFF',
+                        stoneBg: '#F7F5F2',
+                        ink: '#0F172A',
+                        muted: '#475569',
+                        brandRed: '#C82323',
+                        brandRedDark: '#991B1B',
+                        brandOrange: '#EA580C',
+                        hairline: '#E2E8F0',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="font-sans text-ink bg-canvas selection:bg-brandRed selection:text-white">
+
+    <!-- =====================================================================
+         TOP UTILITY & STICKY NAVIGATION BAR
+         ===================================================================== -->
+    <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-hairline">
+        <!-- Micro Contact Strip -->
+        <div class="bg-ink text-slate-300 text-[11px] font-mono py-1.5 border-b border-white/10">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-wrap items-center justify-between gap-2">
+                <div class="flex items-center gap-4">
+                    <span>EST. 1987 &bull; VADODARA, GUJARAT</span>
+                    <span class="hidden sm:inline text-white/30">|</span>
+                    <span class="hidden sm:inline">MANUFACTURERS &bull; SUPPLIERS &bull; EXPORTERS</span>
+                </div>
+                <div class="flex items-center gap-4">
+                    <a href="tel:+919824324331" class="hover:text-white transition-colors">+91 98243 24331</a>
+                    <span class="text-white/30">|</span>
+                    <a href="mailto:swastikprintery_pmsoni@yahoo.com" class="hidden md:inline hover:text-white transition-colors">swastikprintery_pmsoni@yahoo.com</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Primary Navigation -->
+        <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-18 py-3.5 flex items-center justify-between">
+            <a href="index.html" class="flex items-center gap-3 group">
+                <div class="w-10 h-10 rounded-lg bg-ink flex items-center justify-center shrink-0 transition-transform duration-300 group-hover:scale-105">
+                    <svg class="w-6 h-6" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                        <path d="M32 8C37 14 38 22 33 28L46 21C52 18 57 12 58 6C56 17 50 26 40 30L32 32V8Z" fill="#C82323"/>
+                        <path d="M56 32C50 37 42 38 36 33L43 46C46 52 52 57 58 58C47 56 38 50 34 40L32 32H56Z" fill="#EA580C"/>
+                        <path d="M32 56C27 50 26 42 31 36L18 43C12 46 7 52 6 58C8 47 14 38 24 34L32 32V56Z" fill="#C82323"/>
+                        <path d="M8 32C14 27 22 26 28 31L21 18C18 12 12 7 6 6C17 8 26 14 30 24L32 32H8Z" fill="#EA580C"/>
+                        <circle cx="32" cy="32" r="5.5" fill="#FFFFFF"/>
+                    </svg>
+                </div>
+                <div>
+                    <span class="font-display font-extrabold text-lg sm:text-xl tracking-tight text-ink block leading-none">
+                        SWASTIK <span class="text-brandRed">PRINTERY</span>
+                    </span>
+                    <span class="font-mono text-[10px] uppercase tracking-[0.16em] text-muted block mt-1">
+                        One Destination &bull; All Solutions
+                    </span>
+                </div>
+            </a>
+
+            <!-- Desktop Links -->
+            <div class="hidden lg:flex items-center gap-6 text-sm font-medium text-muted">
+                <a href="index.html" class="hover:text-ink transition-colors">Home</a>
+                <a href="about.html" class="hover:text-ink transition-colors">About</a>
+                <a href="services.html" class="text-brandRed font-semibold border-b-2 border-brandRed pb-0.5">Services</a>
+                <a href="products.html" class="hover:text-ink transition-colors">Products</a>
+                <a href="clients.html" class="hover:text-ink transition-colors">Clients</a>
+                <a href="gallery.html" class="hover:text-ink transition-colors">Gallery</a>
+                <a href="contact.html" class="hover:text-ink transition-colors">Contact</a>
+            </div>
+
+            <!-- Action Buttons -->
+            <div class="hidden sm:flex items-center gap-3">
+                <a href="https://wa.me/919824324331" target="_blank" rel="noopener noreferrer" class="font-mono text-xs font-semibold text-ink hover:text-brandRed px-3 py-2 transition-colors">
+                    WHATSAPP DESK
+                </a>
+                <a href="contact.html#contact-form" class="bg-brandRed hover:bg-brandRedDark text-white text-xs font-semibold uppercase tracking-wider px-5 py-2.5 rounded-lg transition-colors">
+                    Bulk Quote &rarr;
+                </a>
+            </div>
+
+            <!-- Mobile Hamburger -->
+            <button type="button" onclick="toggleMobileMenu()" aria-label="Toggle Menu" class="lg:hidden p-2.5 rounded-lg border border-hairline text-ink hover:bg-stoneBg">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
+                </svg>
+            </button>
+        </nav>
+
+        <!-- Mobile Drawer -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-hairline px-4 pt-4 pb-6 space-y-3">
+            <a href="index.html" onclick="toggleMobileMenu()" class="block py-2 text-sm font-semibold text-ink">Home</a>
+            <a href="about.html" onclick="toggleMobileMenu()" class="block py-2 text-sm font-semibold text-ink">About Us</a>
+            <a href="services.html" onclick="toggleMobileMenu()" class="block py-2 text-sm font-semibold text-brandRed">Services &amp; Solutions</a>
+            <a href="products.html" onclick="toggleMobileMenu()" class="block py-2 text-sm font-semibold text-ink">Products</a>
+            <a href="clients.html" onclick="toggleMobileMenu()" class="block py-2 text-sm font-semibold text-ink">Clients</a>
+            <a href="gallery.html" onclick="toggleMobileMenu()" class="block py-2 text-sm font-semibold text-ink">Gallery</a>
+            <a href="contact.html" onclick="toggleMobileMenu()" class="block py-2 text-sm font-semibold text-ink">Contact</a>
+            <div class="pt-3 border-t border-hairline flex flex-col gap-2.5">
+                <a href="contact.html#contact-form" onclick="toggleMobileMenu()" class="w-full text-center bg-brandRed text-white text-sm font-semibold py-3 rounded-lg">Request Bulk Quote</a>
+                <a href="https://wa.me/919824324331" target="_blank" rel="noopener noreferrer" class="w-full text-center bg-ink text-white text-sm font-semibold py-3 rounded-lg">Chat on WhatsApp</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- =====================================================================
+             SERVICES HERO HEADER + QUICK JUMP BAR
+             ===================================================================== -->
+        <section class="pt-14 pb-12 sm:pt-20 sm:pb-14 bg-stoneBg border-b border-hairline">
+            <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-5">
+                <nav aria-label="Breadcrumb" class="font-mono text-[11px] uppercase tracking-[0.16em] text-muted">
+                    <a href="index.html" class="hover:text-ink transition-colors">Home</a>
+                    <span class="mx-2 text-muted/50">/</span>
+                    <span class="text-ink font-semibold">Services</span>
+                </nav>
+
+                <div class="inline-flex items-center justify-center gap-3 font-mono text-xs font-bold uppercase tracking-[0.18em] text-brandRed">
+                    <span class="w-6 h-[1px] bg-brandRed/50" aria-hidden="true"></span>
+                    <span>MANUFACTURER &amp; SUPPLIERS</span>
+                    <span class="w-6 h-[1px] bg-brandRed/50" aria-hidden="true"></span>
+                </div>
+
+                <h1 class="font-display font-extrabold text-3xl sm:text-5xl lg:text-[3.25rem] leading-[1.1] tracking-tight text-ink">
+                    One Destination, <span class="text-brandRed italic font-bold">All Solutions.</span>
+                </h1>
+
+                <p class="text-sm sm:text-base text-muted max-w-2xl mx-auto leading-relaxed">
+                    Six core manufacturing and custom-branding verticals engineered in-house from Vadodara—delivering consistent quality, wash-fast prints, and on-time bulk dispatch.
+                </p>
+            </div>
+        </section>
+
+        <!-- =====================================================================
+             6 DETAILED SERVICE SECTIONS
+             ===================================================================== -->
+        <section class="py-16 sm:py-24 bg-canvas">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-20 sm:space-y-24">
+
+                <!-- 01. Corporate T-Shirts -->
+                <article id="corporate-tshirts" class="scroll-mt-28 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center reveal-up">
+                    <div class="lg:col-span-6">
+                        <div class="rounded-3xl overflow-hidden bg-stoneBg border border-hairline aspect-[4/3] editorial-zoom shadow-sm">
+                            <img src="https://images.unsplash.com/photo-1618354691373-d851c5c3a990?auto=format&fit=crop&w=1000&q=85"
+                                 onerror="this.src='https://placehold.co/900x675/F7F5F2/0F172A?text=Corporate+T-Shirts'"
+                                 alt="Corporate T-Shirts Manufacturing"
+                                 class="w-full h-full object-cover">
+                        </div>
+                    </div>
+                    <div class="lg:col-span-6 space-y-5">
+                        <div class="eyebrow-label text-brandRed">01 // APPAREL VERTICAL</div>
+                        <h2 class="section-heading">Corporate T-Shirts</h2>
+                        <p class="text-sm sm:text-base text-muted leading-relaxed">
+                            Custom-stitched polo T-shirts, round-neck promotional tees, and dry-fit event jerseys tailored from combed cotton pique, single jersey, and breathable polyester fabrics. Engineered with Pantone-matched brand colors and crack-free logos.
+                        </p>
+                        <div class="grid grid-cols-2 gap-4 pt-2 border-t border-hairline text-xs">
+                            <div>
+                                <div class="font-mono text-[10px] uppercase tracking-wider text-muted">FABRIC OPTIONS</div>
+                                <div class="font-semibold text-ink mt-1">160–260 GSM Cotton, Pique, Dry-Fit</div>
+                            </div>
+                            <div>
+                                <div class="font-mono text-[10px] uppercase tracking-wider text-muted">BRANDING TECH</div>
+                                <div class="font-semibold text-ink mt-1">Rubber, Digital, Vinyl, Embroidery</div>
+                            </div>
+                        </div>
+                        <div class="pt-2 flex flex-wrap gap-3">
+                            <a href="contact.html#contact-form" class="bg-brandRed hover:bg-brandRedDark text-white font-semibold text-xs sm:text-sm px-6 py-3 rounded-lg transition-colors">
+                                Quote Corporate T-Shirts &rarr;
+                            </a>
+                            <a href="products.html" class="bg-stoneBg hover:bg-slate-200/70 text-ink font-semibold text-xs sm:text-sm px-5 py-3 rounded-lg transition-colors">
+                                View Specs
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 02. Custom Caps -->
+                <article id="custom-caps" class="scroll-mt-28 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center reveal-up">
+                    <div class="lg:col-span-6 lg:order-2">
+                        <div class="rounded-3xl overflow-hidden bg-stoneBg border border-hairline aspect-[4/3] editorial-zoom shadow-sm">
+                            <img src="https://images.unsplash.com/photo-1588850561407-ed78c282e89b?auto=format&fit=crop&w=1000&q=85"
+                                 onerror="this.src='https://placehold.co/900x675/F7F5F2/0F172A?text=Custom+Caps'"
+                                 alt="Custom Promotional and Dealer Caps"
+                                 class="w-full h-full object-cover">
+                        </div>
+                    </div>
+                    <div class="lg:col-span-6 lg:order-1 space-y-5">
+                        <div class="eyebrow-label text-brandOrange">02 // HEADWEAR VERTICAL</div>
+                        <h2 class="section-heading">Custom Caps</h2>
+                        <p class="text-sm sm:text-base text-muted leading-relaxed">
+                            5-panel and 6-panel cotton twill caps, trucker mesh caps, and dealer promotional headwear with structured buckram fronts, contrast sandwich visors, and adjustable Velcro or metal buckle closures.
+                        </p>
+                        <div class="grid grid-cols-2 gap-4 pt-2 border-t border-hairline text-xs">
+                            <div>
+                                <div class="font-mono text-[10px] uppercase tracking-wider text-muted">MATERIALS</div>
+                                <div class="font-semibold text-ink mt-1">Heavy Cotton Twill, Polyester Mesh</div>
+                            </div>
+                            <div>
+                                <div class="font-mono text-[10px] uppercase tracking-wider text-muted">APPLICATIONS</div>
+                                <div class="font-semibold text-ink mt-1">Dealer Schemes, Outdoor Events, Teams</div>
+                            </div>
+                        </div>
+                        <div class="pt-2 flex flex-wrap gap-3">
+                            <a href="contact.html#contact-form" class="bg-brandRed hover:bg-brandRedDark text-white font-semibold text-xs sm:text-sm px-6 py-3 rounded-lg transition-colors">
+                                Quote Custom Caps &rarr;
+                            </a>
+                            <a href="products.html" class="bg-stoneBg hover:bg-slate-200/70 text-ink font-semibold text-xs sm:text-sm px-5 py-3 rounded-lg transition-colors">
+                                View Specs
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 03. Gift Items -->
+                <article id="gift-items" class="scroll-mt-28 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center reveal-up">
+                    <div class="lg:col-span-6">
+                        <div class="rounded-3xl overflow-hidden bg-stoneBg border border-hairline aspect-[4/3] editorial-zoom shadow-sm">
+                            <img src="https://images.unsplash.com/photo-1544654203-c23203328adf?auto=format&fit=crop&w=1000&q=85"
+                                 onerror="this.src='https://placehold.co/900x675/F7F5F2/0F172A?text=Corporate+Gift+Items'"
+                                 alt="Corporate Gift Items and Onboarding Sets"
+                                 class="w-full h-full object-cover">
+                        </div>
+                    </div>
+                    <div class="lg:col-span-6 space-y-5">
+                        <div class="eyebrow-label text-brandRed">03 // CORPORATE GIFTING</div>
+                        <h2 class="section-heading">Gift Items</h2>
+                        <p class="text-sm sm:text-base text-muted leading-relaxed">
+                            Curated corporate gift sets, employee onboarding welcome boxes, festive dealer hampers, engraved metal pens, leatherette diaries, insulated steel flasks, and custom rigid presentation packaging.
+                        </p>
+                        <div class="grid grid-cols-2 gap-4 pt-2 border-t border-hairline text-xs">
+                            <div>
+                                <div class="font-mono text-[10px] uppercase tracking-wider text-muted">BRANDING TECH</div>
+                                <div class="font-semibold text-ink mt-1">Laser Engraving, UV Digital, Foil Emboss</div>
+                            </div>
+                            <div>
+                                <div class="font-mono text-[10px] uppercase tracking-wider text-muted">OCCASIONS</div>
+                                <div class="font-semibold text-ink mt-1">Joining Kits, AGMs, Festive Gifting</div>
+                            </div>
+                        </div>
+                        <div class="pt-2 flex flex-wrap gap-3">
+                            <a href="contact.html#contact-form" class="bg-brandRed hover:bg-brandRedDark text-white font-semibold text-xs sm:text-sm px-6 py-3 rounded-lg transition-colors">
+                                Quote Gift Items &rarr;
+                            </a>
+                            <a href="products.html" class="bg-stoneBg hover:bg-slate-200/70 text-ink font-semibold text-xs sm:text-sm px-5 py-3 rounded-lg transition-colors">
+                                View Specs
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 04. Custom Bags -->
+                <article id="custom-bags" class="scroll-mt-28 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center reveal-up">
+                    <div class="lg:col-span-6 lg:order-2">
+                        <div class="rounded-3xl overflow-hidden bg-stoneBg border border-hairline aspect-[4/3] editorial-zoom shadow-sm">
+                            <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=1000&q=85"
+                                 onerror="this.src='https://placehold.co/900x675/F7F5F2/0F172A?text=Custom+Bags'"
+                                 alt="Custom Laptop Backpacks and Jute Bags"
+                                 class="w-full h-full object-cover">
+                        </div>
+                    </div>
+                    <div class="lg:col-span-6 lg:order-1 space-y-5">
+                        <div class="eyebrow-label text-brandOrange">04 // BAG MANUFACTURING</div>
+                        <h2 class="section-heading">Custom Bags</h2>
+                        <p class="text-sm sm:text-base text-muted leading-relaxed">
+                            In-house stitched padded laptop backpacks, executive office messenger bags, travel duffels, specialized industrial instrument cases, and eco-friendly laminated jute &amp; canvas tote bags built with heavy-duty zippers and reinforced seams.
+                        </p>
+                        <div class="grid grid-cols-2 gap-4 pt-2 border-t border-hairline text-xs">
+                            <div>
+                                <div class="font-mono text-[10px] uppercase tracking-wider text-muted">MATERIALS</div>
+                                <div class="font-semibold text-ink mt-1">1680D Nylon, Polyester, Jute, Canvas</div>
+                            </div>
+                            <div>
+                                <div class="font-mono text-[10px] uppercase tracking-wider text-muted">BRANDING TECH</div>
+                                <div class="font-semibold text-ink mt-1">Screen Print, Emboss Patch, Metal Badge</div>
+                            </div>
+                        </div>
+                        <div class="pt-2 flex flex-wrap gap-3">
+                            <a href="contact.html#contact-form" class="bg-brandRed hover:bg-brandRedDark text-white font-semibold text-xs sm:text-sm px-6 py-3 rounded-lg transition-colors">
+                                Quote Custom Bags &rarr;
+                            </a>
+                            <a href="products.html" class="bg-stoneBg hover:bg-slate-200/70 text-ink font-semibold text-xs sm:text-sm px-5 py-3 rounded-lg transition-colors">
+                                View Specs
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 05. Uniforms & Workwear -->
+                <article id="uniforms" class="scroll-mt-28 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center reveal-up">
+                    <div class="lg:col-span-6">
+                        <div class="rounded-3xl overflow-hidden bg-stoneBg border border-hairline aspect-[4/3] editorial-zoom shadow-sm">
+                            <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=1000&q=85"
+                                 onerror="this.src='https://placehold.co/900x675/F7F5F2/0F172A?text=Uniforms+and+Workwear'"
+                                 alt="Corporate Uniforms, Hoodies, Formal Shirts and Workwear"
+                                 class="w-full h-full object-cover">
+                        </div>
+                    </div>
+                    <div class="lg:col-span-6 space-y-5">
+                        <div class="eyebrow-label text-ink">05 // UNIFORMS &amp; WORKWEAR</div>
+                        <h2 class="section-heading">Uniform etc.</h2>
+                        <p class="text-sm sm:text-base text-muted leading-relaxed">
+                            Complete institutional and industrial uniform programs—including formal office shirts &amp; trousers, tailored blazers, fleece hoodie jackets, sports track wear, factory workwear, woven neck labels, and reusable face masks.
+                        </p>
+                        <div class="grid grid-cols-2 gap-4 pt-2 border-t border-hairline text-xs">
+                            <div>
+                                <div class="font-mono text-[10px] uppercase tracking-wider text-muted">SIZING &amp; FIT</div>
+                                <div class="font-semibold text-ink mt-1">Full Size Ratios (XS to 5XL) + Custom Cuts</div>
+                            </div>
+                            <div>
+                                <div class="font-mono text-[10px] uppercase tracking-wider text-muted">FINISHING</div>
+                                <div class="font-semibold text-ink mt-1">Woven Labels, Hang Tags &amp; Steam Press</div>
+                            </div>
+                        </div>
+                        <div class="pt-2 flex flex-wrap gap-3">
+                            <a href="contact.html#contact-form" class="bg-brandRed hover:bg-brandRedDark text-white font-semibold text-xs sm:text-sm px-6 py-3 rounded-lg transition-colors">
+                                Quote Uniforms &rarr;
+                            </a>
+                            <a href="products.html" class="bg-stoneBg hover:bg-slate-200/70 text-ink font-semibold text-xs sm:text-sm px-5 py-3 rounded-lg transition-colors">
+                                View Specs
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 06. Umbrella -->
+                <article id="umbrellas" class="scroll-mt-28 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center reveal-up">
+                    <div class="lg:col-span-6 lg:order-2">
+                        <div class="rounded-3xl overflow-hidden bg-stoneBg border border-hairline aspect-[4/3] editorial-zoom shadow-sm">
+                            <img src="https://images.unsplash.com/photo-1517398629-9d24ea1f4f94?auto=format&fit=crop&w=1000&q=85"
+                                 onerror="this.src='https://placehold.co/900x675/F7F5F2/0F172A?text=Custom+Umbrellas'"
+                                 alt="Custom Branded Promotional and Corporate Umbrellas"
+                                 class="w-full h-full object-cover">
+                        </div>
+                    </div>
+                    <div class="lg:col-span-6 lg:order-1 space-y-5">
+                        <div class="eyebrow-label text-brandRed">06 // OUTDOOR &amp; MONSOON BRANDING</div>
+                        <h2 class="section-heading">Umbrella</h2>
+                        <p class="text-sm sm:text-base text-muted leading-relaxed">
+                            Custom-branded 2-fold, 3-fold, straight-stick, and oversized golf umbrellas built with UV-coated pongee canopies, wind-resistant fiberglass or steel ribs, and high-visibility multi-panel screen printing.
+                        </p>
+                        <div class="grid grid-cols-2 gap-4 pt-2 border-t border-hairline text-xs">
+                            <div>
+                                <div class="font-mono text-[10px] uppercase tracking-wider text-muted">CANOPY &amp; FRAME</div>
+                                <div class="font-semibold text-ink mt-1">190T Pongee / Nylon, Windproof Ribs</div>
+                            </div>
+                            <div>
+                                <div class="font-mono text-[10px] uppercase tracking-wider text-muted">APPLICATIONS</div>
+                                <div class="font-semibold text-ink mt-1">Monsoon Dealer Schemes, Corporate Gifts</div>
+                            </div>
+                        </div>
+                        <div class="pt-2 flex flex-wrap gap-3">
+                            <a href="contact.html#contact-form" class="bg-brandRed hover:bg-brandRedDark text-white font-semibold text-xs sm:text-sm px-6 py-3 rounded-lg transition-colors">
+                                Quote Umbrellas &rarr;
+                            </a>
+                            <a href="products.html" class="bg-stoneBg hover:bg-slate-200/70 text-ink font-semibold text-xs sm:text-sm px-5 py-3 rounded-lg transition-colors">
+                                View Specs
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- =====================================================================
+             CTA BANNER
+             ===================================================================== -->
+        <section class="bg-brandRed text-white py-16 sm:py-20">
+            <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-5">
+                <h2 class="font-display font-extrabold text-3xl sm:text-4xl leading-tight">
+                    Need a Combined <span class="italic font-bold text-amber-200">Bulk Package?</span>
+                </h2>
+                <p class="text-sm sm:text-base text-white/90 max-w-xl mx-auto leading-relaxed">
+                    Bundle Corporate T-Shirts, Custom Caps, Bags, Umbrellas, and Gift Items into a single factory-direct order supervised by Prashant Soni.
+                </p>
+                <div class="flex flex-wrap items-center justify-center gap-3.5 pt-2">
+                    <a href="contact.html#contact-form" class="bg-white hover:bg-stoneBg text-ink font-semibold text-xs sm:text-sm px-7 py-3.5 rounded-full shadow-sm transition-colors">
+                        Request Bulk Quote &rarr;
+                    </a>
+                    <a href="https://wa.me/919824324331" target="_blank" rel="noopener noreferrer" class="bg-ink hover:bg-slate-800 text-white font-semibold text-xs sm:text-sm px-7 py-3.5 rounded-full transition-colors">
+                        Chat on WhatsApp
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- =====================================================================
+         FOOTER
+         ===================================================================== -->
+    <footer class="bg-ink text-slate-400 py-14 border-t border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-8 pb-10 border-b border-white/10">
+                <div>
+                    <div class="font-display font-extrabold text-xl text-white tracking-tight">
+                        SWASTIK <span class="text-brandRed">PRINTERY</span>
+                    </div>
+                    <p class="text-xs text-slate-400 mt-1.5 max-w-md">
+                        Manufacturers, Suppliers &amp; Exporters of Corporate T-shirts, Custom Caps, Gift Items, Custom Bags, Uniforms &amp; Umbrellas since 1987.
+                    </p>
+                </div>
+                <div class="flex flex-wrap gap-6 font-mono text-xs uppercase tracking-wider">
+                    <a href="index.html" class="hover:text-white transition-colors">Home</a>
+                    <a href="about.html" class="hover:text-white transition-colors">About</a>
+                    <a href="services.html" class="text-white transition-colors">Services</a>
+                    <a href="products.html" class="hover:text-white transition-colors">Products</a>
+                    <a href="clients.html" class="hover:text-white transition-colors">Clients</a>
+                    <a href="gallery.html" class="hover:text-white transition-colors">Gallery</a>
+                    <a href="contact.html" class="hover:text-white transition-colors">Contact</a>
+                </div>
+            </div>
+            <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs font-mono">
+                <span>&copy; 2026 SWASTIK PRINTERY (swastikprintery.com). ALL RIGHTS RESERVED.</span>
+                <span>GF-2 PRAMUKH SAI COMPLEX, RAOPURA, VADODARA</span>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        window.toggleMobileMenu = function toggleMobileMenu() {
+            const menu = document.getElementById('mobile-menu');
+            if (menu) menu.classList.toggle('hidden');
+        };
+
+        const revealObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('is-visible');
+                    revealObserver.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.1, rootMargin: '0px 0px -30px 0px' });
+
+        document.querySelectorAll('.reveal-up, .reveal-left, .reveal-right').forEach(el => {
+            revealObserver.observe(el);
+        });
+    </script>
+</body>
+</html>
