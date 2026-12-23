@@ -1,364 +1,131 @@
+/* Shared behaviour: menu, scroll progress, reveals and the pinned scenes. */
 (function () {
-    // 1. Mobile Navigation Drawer
-    window.toggleMobileMenu = function toggleMobileMenu() {
-        const menu = document.getElementById('mobile-menu');
-        if (menu) menu.classList.toggle('hidden');
-    };
+  const root = document.documentElement;
+  const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
+  const all = (s, el = document) => [...el.querySelectorAll(s)];
 
-    // 2. Pure Scroll-Driven Manufacturing Divisions Controller
-    const divisionsData = [
-        {
-            tag: "DIVISION 01 // APPAREL & UNIFORMS",
-            counter: "01 / 04",
-            title: "Apparel & Corporate Uniforms",
-            sub: "Rubber, Digital, Vinyl & Emboss Branding",
-            img: "https://images.unsplash.com/photo-1576566588028-4147f3842f27?auto=format&fit=crop&w=900&q=85",
-            preset: "Apparel & Uniforms"
-        },
-        {
-            tag: "DIVISION 02 // CUSTOMIZED BAGS",
-            counter: "02 / 04",
-            title: "Customized Bag Manufacturing",
-            sub: "Laptop, Office, Travel, Instrument & Jute Bags",
-            img: "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=900&q=85",
-            preset: "Customized Bags"
-        },
-        {
-            tag: "DIVISION 03 // LABELS & TEXTILES",
-            counter: "03 / 04",
-            title: "Garment Labels, Hang Tags & Textiles",
-            sub: "Embossed Hang Tags, Woven Labels & Table Napkins",
-            img: "https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da?auto=format&fit=crop&w=900&q=85",
-            preset: "Labels, Tags & Napkins"
-        },
-        {
-            tag: "DIVISION 04 // CORPORATE GIFTS",
-            counter: "04 / 04",
-            title: "Executive Corporate Gift Sets",
-            sub: "Pens, Insulated Tumblers, Diaries & Onboarding Kits",
-            img: "https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&fit=crop&w=900&q=85",
-            preset: "Corporate Gift Sets"
-        }
-    ];
+  /* menu */
+  const btn = document.querySelector('.menu-btn');
+  const nav = document.querySelector('.nav');
+  const setMenu = open => {
+    btn.setAttribute('aria-expanded', open);
+    nav.classList.toggle('open', open);
+    document.body.style.overflow = open ? 'hidden' : '';
+  };
+  btn.addEventListener('click', () => setMenu(btn.getAttribute('aria-expanded') !== 'true'));
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') setMenu(false); });
+  matchMedia('(min-width: 961px)').addEventListener('change', () => setMenu(false));
 
-    let activeDivisionIndex = -1;
-    let divisionSwapTimer = null;
+  /* reveal once, when scrolled into view. Uses position rather than IntersectionObserver,
+     which never reports an element whose starting clip-path hides all of it. */
+  let waiting = all('[data-r], .scale');
 
-    window.selectDivision = function selectDivision(index) {
-        if (index === activeDivisionIndex) return;
-        activeDivisionIndex = index;
+  /* video plays only while visible */
+  const vids = new IntersectionObserver(list => list.forEach(e => {
+    if (e.isIntersecting && !still) e.target.play().catch(() => {}); else e.target.pause();
+  }), { threshold: .2 });
+  all('video').forEach(v => vids.observe(v));
 
-        const item = divisionsData[index];
-        if (!item) return;
+  /* split the paragraphs that ink in word by word */
+  const inked = document.querySelector('.inked');
+  if (inked) all('p', inked).forEach(p => {
+    p.innerHTML = p.textContent.trim().split(/\s+/).map(w => `<span>${w}</span>`).join(' ');
+  });
+  const words = inked ? all('span', inked) : [];
 
-        const imgEl = document.getElementById('div-preview-img');
-        const tagEl = document.getElementById('div-preview-tag');
-        const counterEl = document.getElementById('div-preview-counter');
-        const titleEl = document.getElementById('div-preview-title');
-        const subEl = document.getElementById('div-preview-sub');
-        const ctaEl = document.getElementById('div-preview-cta');
+  /* the three screen-print pulls */
+  const pull = document.querySelector('.pull');
+  const P = pull && {
+    clips: all('[data-clip]', pull), frame: pull.querySelector('#frame'), blade: pull.querySelector('#blade'),
+    mesh: pull.querySelector('#mesh-tint'), ink: pull.querySelector('#blade-ink'), steps: all('li', pull),
+    tints: ['#df7979', '#c4bd86', '#f3eadf']
+  };
+  const TOP = 160, RUN = 330;
+  function drawPull(p) {
+    const t = clamp((p - .04) / .9) * 3, n = Math.min(2, Math.floor(t)), k = t >= 3 ? 1 : t - n;
+    const drop = clamp(k / .22), wipe = clamp((k - .26) / .48), lift = clamp((k - .78) / .22);
+    P.clips.forEach((c, i) => c.setAttribute('height', i < n ? RUN : i === n ? RUN * wipe : 0));
+    P.frame.setAttribute('transform', `translate(0 ${-640 * (1 - drop) - 640 * lift})`);
+    P.blade.setAttribute('transform', `translate(0 ${TOP + RUN * wipe})`);
+    P.mesh.setAttribute('fill', P.tints[n]);
+    P.ink.setAttribute('fill', P.tints[n]);
+    P.steps.forEach((s, i) => s.classList.toggle('on', i === n));
+  }
 
-        if (tagEl) tagEl.textContent = item.tag;
-        if (counterEl) counterEl.textContent = item.counter;
-        if (titleEl) titleEl.textContent = item.title;
-        if (subEl) subEl.textContent = item.sub;
-        if (ctaEl) ctaEl.setAttribute('onclick', `presetQuote('${item.preset}')`);
-
-        if (imgEl && imgEl.getAttribute('src') !== item.img) {
-            imgEl.classList.add('is-swapping');
-            clearTimeout(divisionSwapTimer);
-            divisionSwapTimer = setTimeout(() => {
-                imgEl.src = item.img;
-                imgEl.classList.remove('is-swapping');
-            }, 160);
-        }
-
-        document.querySelectorAll('.division-row').forEach((row, idx) => {
-            const num = row.querySelector('.div-index');
-            const arrow = row.querySelector('.div-arrow');
-            if (idx === index) {
-                row.classList.add('is-active');
-                if (num) {
-                    num.classList.remove('text-muted');
-                    num.classList.add('text-brandRed');
-                }
-                if (arrow) {
-                    arrow.classList.remove('text-muted');
-                    arrow.classList.add('text-brandRed');
-                }
-            } else {
-                row.classList.remove('is-active');
-                if (num) {
-                    num.classList.remove('text-brandRed');
-                    num.classList.add('text-muted');
-                }
-                if (arrow) {
-                    arrow.classList.remove('text-brandRed');
-                    arrow.classList.add('text-muted');
-                }
-            }
-        });
-    };
-
-    // Scroll-Driven Choreography for Section 02 (#divisions)
-    let divisionsTicking = false;
-    function updateDivisionsOnScroll() {
-        divisionsTicking = false;
-        const listEl = document.getElementById('divisions-list');
-        const barEl = document.getElementById('divisions-scroll-bar');
-        const previewStage = document.getElementById('division-preview-stage');
-        const rows = document.querySelectorAll('.division-row');
-
-        if (!listEl || !rows.length) return;
-
-        const viewportHeight = window.innerHeight || document.documentElement.clientHeight;
-        const focalY = viewportHeight * 0.44;
-        const listRect = listEl.getBoundingClientRect();
-
-        // Update vertical scroll-progress indicator bar
-        if (barEl && listRect.height > 0) {
-            const progress = Math.min(1, Math.max(0.18, (focalY - listRect.top) / listRect.height));
-            barEl.style.height = `${Math.round(progress * 100)}%`;
-        }
-
-        // Subtle scroll-linked parallax on the sticky preview card (desktop)
-        if (previewStage && window.innerWidth >= 1024) {
-            const centerOffset = (listRect.top + listRect.height * 0.5 - viewportHeight * 0.5) * -0.025;
-            const clampedShift = Math.max(-16, Math.min(16, centerOffset));
-            previewStage.style.transform = `translateY(${clampedShift.toFixed(1)}px)`;
-        } else if (previewStage) {
-            previewStage.style.transform = 'none';
-        }
-
-        // Find the division row closest to the reading focal line and reveal rows smoothly
-        let closestIndex = 0;
-        let smallestDistance = Infinity;
-
-        rows.forEach((row, idx) => {
-            const rect = row.getBoundingClientRect();
-            if (rect.top < viewportHeight * 0.9) {
-                row.classList.add('is-visible');
-            }
-            const rowCenter = rect.top + rect.height * 0.5;
-            const distance = Math.abs(rowCenter - focalY);
-            if (distance < smallestDistance) {
-                smallestDistance = distance;
-                closestIndex = idx;
-            }
-        });
-
-        window.selectDivision(closestIndex);
-    }
-
-    window.addEventListener('scroll', () => {
-        if (!divisionsTicking) {
-            window.requestAnimationFrame(updateDivisionsOnScroll);
-            divisionsTicking = true;
-        }
-    }, { passive: true });
-    window.addEventListener('resize', updateDivisionsOnScroll, { passive: true });
-    updateDivisionsOnScroll();
-
-    // 4. Printing Studio Interactive Expanding Blade Accordion
-    window.selectPrintTech = function selectPrintTech(idx) {
-        for (let i = 0; i < 5; i++) {
-            const blade = document.getElementById(`ptech-${i}`);
-            if (!blade) continue;
-            const isActive = i === idx;
-            blade.classList.toggle('is-active', isActive);
-            blade.setAttribute('aria-expanded', isActive ? 'true' : 'false');
-        }
-    };
-
-    // 5. Quote Preset & WhatsApp Builder
-    window.presetQuote = function presetQuote(category) {
-        const select = document.getElementById('q-category');
-        if (select) select.value = category;
-    };
-
-    window.sendWhatsAppQuote = function sendWhatsAppQuote() {
-        const nameEl = document.getElementById('q-name');
-        const companyEl = document.getElementById('q-company');
-        const catEl = document.getElementById('q-category');
-        const qtyEl = document.getElementById('q-qty');
-        const printEl = document.getElementById('q-print');
-        const notesEl = document.getElementById('q-notes');
-
-        const name = (nameEl && nameEl.value.trim()) || "Prospective Buyer";
-        const company = (companyEl && companyEl.value.trim()) || "N/A";
-        const category = (catEl && catEl.value) || "Apparel & Uniforms";
-        const qty = (qtyEl && qtyEl.value.trim()) || "To be discussed";
-        const print = (printEl && printEl.value) || "Recommend Best Option";
-        const notes = (notesEl && notesEl.value.trim()) || "Please share catalog and bulk pricing.";
-
-        const msg = `Hello Swastik Printery,%0A%0AI would like a bulk quote:%0A• Name: ${encodeURIComponent(name)}%0A• Company: ${encodeURIComponent(company)}%0A• Division: ${encodeURIComponent(category)}%0A• Quantity: ${encodeURIComponent(qty)}%0A• Print Style: ${encodeURIComponent(print)}%0A• Notes: ${encodeURIComponent(notes)}`;
-        window.open(`https://wa.me/919824324331?text=${msg}`, '_blank', 'noopener,noreferrer');
-    };
-
-    window.handleFormSubmit = function handleFormSubmit(e) {
-        e.preventDefault();
-        const nameEl = document.getElementById('q-name');
-        const catEl = document.getElementById('q-category');
-        const qtyEl = document.getElementById('q-qty');
-        const box = document.getElementById('quote-feedback');
-        const text = document.getElementById('quote-feedback-text');
-
-        const name = (nameEl && nameEl.value.trim()) || "Client";
-        const category = (catEl && catEl.value) || "Custom Order";
-        const qty = (qtyEl && qtyEl.value.trim()) || "Bulk";
-
-        if (text && box) {
-            text.textContent = `Thank you, ${name}. Your inquiry for ${category} (${qty}) is ready—our Vadodara production desk (+91 98243 24331) will follow up shortly, or click "Send Directly via WhatsApp" for instant chat.`;
-            box.classList.remove('hidden');
-        }
-    };
-
-    // 6. Scroll-Triggered IntersectionObserver Animations
-    const revealObserver = new IntersectionObserver((entries) => {
-        entries.forEach(entry => {
-            if (entry.isIntersecting) {
-                entry.target.classList.add('is-visible');
-                revealObserver.unobserve(entry.target);
-            }
-        });
-    }, { threshold: 0.12, rootMargin: "0px 0px -40px 0px" });
-
-    document.querySelectorAll('.reveal-up, .reveal-left, .reveal-right').forEach(el => {
-        revealObserver.observe(el);
+  /* scroll progress, written to CSS custom properties */
+  const items = all('[data-p]').map(el => ({ el, pin: el.dataset.p === 'pin' }));
+  const deck = all('.deck li');
+  let queued = false;
+  function frame() {
+    queued = false;
+    const vh = innerHeight, max = root.scrollHeight - vh;
+    root.style.setProperty('--page', max > 0 ? clamp(scrollY / max).toFixed(4) : 0);
+    waiting = waiting.filter(el => {
+      const r = el.getBoundingClientRect();
+      if (!r.height || r.top > vh * .92) return true;
+      el.classList.add('in');
+      return false;
     });
-
-    // 7. Pure Scroll-Driven 5-Stage Production Conveyor Controller (Section 07)
-    const workflowStagesData = [
-        {
-            pill: "01 / 05 • DESIGN & ARTWORK",
-            stepLabel: "STAGE 01 // PRE-PRODUCTION",
-            sla: "TURNAROUND: 24–48 HRS PROOF APPROVAL",
-            title: "Design, Vectorization & Pantone Proofing",
-            desc: "Our in-house graphic designers convert client logos into production-ready vector separations, calibrate exact Pantone shade matches, and share realistic digital garment or bag mockups before a single meter of fabric is cut.",
-            qc: "Client Sign-Off on Digital & Physical Swatch",
-            imgTag: "IN-HOUSE VADODARA DESIGN DESK",
-            img: "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=900&q=85"
-        },
-        {
-            pill: "02 / 05 • PRE-PRESS & CUT",
-            stepLabel: "STAGE 02 // FABRIC & SCREEN PREP",
-            sla: "PRECISION: CAD PATTERN & MESH EXPOSURE",
-            title: "Pre-Press Exposure & Precision Panel Cutting",
-            desc: "High-mesh silk screens are exposed in-house alongside computer-plotted vinyl films while combed cotton, dry-fit polyester, or heavy-denier bag fabrics are graded and cut to exact size ratios.",
-            qc: "GSM Weight Verification & Pattern Tolerance Check",
-            imgTag: "PRE-PRESS & CUTTING FLOOR",
-            img: "https://images.unsplash.com/photo-1503694978374-8a2fa686963a?auto=format&fit=crop&w=900&q=85"
-        },
-        {
-            pill: "03 / 05 • MULTI-TECH PRINTING",
-            stepLabel: "STAGE 03 // SURFACE BRANDING",
-            sla: "CURING: INDUSTRIAL TUNNEL HEAT-SET",
-            title: "Rubber, Emboss, Digital & Vinyl Surface Printing",
-            desc: "Cut panels and caps move directly onto our multi-station printing lines where elastomeric rubber inks, 3D emboss dies, digital transfers, or thermal vinyls are applied and heat-cured for 80+ wash durability.",
-            qc: "Rub-Fastness & Adhesion Cure Test",
-            imgTag: "MULTI-TECH PRINTING LINE",
-            img: "https://images.unsplash.com/photo-1562157873-818bc0726f68?auto=format&fit=crop&w=900&q=85"
-        },
-        {
-            pill: "04 / 05 • STITCHING & TAGS",
-            stepLabel: "STAGE 04 // ASSEMBLY & BRANDING",
-            sla: "FINISHING: WOVEN LABELS & HANG TAGS",
-            title: "Industrial Stitching, Custom Labels & Steam Finishing",
-            desc: "Printed panels are assembled on high-speed lockstitch and flatlock machines, fitted with custom woven neck labels, embossed brand hang tags, reinforced bag zippers, and finished with industrial steam pressing.",
-            qc: "Seam Strength & Label Alignment Audit",
-            imgTag: "STITCHING & LABELING UNIT",
-            img: "https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da?auto=format&fit=crop&w=900&q=85"
-        },
-        {
-            pill: "05 / 05 • QC & DISPATCH",
-            stepLabel: "STAGE 05 // FINAL INSPECTION & LOGISTICS",
-            sla: "DELIVERY: PAN-INDIA & EXPORT READY",
-            title: "Final Quality Audit, Size Sorting & On-Time Dispatch",
-            desc: "Every garment, bag, and gift kit undergoes piece-by-piece thread trimming, stain inspection, size-ratio bundling, and moisture-safe carton packing for tracked pan-India or international export dispatch.",
-            qc: "100% Piece-by-Piece Final Inspection Sign-Off",
-            imgTag: "DISPATCH & EXPORT PACKAGING",
-            img: "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=900&q=85"
-        }
-    ];
-
-    let activeWfIndex = -1;
-    let wfSwapTimer = null;
-
-    window.selectWorkflowStep = function selectWorkflowStep(index) {
-        if (index === activeWfIndex) return;
-        activeWfIndex = index;
-
-        const stage = workflowStagesData[index];
-        if (!stage) return;
-
-        const pillEl = document.getElementById('wf-pill-indicator');
-        const stepEl = document.getElementById('wf-detail-step');
-        const slaEl = document.getElementById('wf-detail-sla');
-        const titleEl = document.getElementById('wf-detail-title');
-        const descEl = document.getElementById('wf-detail-desc');
-        const qcEl = document.getElementById('wf-detail-qc');
-        const imgTagEl = document.getElementById('wf-img-tag');
-        const imgEl = document.getElementById('wf-stage-img');
-
-        if (pillEl) pillEl.textContent = stage.pill;
-        if (stepEl) stepEl.textContent = stage.stepLabel;
-        if (slaEl) slaEl.textContent = stage.sla;
-        if (titleEl) titleEl.textContent = stage.title;
-        if (descEl) descEl.textContent = stage.desc;
-        if (qcEl) qcEl.textContent = stage.qc;
-        if (imgTagEl) imgTagEl.textContent = stage.imgTag;
-
-        if (imgEl && imgEl.getAttribute('src') !== stage.img) {
-            imgEl.classList.add('is-swapping');
-            clearTimeout(wfSwapTimer);
-            wfSwapTimer = setTimeout(() => {
-                imgEl.src = stage.img;
-                imgEl.classList.remove('is-swapping');
-            }, 150);
-        }
-
-        document.querySelectorAll('.workflow-node').forEach((node, idx) => {
-            node.classList.toggle('is-active', idx === index);
-            node.classList.toggle('is-completed', idx < index);
-        });
-    };
-
-    let wfTicking = false;
-    function syncWorkflowOnScroll() {
-        wfTicking = false;
-        const wfSection = document.getElementById('workflow');
-        const lineEl = document.getElementById('wf-progress-line');
-        const nodes = document.querySelectorAll('.workflow-node');
-        if (!wfSection || !nodes.length) return;
-
-        const rect = wfSection.getBoundingClientRect();
-        const vh = window.innerHeight || document.documentElement.clientHeight;
-
-        // Map natural viewport passage of #workflow from entering bottom (0.82*vh) to passing top (0.12*vh)
-        const startTrigger = vh * 0.82;
-        const endTrigger = vh * 0.12;
-        const totalTravel = (startTrigger - endTrigger) + rect.height * 0.35;
-        const currentTravel = startTrigger - rect.top;
-        const ratio = Math.min(1, Math.max(0, currentTravel / totalTravel));
-
-        if (lineEl) {
-            const linePct = 4 + ratio * 92;
-            lineEl.style.width = `${linePct.toFixed(1)}%`;
-        }
-
-        const stageIdx = Math.min(
-            workflowStagesData.length - 1,
-            Math.floor(ratio * workflowStagesData.length)
-        );
-        window.selectWorkflowStep(stageIdx);
+    if (still) return;
+    for (const { el, pin } of items) {
+      const r = el.getBoundingClientRect();
+      if (r.bottom < -200 || r.top > vh + 200) continue;
+      const p = clamp(pin ? -r.top / Math.max(1, r.height - vh) : (vh - r.top) / (vh + r.height));
+      el.style.setProperty('--p', p.toFixed(4));
+      if (el.classList.contains('hero')) {
+        const q = clamp((p - .08) / .72);
+        el.style.setProperty('--q', (q * q * (3 - 2 * q)).toFixed(4));
+        el.querySelector('.front-in').inert = q < .8;
+        el.querySelector('.hero-back').inert = q > .6;
+      }
+      if (el === pull) drawPull(p);
     }
+    deck.forEach((li, i) => {
+      const next = deck[i + 1];
+      if (!next) return;
+      const a = li.getBoundingClientRect(), b = next.getBoundingClientRect();
+      li.style.setProperty('--s', clamp(1 - (b.top - a.top) / a.height).toFixed(3));
+    });
+    if (words.length) {
+      const r = inked.getBoundingClientRect(), on = clamp((vh * .82 - r.top) / (r.height * .9)) * words.length;
+      words.forEach((w, i) => w.classList.toggle('on', i < on));
+    }
+  }
+  const ask = () => { if (!queued) { queued = true; requestAnimationFrame(frame); } };
+  addEventListener('scroll', ask, { passive: true });
+  addEventListener('resize', ask);
+  addEventListener('load', ask);
+  if (still) {
+    if (pull) { drawPull(1); P.steps.forEach(s => s.classList.add('on')); }
+    words.forEach(w => w.classList.add('on'));
+    all('.front-in').forEach(f => { f.inert = true; });
+  }
+  frame();
 
-    window.addEventListener('scroll', () => {
-        if (!wfTicking) {
-            window.requestAnimationFrame(syncWorkflowOnScroll);
-            wfTicking = true;
-        }
-    }, { passive: true });
-    window.addEventListener('resize', syncWorkflowOnScroll, { passive: true });
-    syncWorkflowOnScroll();
+  /* client list: photo follows the pointer */
+  const peek = document.querySelector('.peek');
+  if (peek && matchMedia('(hover: hover)').matches) all('.roll li[data-img]').forEach(li => {
+    li.addEventListener('pointerenter', () => { peek.src = li.dataset.img; peek.classList.add('on'); });
+    li.addEventListener('pointerleave', () => peek.classList.remove('on'));
+    li.addEventListener('pointermove', e => {
+      peek.style.setProperty('--mx', Math.min(innerWidth - 300, e.clientX + 30) + 'px');
+      peek.style.setProperty('--my', clamp(e.clientY - 170, 80, innerHeight - 360) + 'px');
+    });
+  });
+
+  /* filter buttons, used on Products and Gallery */
+  all('.filters').forEach(bar => {
+    const list = all('li', document.getElementById(bar.dataset.for));
+    bar.addEventListener('click', e => {
+      const b = e.target.closest('button');
+      if (!b) return;
+      all('button', bar).forEach(x => x.setAttribute('aria-pressed', x === b));
+      list.forEach(li => {
+        li.hidden = b.value !== 'all' && li.dataset.k !== b.value;
+        li.classList.add('in');
+      });
+      ask();
+    });
+  });
 })();
