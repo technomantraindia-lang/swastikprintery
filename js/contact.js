@@ -1,6 +1,6 @@
 /* The site has no server, so the form hands the message to WhatsApp or the visitor's email app. */
 (function () {
-  const PHONE = '919824324331', EMAIL = 'psoni348@gmail.com';
+  const PHONE = '919328288620', EMAIL = 'psoni348@gmail.com';
   const form = document.getElementById('quote-form');
   const err = document.getElementById('form-err');
   const q = new URLSearchParams(location.search);
