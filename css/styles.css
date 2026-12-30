@@ -349,9 +349,13 @@ p { max-width: 62ch; text-wrap: pretty; }
   .hero-copy h1 { font-size: clamp(2.3rem, min(11vw, 7.4svh), 4.6rem); }
   .hero-copy .row { gap: 16px; }
   .hero-copy .row p { flex-basis: 100%; }
-  .hero-mark { width: 17svh; height: 17svh; transform: translate(calc(50vw - 8.5svh), calc(var(--head) + (25svh - var(--head)) / 2 - 8.5svh + var(--q, 0) * 7svh)) rotate(calc(var(--p, 0) * 360deg)) scale(calc(1 + var(--q, 0) * .4)); }
-  .front-in { width: auto; right: var(--gut); top: 62%; }
-  .front-rib { bottom: 76px; font-size: .98rem; }
+  .hero-mark { width: 17svh; height: 17svh; transform: translate(calc(50vw - 8.5svh), calc(var(--head) + (25svh - var(--head)) / 2 - 8.5svh + var(--q, 0) * 7svh)) rotate(calc(var(--p, 0) * 360deg)) scale(calc(1 + var(--q, 0) * .1)); }
+  /* heading, contacts and address stack in one column under the mark, so they can never overlap */
+  .hero-front { display: flex; flex-direction: column; justify-content: space-between; gap: 12px; padding: calc(var(--head) / 2 + 31svh) 0 24px; }
+  .front-in { position: static; width: auto; padding: 0 var(--gut); transform: none; }
+  .front-in h2 { font-size: clamp(1.5rem, min(8vw, 4.4svh), 3rem); padding-bottom: 14px; }
+  .front-in ul { margin-top: 14px; gap: 6px; font-size: 1.05rem; }
+  .front-rib { position: static; flex: none; font-size: .9rem; line-height: 1.45; padding-block: 10px 8px; }
 
   .pull-stage { grid-template-columns: minmax(0, 1fr); grid-template-rows: auto minmax(0, 1fr); gap: 8px; padding-bottom: 76px; align-items: start; }
   .pull h2 { font-size: clamp(1.7rem, 7.4vw, 2.6rem); }
@@ -391,6 +395,7 @@ p { max-width: 62ch; text-wrap: pretty; }
 }
 @media (max-width: 600px) {
   body { padding-bottom: 60px; }
+  .hero-front { padding-bottom: 72px; } /* clears the fixed Call / WhatsApp bar */
   .logo .l { width: 150px; height: 29px; }
   .hero-copy .btns .alt { display: none; }
   .hero-copy .btn { flex: 1; }
