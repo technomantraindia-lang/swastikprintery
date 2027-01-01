@@ -311,7 +311,7 @@ p { max-width: 62ch; text-wrap: pretty; }
 .face.b { background: var(--cream); transform: rotateY(180deg); }
 .face.b::before { content: ''; position: absolute; inset: 0 auto 0 0; width: 8.7%; background: linear-gradient(90deg, var(--olive) 81%, var(--coral) 81%); }
 .a .nm { position: absolute; left: 12.2%; top: 21%; font-size: 7.6cqw; line-height: 1.25; border-bottom: .6cqw solid var(--coral); font-family: Cambria, Georgia, serif; }
-.a .ct { position: absolute; left: 12.2%; top: 43%; font-size: 3.7cqw; line-height: 1.8; font-family: Cambria, Georgia, serif; }
+.a .ct { position: absolute; left: 12.2%; top: 43%; font-size: 3.7cqw; line-height: 1.5; font-family: Cambria, Georgia, serif; }
 .a .mk { position: absolute; right: 3.4%; top: 5%; width: 23.5%; aspect-ratio: 1; --c1: var(--blush); --c3: #c5c199; }
 .a .ad { position: absolute; left: 0; right: 0; bottom: 4.6%; background: var(--coral); color: var(--ink); text-align: center; font-size: 2.15cqw; font-weight: 600; padding: 1.1cqw 0 .8cqw; }
 .b .lg { position: absolute; left: 19%; top: 15%; width: 13.5%; aspect-ratio: 1; }
